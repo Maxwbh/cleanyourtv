@@ -14,4 +14,10 @@
     <string name="lang_hindi">Híndi</string>
     <string name="lang_english">Inglês</string>
     <string name="lang_both">Híndi e inglês</string>
+    <string name="date_locale">pt-BR</string>
+    <string name="date_full">EEEE, d \'de\' MMMM \'de\' yyyy</string>
+    <string name="date_long">d \'de\' MMMM \'de\' yyyy</string>
+    <string name="date_medium">d \'de\' MMM \'de\' yyyy</string>
+    <string name="date_short">d \'de\' MMM</string>
+    <string name="date_month">MMMM \'de\' yyyy</string>
 </resources>

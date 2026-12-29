@@ -13,5 +13,11 @@
     <string name="lang_hindi">हिन्दी (Hindi)</string>
     <string name="lang_english">English</string>
     <string name="lang_both">हिन्दी + English</string>
+    <string name="date_locale">en</string>
+    <string name="date_full">EEEE, d MMMM yyyy</string>
+    <string name="date_long">d MMMM yyyy</string>
+    <string name="date_medium">d MMM yyyy</string>
+    <string name="date_short">d MMM</string>
+    <string name="date_month">MMMM yyyy</string>
 </resources>
 
