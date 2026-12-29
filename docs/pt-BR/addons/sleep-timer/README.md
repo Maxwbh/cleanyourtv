@@ -6,7 +6,7 @@ Um timer de desligamento para Android TV: escolha 15, 30, 60, 90 ou 120 minutos,
 acaba. Um minuto antes, uma pequena contagem regressiva aparece por cima do que estiver tocando, com **Mais 15 minutos** e
 **Desligar agora**; se ninguém responder, a TV entra em espera. Voltar fecha o aviso, mas não cancela o timer.
 
-Pacote `io.github.luyzfernando08.sleeptimer`. Ele aparece como **Sleep Timer** (em português: **Desligar**). Na tela
+Pacote `io.github.luyzfernando08.sleeptimer`. Ele aparece como **Sleep Timer** (em português do Brasil: **Desligar**). Na tela
 inicial do cleanyourtv, ele também é um cartão de módulo, **Sleep Timer**, que abre o seletor. Um botão do controle
 mapeado para sua barra rápida (o `app_keys` do launcher: `hold:178:io.github.luyzfernando08.sleeptimer/.QuickActivity`)
 abre uma pequena barra na parte de baixo, por cima do que estiver tocando: Esquerda/Direita escolhem o tempo, OK a fecha.
@@ -119,7 +119,7 @@ Xiaomi Mi Box S (MIBOX4, Android TV 9) com o launcher de referência 2.6: o cart
 um minuto restante, a espera no segundo exato e a TV desligada junto por HDMI-CEC.
 
 O autor do complemento também testou este PR em um Xiaomi Mi Box S (MIBOX4, Android 9, launcher 3.3): a
-tela Horários, a caixa de diálogo de evento, a lista de dias da semana e os textos em português funcionaram com um
+tela Horários, a caixa de diálogo de evento, a lista de dias da semana e os textos em português do Brasil funcionaram com um
 direcional; a contagem regressiva avulsa ainda colocou o box para dormir pela acessibilidade, e o Open on wake foi
 instalado e iniciou. Nesse box, um alarme avulso programado para acordar foi adiado durante a espera e disparou 272 ms
 depois que o controle acordou o box. Os períodos de exclusão e a reinicialização não foram testados nesse box.

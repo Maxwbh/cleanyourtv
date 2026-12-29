@@ -6,7 +6,7 @@ Uma TV antiga ligando, toda vez que a tela acende: a imagem se abre a partir de 
 imagem esquentando, depois vêm chuvisco e chiado, como se a TV estivesse fora do ar, e após alguns segundos tudo se
 dissolve no que estava na tela. Qualquer tecla encerra o efeito na hora e não é repassada. Separado do launcher.
 
-Pacote `io.github.luyzfernando08.tvstatic`. Em português ele aparece como **Chiado** (em inglês: **TV Static**). Na
+Pacote `io.github.luyzfernando08.tvstatic`. Em português do Brasil ele aparece como **Chiado** (em inglês: **TV Static**). Na
 Home do cleanyourtv também é um cartão de módulo, **Chiado**, que abre suas configurações.
 
 ## Configurações

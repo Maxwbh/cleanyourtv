@@ -5,7 +5,7 @@
 Abre o app que você escolher toda vez que a tela acende, para que a TV acorde direto no YouTube, no seu app de TV
 ao vivo ou no que você assiste primeiro, em vez da tela inicial. Separado do launcher.
 
-Pacote `io.github.luyzfernando08.wakeapp`. Em português ele aparece como **Abrir ao ligar** (em inglês: **Open on
+Pacote `io.github.luyzfernando08.wakeapp`. Em português do Brasil ele aparece como **Abrir ao ligar** (em inglês: **Open on
 wake**). Na tela Início do cleanyourtv também é um cartão de módulo, **Abrir ao ligar**, que abre suas configurações.
 
 ## Configurações
