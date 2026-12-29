@@ -69,7 +69,7 @@ first" (obrigado por perguntar antes) é uma resposta comum.
 |---|---|
 | Adicione `screenshot.jpg` da tela inicial em uma TV real com o tema, 1280×720 e menos de 300 KB, com o foco no dock ([#484](https://github.com/Gathin23/cleanyourtv/pull/484)) | Usar uma montagem, um emulador ou um quadro de um anúncio ([#450](https://github.com/Gathin23/cleanyourtv/pull/450)) |
 | Use suas próprias imagens, ou imagens com licença livre declarada (CC0, CC BY), creditadas em `CREDITS.md` ([#1114](https://github.com/Gathin23/cleanyourtv/pull/1114), [#1260](https://github.com/Gathin23/cleanyourtv/issues/1260)) | Usar sites de papel de parede sem licença, logotipos de marcas ou arte de fabricantes. Só o crédito não é permissão ([#511](https://github.com/Gathin23/cleanyourtv/pull/511), [#1114](https://github.com/Gathin23/cleanyourtv/pull/1114)) |
-| Mantenha o dock genérico: os grandes apps de streaming ([themes/README](../../themes/README.md#adding-a-theme)) | Mostrar apps próximos da pirataria no dock ou na captura de tela ([#1113](https://github.com/Gathin23/cleanyourtv/pull/1113), [#1114](https://github.com/Gathin23/cleanyourtv/pull/1114)) |
+| Mantenha o dock genérico: os grandes apps de streaming ([themes/README](themes/README.md#como-acrescentar-um-tema)) | Mostrar apps próximos da pirataria no dock ou na captura de tela ([#1113](https://github.com/Gathin23/cleanyourtv/pull/1113), [#1114](https://github.com/Gathin23/cleanyourtv/pull/1114)) |
 | Use só chaves que existem na main, e espere o PR próprio de uma chave antes de um tema que precise dela ([#1257](https://github.com/Gathin23/cleanyourtv/pull/1257), [#1114](https://github.com/Gathin23/cleanyourtv/pull/1114)) | Contar com uma chave que o launcher não tem: ela é ignorada em silêncio |
 | Torne explicitamente opaco um tema para um launcher compilado por conta própria ([#1385](https://github.com/Gathin23/cleanyourtv/issues/1385)) | Reformular o visual de todas as telas para todo mundo; isso é um fork ([#937](https://github.com/Gathin23/cleanyourtv/pull/937)) |
 
@@ -77,7 +77,7 @@ first" (obrigado por perguntar antes) é uma resposta comum.
 
 | Faça | Não faça |
 |---|---|
-| Faça dele um projeto Gradle próprio com um cartão de módulo, as permissões no README dele e nenhuma mudança em `launcher/` ([addons/README](../../addons/README.md), [#1329](https://github.com/Gathin23/cleanyourtv/issues/1329)) | Fazer commit de um APK ou de saída de build |
+| Faça dele um projeto Gradle próprio com um cartão de módulo, as permissões no README dele e nenhuma mudança em `launcher/` ([addons/README](addons/README.md), [#1329](https://github.com/Gathin23/cleanyourtv/issues/1329)) | Fazer commit de um APK ou de saída de build |
 | Adicione `screenshot.jpg` de uma TV real, 16:9, menos de 300 KB, mais a célula dele na tabela de complementos ([#1358](https://github.com/Gathin23/cleanyourtv/pull/1358)) | Deixar de dizer em qual TV você testou ([#823](https://github.com/Gathin23/cleanyourtv/pull/823)) |
 | Se ele usa a rede, diga no README exatamente o que ele envia e para onde, e mantenha o backend auto-hospedado ([#1329](https://github.com/Gathin23/cleanyourtv/issues/1329), [#1221](https://github.com/Gathin23/cleanyourtv/pull/1221)) | Entrar em uma conta ou guardar uma chave de sessão na TV ([#1221](https://github.com/Gathin23/cleanyourtv/pull/1221)) |
 | Use APIs oficiais e documentadas | Depender de APIs de catálogo não oficiais, que podem quebrar sem aviso ([#1269](https://github.com/Gathin23/cleanyourtv/pull/1269)) |

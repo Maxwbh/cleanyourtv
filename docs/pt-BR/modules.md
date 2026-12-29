@@ -154,4 +154,4 @@ cartão para isso.
    se aperta Home já na tela inicial, logo depois que uma linha termina e a cada mudança, e só observa enquanto a
    tela inicial está visível.
 
-O complemento [Game Day](../../addons/README.md) implementa isso a partir de links de calendário que a pessoa adiciona.
+O complemento [Game Day](addons/README.md) implementa isso a partir de links de calendário que a pessoa adiciona.

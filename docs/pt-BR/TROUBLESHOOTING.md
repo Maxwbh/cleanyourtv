@@ -294,7 +294,7 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
   Se o dono quiser ocultar o atalho obsoleto da tela inicial, remova `com.google.android.youtube.tvkids`
   de `dock_apps` e adicione-o a `hidden_apps` em
   [config.xml](../../launcher/app/src/main/res/values/config.xml), depois recompile e reinstale com o
-  instalador do launcher já existente. Um [tema](../../themes/README.md) ativo pode sobrepor essas mesmas chaves.
+  instalador do launcher já existente. Um [tema](themes/README.md) ativo pode sobrepor essas mesmas chaves.
   Em um aparelho TCL Google TV 11, a tarefa em segundo plano com falha dele também travava o sistema a cada poucos
   minutos; veja
   [Uma tecla segurada continua depois de solta](#uma-tecla-segurada-continua-depois-de-solta-a-cada-poucos-minutos-com-um-assistente-de-teclas-vinculado-tcl).

@@ -2,7 +2,7 @@
 
 # Opções em uma TV
 
-Cada nova chave que um tema pode definir (a tabela de chaves em [`themes/README.md`](../../themes/README.md)) ganha uma
+Cada nova chave que um tema pode definir (a tabela de chaves em [`themes/README.md`](themes/README.md)) ganha uma
 captura de tela do que ela faz em uma TV real, e é nesta tabela que elas são listadas: o repositório e
 [cleanyour.tv/addons#switches](https://cleanyour.tv/addons#switches) as mostram a partir daqui. A maioria das
 chaves anteriores a esta regra ainda não tem nenhuma; uma captura de tela de qualquer uma delas é bem-vinda.

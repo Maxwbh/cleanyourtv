@@ -42,7 +42,7 @@ Em uma linha `EV_KEY` (`0001 XXXX 00000001`), converta o código hexadecimal `XX
 
 ## 3. Mapeie os botões
 
-Adicione entradas a `launcher/app/src/main/res/values/config.xml` (ou ao `config.json` de um tema — veja [themes/README.md](../../themes/README.md#keys)):
+Adicione entradas a `launcher/app/src/main/res/values/config.xml` (ou ao `config.json` de um tema — veja [themes/README.md](themes/README.md#chaves)):
 
 ```xml
 <integer-array name="settings_key_keycodes">
