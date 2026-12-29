@@ -10,7 +10,7 @@ primeiro e com brilho total, e OK muda para um deles. A TV ao vivo vem por últi
 **Mostrar cartão**, o bloco dele mostra "Devices" (dispositivos) com um brilho verde. Em qualquer outra tela inicial de
 Android TV ele é um app comum. (O launcher reserva para si o nome do próprio menu Entradas, em inglês e no idioma da TV.
 Em francês esse nome é "Sources", por isso o cartão se chama Devices.)
-A tela está em inglês, francês, italiano e português.
+A tela está em inglês, francês, italiano e português do Brasil.
 
 ![Sources em uma TV](../../../../addons/sources/screenshot.jpg)
 

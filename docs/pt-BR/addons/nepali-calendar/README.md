@@ -32,7 +32,7 @@ o nome do dia. Dashain, Tihar, Holi, Teej e os outros festivais lunares mudam to
 mostrados; também não são mostrados os tithis nem os feriados anunciados pelo governo. Este é um calendário de datas, não
 um patro para rituais.
 
-Os textos da interface em inglês, italiano, nepalês e português estão incluídos; a data BS é sempre mostrada nas duas escritas.
+Os textos da interface em inglês, italiano, nepalês e português do Brasil estão incluídos; a data BS é sempre mostrada nas duas escritas.
 
 ## Proteção de tela opcional
 

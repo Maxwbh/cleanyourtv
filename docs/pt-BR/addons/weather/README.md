@@ -21,7 +21,7 @@ inicial de Android TV ele é um app comum.
   temperatura de bulbo úmido, que leva em conta quão seco está o ar: a 1 °C ou menos, chuva e garoa são mostradas
   como neve.
 - Ele lê o Open-Meteo só enquanto a página está na tela, a cada 30 minutos, ou 5 minutos depois de uma falha.
-- Graus Celsius por padrão (Fahrenheit é uma opção abaixo); textos em inglês, alemão, coreano, espanhol, francês, holandês, italiano, português, russo ou turco, conforme o idioma da TV; os nomes dos dias seguem o idioma da TV.
+- Graus Celsius por padrão (Fahrenheit é uma opção abaixo); textos em inglês, alemão, coreano, espanhol, francês, holandês, italiano, português do Brasil, russo ou turco, conforme o idioma da TV; os nomes dos dias seguem o idioma da TV.
 
 ## Opções
 

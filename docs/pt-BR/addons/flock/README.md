@@ -36,7 +36,7 @@ começa com 84 pássaros; o controle ajusta o bando de 24 a 180. A busca de vizi
 | **↓** | Remover 12 pássaros, até o mínimo de 24 |
 | **Voltar** | Fechar a simulação |
 
-Os rótulos na tela estão em inglês, italiano e português.
+Os rótulos na tela estão em inglês, italiano e português do Brasil.
 
 ## Instalar e executar
 

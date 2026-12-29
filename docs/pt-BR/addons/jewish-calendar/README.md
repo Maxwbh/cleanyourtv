@@ -38,7 +38,7 @@ Sucot/Shemini Atseret/Simchat Torá, Chanucá, Purim/Shushan Purim, Pessach e Sh
 texto de saudação, com suas respectivas datas de observância. São mensagens baseadas no calendário, não um
 cronograma completo de observância pessoal.
 
-Os textos da interface em hebraico, inglês, italiano e português estão incluídos. Outros idiomas usam controles em inglês e os nomes de
+Os textos da interface em hebraico, inglês, italiano e português do Brasil estão incluídos. Outros idiomas usam controles em inglês e os nomes de
 meses do calendário hebraico localizados pelo ICU do Android. O RTL segue o idioma do sistema. Os anos hebraicos
 omitem o prefixo de milhar; o dia 5 e os marcadores Adar I/II permanecem intactos. As datas mantêm o caractere
 hebraico gershayim correto, com o excesso de espaçamento da fonte aparado visualmente.

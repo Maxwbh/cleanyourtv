@@ -7,7 +7,7 @@ agora, seus fones pareados com a bateria, um atalho para o pareamento e um **gua
 os alto-falantes quando os fones se desconectam, para que uma bateria descarregada não mande o som de um filme para um
 cômodo onde alguém está dormindo. Para o launcher [Clean Your TV](../../../../README.pt-BR.md), ele declara um [cartão de módulo](../../modules.md):
 depois que você responde **Mostrar cartão**, seu bloco mostra "Headphones" com um brilho azul. Em qualquer outra tela
-inicial de Android TV, ele é um app comum. A tela está em inglês, francês, italiano e português.
+inicial de Android TV, ele é um app comum. A tela está em inglês, francês, italiano e português do Brasil.
 
 ![Headphones em uma TV ainda sem nenhum fone pareado](../../../../addons/headphones/screenshot.jpg)
 

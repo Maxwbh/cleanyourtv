@@ -34,7 +34,7 @@ is capped at 180 agents.
 | **↓** | Remove 12 birds, down to 24 |
 | **Back** | Close the simulation |
 
-The on-screen labels are in English, Italian and Portuguese.
+The on-screen labels are in English, Italian and Brazilian Portuguese.
 
 ## Install and run
 

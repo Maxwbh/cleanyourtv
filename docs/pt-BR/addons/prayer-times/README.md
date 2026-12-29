@@ -24,7 +24,7 @@ Cada oração traz o nome em árabe e em inglês. Para o launcher [Clean Your TV
   Ele se fecha sozinho depois de 10 segundos ou imediatamente ao apertar qualquer botão do controle.
 - Ele consulta o Aladhan quando a página abre e de novo depois da meia-noite. A contagem regressiva é atualizada a cada minuto.
   Offline, os últimos horários continuam na tela.
-- Horários em 24 horas, nomes das orações e textos localizados em inglês, indonésio (`values-in`), árabe (`values-ar`) e português (`values-pt`).
+- Horários em 24 horas, nomes das orações e textos localizados em inglês, indonésio (`values-in`), árabe (`values-ar`) e português do Brasil (`values-pt-rBR`).
 
 ## Permissões
 

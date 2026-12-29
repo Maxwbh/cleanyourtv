@@ -12,7 +12,7 @@ preferência. Nenhum binário ou APK pré-compilado entra no repositório.
 O launcher descobre o cartão de módulo estático e pergunta se deve mostrá-lo. Abrir o cartão mostra
 leituras ao vivo neste app. A especificação 1 dos módulos tem legendas estáticas: ela não consegue mostrar
 contadores ao vivo na tela inicial. Não é preciso mudar o launcher. Interface em inglês, hebraico, italiano,
-espanhol e português. As leituras são atualizadas a cada dez segundos só enquanto esta tela está em primeiro plano; nenhum
+espanhol e português do Brasil. As leituras são atualizadas a cada dez segundos só enquanto esta tela está em primeiro plano; nenhum
 serviço em segundo plano sobrevive à saída dela.
 
 ## Monitor
