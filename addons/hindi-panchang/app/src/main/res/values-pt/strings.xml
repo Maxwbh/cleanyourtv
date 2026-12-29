@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Panchang hindi</string>
-    <string name="prev_month">◀ पिछला माह · Anterior</string>
-    <string name="today_btn">आज · Hoje</string>
-    <string name="next_month">अगला माह · Próximo ▶</string>
-    <string name="screensaver">स्क्रीनसेवर · Proteção de tela</string>
-    <string name="screensaver_missing">As configurações de proteção de tela não estão disponíveis nesta TV</string>
+    <string name="app_name">Calendário hindu (Panchang)</string>
+    <string name="prev_month">◀ Mês anterior</string>
+    <string name="today_btn">Hoje</string>
+    <string name="next_month">Próximo mês ▶</string>
+    <string name="screensaver">Proteção de tela</string>
+    <string name="screensaver_missing">Configurações da proteção de tela indisponíveis nesta TV.</string>
 </resources>
