@@ -17,7 +17,7 @@ Ao abri-lo, você vê:
 |---|---|
 | **O som está saindo por** | No topo: o nome dos próprios fones, os alto-falantes da TV ou a saída de áudio da TV (ARC ou óptica). |
 | **Parear ou conectar fones** | Abre as configurações de Bluetooth da TV. No Android, os apps não conseguem parear nem conectar fones por conta própria; as configurações da TV fazem isso. |
-| **Silêncio quando eles desconectarem** | Ativado por padrão. Quando fones ou uma caixa de som Bluetooth se desconectam, ele envia uma pausa para o que estiver tocando e silencia os alto-falantes da TV. Quando eles se conectam de novo, ele desfaz o próprio silenciamento (nunca um que você mesmo ativou). |
+| **Silenciar ao desconectar os fones** | Ativado por padrão. Quando fones ou uma caixa de som Bluetooth se desconectam, ele envia uma pausa para o que estiver tocando e silencia os alto-falantes da TV. Quando eles se conectam de novo, ele desfaz o próprio silenciamento (nunca um que você mesmo ativou). |
 | **Reativar o som dos alto-falantes** | Aparece só enquanto o silenciamento do guardião está ativo, para desfazê-lo manualmente. |
 | **Fones e caixas de som pareados** | Cada par, conectado ou não, com a bateria quando os fones a informam. OK abre as configurações de Bluetooth para conectá-lo. |
 | **Vários fones ao mesmo tempo** | O que esta TV pode fazer para dois ouvintes ou mais; veja abaixo. |

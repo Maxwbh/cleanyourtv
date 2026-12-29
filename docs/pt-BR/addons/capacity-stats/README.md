@@ -19,7 +19,7 @@ serviço em segundo plano sobrevive à saída dela.
 
 Um painel em estilo de terminal mostra a identidade do processador informada pelo firmware, as ABIs de app
 disponíveis e o número de núcleos, barras de RAM/armazenamento, e os processos do Android ordenados pela última
-amostra de proportional set size (PSS). A coluna IDADE é a idade da medição do Android, que pode ter minutos
+amostra de proportional set size (PSS). A coluna TEMPO mostra há quanto tempo o Android fez a medição, o, que pode ter minutos
 mesmo quando o painel acabou de ser atualizado. PSS não é RSS nem uma contagem de toda a RAM, e os processos
 nativos fora do ActivityManager não são incluídos. Cima/Baixo rola a lista de processos; Voltar sai do monitor.
 Processos que ainda não têm uma amostra PSS positiva, principalmente logo depois de ligar, aparecem com um traço

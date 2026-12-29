@@ -94,5 +94,5 @@ Complementos: [Ad Blocking](addons/ad-blocking/README.md),
 |---|---|
 | [Como contribuir](CONTRIBUTING.md) | O guia para quem quer ajudar |
 | [O que fazer e o que não fazer](DOS-AND-DONTS.md) | Por que pull requests costumam voltar |
-| [Segurança](SECURITY.md) | Relatar uma vulnerabilidade em particular |
+| [Segurança](SECURITY.md) | Como relatar uma vulnerabilidade de forma privada |
 | [Código de conduta](CODE_OF_CONDUCT.md) | As regras de convivência |

@@ -57,7 +57,7 @@
     <string name="save_centre">Salvar centro</string>
     <string name="centre_saved">Centro salvo.</string>
     <string name="centre_invalid">A latitude vai de -85 a 85 e a longitude de -180 a 180, com ponto como separador decimal.</string>
-    <string name="preview">Prévia</string>
+    <string name="preview">Pré-visualização</string>
     <string name="settings_info">O momento em que a proteção de tela inicia é definido nas configurações da própria TV (Proteção de tela ou Economia de energia) ou com o setup.sh. Os dados de voo vêm do adsb.fi a cada 4 segundos, o mapa do OpenFreeMap (© OpenMapTiles, © OpenStreetMap) e as rotas do hexdb.io, somente enquanto o Overhead está na tela.</string>
     <string name="setting_busy_places">Lugares movimentados quando o céu está vazio: %1$s</string>
     <string name="busy_places_on">Ativado</string>

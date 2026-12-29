@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Clima</string>
-    <string name="feels_like">Sensação de %1$d°</string>
+    <string name="feels_like">Sensação térmica de %1$d°</string>
     <string name="humidity">Umidade %1$d%%</string>
     <string name="wind">Vento %1$d km/h</string>
     <string name="wind_mph">Vento %1$d mph</string>

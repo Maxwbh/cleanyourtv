@@ -9,7 +9,7 @@
     <string name="keys_waiting">Aguardando uma tecla…</string>
     <string name="keys_held">mantida, repetição %1$d</string>
     <string name="keys_back_again">Pressione Voltar novamente para sair.</string>
-    <string name="keys_missing">Os botões Home e Liga/desliga nunca chegam aos apps. Um botão que não mostra nada aqui é capturado antes pelo sistema ou por um assistente de acessibilidade. As teclas de volume continuam alterando o volume.</string>
+    <string name="keys_missing">Os botões Início e Liga/desliga nunca chegam aos apps. Um botão que não mostra nada aqui é capturado antes pelo sistema ou por um assistente de acessibilidade. As teclas de volume continuam alterando o volume.</string>
     <string name="keys_recent">Teclas recentes</string>
     <string name="loading">Lendo a TV…</string>
     <string name="section_tv">Esta TV</string>

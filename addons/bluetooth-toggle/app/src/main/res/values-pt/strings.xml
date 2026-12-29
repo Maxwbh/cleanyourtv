@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Liga/desliga Bluetooth</string>
+    <string name="app_name">Ativar ou desativar Bluetooth</string>
     <string name="state_on">Bluetooth ativado</string>
     <string name="state_off">Bluetooth desativado</string>
     <string name="state_turning_on">Ativando o Bluetooth</string>

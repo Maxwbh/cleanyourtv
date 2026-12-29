@@ -8,12 +8,12 @@
     <string name="search_hint">Pressione OK para digitar; Baixo para escolher uma cidade</string>
     <string name="no_cities">Nenhuma cidade encontrada</string>
     <string name="change_city">Trocar cidade</string>
-    <string name="move_earlier">Mover para antes</string>
-    <string name="move_later">Mover para depois</string>
+    <string name="move_earlier">Mover para a posição anterior</string>
+    <string name="move_later">Mover para a próxima posição</string>
     <string name="remove_city">Remover cidade</string>
     <string name="city_limit">Escolha até seis relógios</string>
     <string name="already_shown">Esse relógio já está na tela</string>
-    <string name="same_day">Mesmo dia que o local</string>
+    <string name="same_day">Mesma data do horário local</string>
     <string name="tomorrow">Amanhã nesta cidade</string>
     <string name="yesterday">Ontem nesta cidade</string>
     <plurals name="day_difference">
@@ -28,7 +28,7 @@
     <string name="format_24">Formato de 24 horas</string>
     <string name="close">Fechar</string>
     <string name="screensaver">Proteção de tela</string>
-    <string name="preview">Prévia · qualquer botão retorna</string>
+    <string name="preview">Pré-visualização · qualquer botão retorna</string>
     <string name="background_option">Fundo: %1$s</string>
     <string name="motion_option">Movimento: %1$s</string>
     <string name="brightness_option">Brilho do relógio: %1$s</string>
@@ -41,7 +41,7 @@
     <string name="medium">Médio</string>
     <string name="bright">Forte</string>
     <string name="tv_screensaver_settings">Configurações de proteção de tela da TV</string>
-    <string name="screensaver_unavailable">Esta TV não oferece configurações de proteção de tela. A prévia continua disponível.</string>
+    <string name="screensaver_unavailable">Esta TV não oferece configurações de proteção de tela. A pré-visualização continua disponível.</string>
     <string name="background">Fundo</string>
     <string name="starfield">Campo de estrelas</string>
     <string name="world_map">Mapa-múndi</string>

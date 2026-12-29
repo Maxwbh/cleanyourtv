@@ -782,7 +782,7 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
   Não copie o número para outra TV: anote antes os três valores e desfaça com `wm density reset`
   mais `settings delete secure display_density_forced`. Nota do aparelho:
   [Sony K-85XR70](../devices/sony-k85xr70-ae2.md).
-- **Desative o launcher original só depois que o novo estiver instalado**, ou o botão Home vai parar em
+- **Desative o launcher original só depois que o novo estiver instalado**, ou o botão Início vai parar em
   um app de teste de fábrica. Abra o substituto manualmente primeiro. `set-home-activity` pode informar
   `Success` enquanto o HOME ainda resolve para o launcher original (prioridade 2) até que ele seja desativado.
   E confira quais pacotes de fato respondem ao HOME antes de desativar qualquer coisa pelo nome: na Sony
@@ -1739,7 +1739,7 @@ seção.
 
 | Assistente | Componente na lista de serviços ativados | Tecla que ele filtra |
 | --- | --- | --- |
-| Botão Home | `com.gathin.tvhome/.HomeKeyService` | `KEYCODE_ALL_APPS` (um `KEYCODE_HOME` comum só com `home_long_press_home`, `config.xml` ou um tema) e `KEYCODE_SETTINGS`, mais as teclas em `settings_key_keycodes` e `app_keys` (`config.xml` ou um tema) e em `settings_key_scancodes` (só `config.xml`) |
+| Botão Início | `com.gathin.tvhome/.HomeKeyService` | `KEYCODE_ALL_APPS` (um `KEYCODE_HOME` comum só com `home_long_press_home`, `config.xml` ou um tema) e `KEYCODE_SETTINGS`, mais as teclas em `settings_key_keycodes` e `app_keys` (`config.xml` ou um tema) e em `settings_key_scancodes` (só `config.xml`) |
 | Botão de entrada | `com.gathin.tvhome/.InputKeyService` | `KEYCODE_TV`, `KEYCODE_TV_INPUT`, mais os keycodes em `input_key_keycodes` e `app_keys` (`config.xml` ou um tema) |
 
 Uma parada forçada do launcher (Settings > Apps, um app de limpeza, `am force-stop`) tira os dois assistentes dessa
@@ -1951,7 +1951,7 @@ opções. Visto em uma TCL 50P7K (`G09`, Google TV 12, `STT2.230203.001.AS24`) d
   botão não faz nada (não é a parada forçada descrita abaixo): em uma TCL C6K Pro (`G08`, Android 14,
   [#1047](https://github.com/Gathin23/cleanyourtv/issues/1047)), uma reinicialização deixou
   `enabled_accessibility_services` citando `com.gathin.tvhome/com.gathin.tvhome.HomeKeyService` enquanto
-  `accessibility_enabled` mostrava `0`, `dumpsys accessibility` mostrava `Bound services:{}` e o botão Home
+  `accessibility_enabled` mostrava `0`, `dumpsys accessibility` mostrava `Bound services:{}` e o botão Início
   abria o Google TV. Com `restore_key_services` ligado, a Home agora repara esse estado sozinha para um
   assistente que já tinha se conectado antes: quando o valor lido é um `0` confirmado, o `ServiceRepair` tira os
   assistentes da lista, devolve-os e grava `accessibility_enabled 1`

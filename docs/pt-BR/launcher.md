@@ -75,7 +75,7 @@ Clique em **Configurações** para abrir as da própria TV. Mantenha OK pression
   para as quais o do Android não tem linha, como Account & Security da Xiaomi, com a opção de ADB.
 - **Cartões de módulo**, com `module_cards`.
 - **Editar o dock**, com `dock_row`.
-- **Reordenar apps**: OK pega um aplicativo, as setas o movem, Voltar o solta e Voltar de novo termina.
+- **Reordenar apps**: pressione OK para selecionar um aplicativo, use as setas para movê-lo e Voltar para posicioná-lo; pressione Voltar novamente para concluir.
   Com `tile_menu` (ativado por padrão desde a 3.3), manter OK pressionado em um bloco oferece **Mover**, que já pega aquele aplicativo.
 - **Reiniciar…** enquanto o `HomeKeyService` está em execução, que abre o menu de energia do sistema (um launcher não
   pode reiniciar a TV por conta própria).

@@ -29,7 +29,7 @@
     <string name="open_location_settings">Abrir configurações de localização</string>
     <string name="option_sharp">Fotos nítidas: desenhar na resolução do próprio painel</string>
     <string name="sharp_info">Para TVs 4K que exibem os apps em 1080p. Usa mais memória: cerca de 33 MB por foto em 4K.</string>
-    <string name="preview">Prévia</string>
+    <string name="preview">Pré-visualização</string>
     <string name="seconds_per_picture">Tempo por foto: %d segundos</string>
     <string name="idle_minutes">Iniciar a proteção de tela após: %d minutos</string>
     <string name="option_web">Fotos do dia do Bing (somente em tela cheia)</string>

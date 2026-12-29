@@ -14,7 +14,7 @@ A precisão depende do relógio da TV e dos dados de fuso horário instalados; e
 ## Teclas do controle remoto
 
 - As setas movem entre os relógios, Adicionar cidade, Formato do relógio e Proteção de tela. O movimento horizontal é espelhado em RTL.
-- OK em um relógio abre Trocar cidade, Mover para antes, Mover para depois e Remover cidade, quando aplicável.
+- OK em um relógio abre Trocar cidade, Mover para a posição anterior, Mover para a próxima posição e Remover cidade, quando aplicável.
 - Adicionar cidade abre uma lista pesquisável. Pressione OK no campo de texto para usar o teclado da TV, Baixo para
   escolher um resultado ou a ação Concluído do teclado para retornar à lista. Voltar cancela sem editar os relógios.
 - Formato do relógio oferece a configuração da TV, 12 horas ou 24 horas.

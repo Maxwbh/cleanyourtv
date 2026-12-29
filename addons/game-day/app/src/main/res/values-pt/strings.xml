@@ -3,7 +3,7 @@
     <string name="app_name">Dia de jogo</string>
     <string name="subtitle">Os próximos jogos dos seus times na tela inicial, a partir dos seus calendários</string>
     <string name="add">Adicionar calendário</string>
-    <string name="seconds">Segundos por vez</string>
+    <string name="seconds">Tempo de exibição por time</string>
     <string name="fetch_now">Buscar agora</string>
     <string name="fetching">Buscando</string>
     <string name="help">Como adicionar calendários pelo computador</string>
@@ -35,7 +35,7 @@
     <string name="remove">Remover calendário</string>
     <string name="loaded">Carregado %1$s · próximo: %2$s</string>
     <string name="remove_title">Remover %1$s?</string>
-    <string name="remove_text">Os jogos dele saem da tela inicial. O link é apagado da TV; o calendário em si não é alterado.</string>
+    <string name="remove_text">Os jogos desse calendário serão removidos da tela inicial. O link é apagado da TV; o calendário em si não é alterado.</string>
     <string name="keep">Manter</string>
     <string name="remove_short">Remover</string>
     <string name="step_link">1 Link</string>
@@ -44,7 +44,7 @@
     <string name="step_colour">4 Cor</string>
     <string name="next">Avançar</string>
     <string name="link_hint">Links que começam com webcal:// também funcionam</string>
-    <string name="link_bad">Isso não é um link de calendário. Ele começa com https://, http:// ou webcal://.</string>
+    <string name="link_bad">Link de calendário inválido. Use um endereço iniciado por https://, http:// ou webcal://.</string>
     <string name="link_twice">Esse calendário já está na lista.</string>
     <string name="checking">Verificando o link</string>
     <string name="checked">Verificado: %1$s. O nome é usado apenas nesta lista.</string>

@@ -2,7 +2,7 @@
 
 # Bluetooth Toggle
 
-O Bluetooth Toggle (Liga/desliga Bluetooth) liga e desliga o Bluetooth da TV com um toque. Para o launcher
+O Bluetooth Toggle (Ativar ou desativar Bluetooth) liga e desliga o Bluetooth da TV com um toque. Para o launcher
 [Clean Your TV](../../../../README.pt-BR.md) ele declara um [cartão de módulo](../../modules.md); depois que você responde
 **Mostrar cartão**, o bloco dele mostra "Bluetooth Toggle" com um brilho azul. Em qualquer outra tela inicial de
 Android TV ele é um app comum.

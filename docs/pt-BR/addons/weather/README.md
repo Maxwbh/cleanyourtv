@@ -40,10 +40,10 @@ As escolhas salvas prevalecem sobre esses padrões. Sem escolhas salvas, a pági
 | Opção | Padrão | O que faz |
 |---|---|---|
 | `forecast_days` | `3` | Dias na fileira da previsão depois de hoje, de 3 a 7. Acima de 3, os cartões dos dias dividem a fileira, com nomes de dias abreviados, para que uma semana caiba na tela. |
-| `show_humidity` | `false` | A umidade relativa agora, depois de "Sensação de". |
-| `show_wind` | `false` | A velocidade do vento agora em km/h, depois de "Sensação de" (mph com `temperature_unit` `f`). |
+| `show_humidity` | `false` | A umidade relativa agora, depois de "Sensação térmica de". |
+| `show_wind` | `false` | A velocidade do vento agora em km/h, depois de "Sensação térmica de" (mph com `temperature_unit` `f`). |
 | `temperature_unit` | `c` | `f` mostra graus Fahrenheit na temperatura de agora, na sensação térmica e nas máximas e mínimas dos dias, convertidos da leitura antes do arredondamento. |
-| `show_both_units` | `false` | A temperatura de agora também na outra unidade, no começo da linha "Sensação de" ("22°C · Sensação de 70°"). |
+| `show_both_units` | `false` | A temperatura de agora também na outra unidade, no começo da linha "Sensação térmica de" ("22°C · Sensação térmica de 70°"). |
 
 ## Permissões
 

@@ -3,7 +3,7 @@
 # Segurança
 
 O CleanYourTV conversa com TVs via ADB e instala um launcher nelas, então uma falha de segurança aqui pode
-chegar à sala de estar das pessoas. Relate em particular qualquer coisa que encontrar, não em uma issue pública.
+chegar à sala de estar das pessoas. Relate de forma privada qualquer coisa que encontrar, não em uma issue pública.
 
 ## Como relatar
 

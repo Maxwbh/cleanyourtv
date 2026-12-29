@@ -5,12 +5,12 @@
     <string name="output_speakers">alto-falantes da TV</string>
     <string name="output_fixed">saída de áudio da TV (HDMI ARC ou óptica)</string>
     <string name="allow_title">Permitir acesso ao Bluetooth</string>
-    <string name="allow_detail">Para listar seus fones e perceber quando eles se desconectam. OK para solicitar.</string>
+    <string name="allow_detail">Permite listar seus fones e detectar desconexões. OK para solicitar.</string>
     <string name="not_allowed">Não permitido</string>
     <string name="pair_title">Parear ou conectar fones</string>
     <string name="pair_detail">Abre as configurações de Bluetooth da TV. Antes, coloque os fones em modo de pareamento.</string>
-    <string name="guard_title">Silêncio quando eles desconectarem</string>
-    <string name="guard_detail">Pausa a reprodução e silencia os alto-falantes da TV quando os fones se desconectam, para que o som não vaze para a sala. Reativa o som quando eles voltam.</string>
+    <string name="guard_title">Silenciar ao desconectar os fones</string>
+    <string name="guard_detail">Ao desconectar os fones, a reprodução é pausada e a TV fica sem som. O áudio é restaurado quando os fones são reconectados.</string>
     <string name="guard_detail_fixed">Pausa a reprodução quando os fones se desconectam. O volume desta TV é fixo (ARC ou amplificador), então não é possível também silenciar os alto-falantes.</string>
     <string name="on">Ativado</string>
     <string name="off">Desativado</string>

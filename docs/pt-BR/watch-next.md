@@ -3,7 +3,7 @@
 # Como ler o Continue watching
 
 Um launcher pode mostrar as fileiras que outros apps publicam no Continue watching (Continuar assistindo, ou
-Watch Next) do sistema e nos canais de prévia. Elas ficam no provider de TV, por trás de
+Watch Next) do sistema e nos canais de pré-visualização. Elas ficam no provider de TV, por trás de
 `TvContract.WatchNextPrograms` e `TvContract.PreviewPrograms`.
 
 - **Permissão:** `android.permission.READ_TV_LISTINGS`, uma permissão de tempo de execução. Peça-a com
@@ -46,7 +46,7 @@ Watch Next) do sistema e nos canais de prévia. Elas ficam no provider de TV, po
   `watch_next_type` apareceram todos. Os pôsteres eram `https://`, exceto os `content://` do Jellyfin. As linhas
   permanecem: a mais antiga tinha seis meses, e uma linha de "continuar" estava em 99% do episódio, então um leitor
   filtra por hora de engajamento e progresso.
-  O YouTube não publicou linhas de Watch Next, só canais de prévia ("Recommended for you", "Trending", "YouTube
+  O YouTube não publicou linhas de Watch Next, só canais de pré-visualização ("Recommended for you", "Trending", "YouTube
   Music"). O Stremio (`com.stremio.one`) também não publicou nenhuma; ele mantém um canal de prévia chamado "Continue
   Watching" cujas linhas trazem `last_playback_position_millis` e `duration_millis`, mas nenhuma coluna de data,
   então não podem ser ordenadas nem envelhecidas por tempo.
