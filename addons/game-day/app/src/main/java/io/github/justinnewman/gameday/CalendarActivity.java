@@ -72,7 +72,9 @@ public final class CalendarActivity extends Activity {
                 Schedule.Turn t = repo.next(c, now, zone);
                 String next = t == null ? getString(R.string.nothing_next) : Words.when(t, zone) + ", " + t.topLine;
                 int n = s == null ? 0 : s.entries;
-                sub = getString(R.string.loaded, getResources().getQuantityString(R.plurals.entries, n, n), next);
+                String count = n == 0 ? getString(R.string.no_entries)
+                        : getResources().getQuantityString(R.plurals.entries, n, n);
+                sub = getString(R.string.loaded, count, next);
             }
             main.post(() -> show(c, sub));
         });

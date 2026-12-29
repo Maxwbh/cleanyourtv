@@ -11,10 +11,12 @@
     <string name="none_yet">No calendars yet.</string>
     <string name="none_yet_more">Add a team\'s calendar link (from Stanza, a team\'s website, or Google Calendar\'s \"Secret address in iCal format\"), or set them all at once from a computer with setup.sh.</string>
     <string name="footer">Updated %1$s · %2$s · links are never shown in full</string>
+    <string name="no_calendars">0 calendars</string>
     <plurals name="calendars">
         <item quantity="one">%d calendar</item>
         <item quantity="other">%d calendars</item>
     </plurals>
+    <string name="no_entries">0 events</string>
     <plurals name="entries">
         <item quantity="one">%d entry</item>
         <item quantity="other">%d entries</item>
