@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Fileiras de pré-visualizações</string>
+    <string name="app_name">Prévias dos aplicativos</string>
     <string name="loading">Lendo os canais de pré-visualização…</string>
     <string name="refresh">Atualizar</string>
     <string name="allow_permission">Conceder permissão</string>
@@ -13,8 +13,8 @@
     <string name="error_status">Não foi possível ler os canais de pré-visualização nesta TV.</string>
     <string name="cant_open">Não foi possível abrir esse item.</string>
     <plurals name="summary_counts">
-        <item quantity="one">%1$d canal · %2$d itens · OK abre</item>
-        <item quantity="many">%1$d canais · %2$d itens · OK abre</item>
-        <item quantity="other">%1$d canais · %2$d itens · OK abre</item>
+        <item quantity="one">Canais: %1$d · Itens: %2$d · OK Abrir</item>
+        <item quantity="many">Canais: %1$d · Itens: %2$d · OK Abrir</item>
+        <item quantity="other">Canais: %1$d · Itens: %2$d · OK Abrir</item>
     </plurals>
 </resources>

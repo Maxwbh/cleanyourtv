@@ -1,12 +1,12 @@
 > Tradução para o português do Brasil de [addons/wake-app/README.md](../../../../addons/wake-app/README.md). Em caso de divergência, prevalece a página em inglês.
 
-# Open on wake (Abrir ao ligar)
+# Open on wake (Inicialização automática)
 
 Abre o app que você escolher toda vez que a tela acende, para que a TV acorde direto no YouTube, no seu app de TV
 ao vivo ou no que você assiste primeiro, em vez da tela inicial. Separado do launcher.
 
-Pacote `io.github.luyzfernando08.wakeapp`. Em português do Brasil ele aparece como **Abrir ao ligar** (em inglês: **Open on
-wake**). Na tela Início do cleanyourtv também é um cartão de módulo, **Abrir ao ligar**, que abre suas configurações.
+Pacote `io.github.luyzfernando08.wakeapp`. Em português do Brasil ele aparece como **Inicialização automática** (em inglês: **Open on
+wake**). Na tela Início do cleanyourtv também é um cartão de módulo, **Inicialização automática**, que abre suas configurações.
 
 ## Configurações
 
@@ -14,7 +14,7 @@ Abra o cartão (ou o bloco do próprio app). OK em uma linha muda o valor:
 
 | Configuração | Opções |
 |---|---|
-| Abrir ao ligar | ligado (padrão), desligado |
+| Inicialização automática | ligado (padrão), desligado |
 | App | abre uma grade com todos os apps que um launcher mostraria, exceto telas iniciais; OK em um deles o escolhe. No começo nenhum está escolhido, então nada abre até você escolher |
 | Link | aparece só quando há um definido (veja abaixo); OK o apaga |
 | Esperar após ligar | 0 s (padrão), 3 s, 5 s, 10 s, 15 s |
@@ -30,7 +30,7 @@ reiniciar, o app abre com 8 segundos de atraso, para que a tela inicial já este
 
 Um box ligado por HDMI é mais lento que uma TV com Android embutido: a tela dele acende antes de a TV ter ligado e
 trocado para aquela entrada, então alguns segundos de espera dão tempo para a TV antes de o app iniciar (em um
-Mi Box S a TV levou cerca de sete segundos). Se usado junto com o Chiado (TV Static), defina a espera com a duração
+Mi Box S a TV levou cerca de sete segundos). Se usado junto com o Efeito de TV analógica (TV Static), defina a espera com a duração
 dele ou um pouco mais, para que o app abra depois do efeito.
 
 ## Abrir em um link (um canal, um vídeo)

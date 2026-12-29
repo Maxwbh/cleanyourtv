@@ -2,7 +2,7 @@
 
 # Preview rows
 
-O Preview rows (Fileiras de pré-visualizações) mostra as fileiras que outros apps publicam como canais de pré-visualização do Android TV (`TvContract.PreviewPrograms`, como YouTube, Prime Video, Netflix, DAZN ou Jellyfin) em fileiras de cartões estáticos. Pressionar **OK** em um cartão abre aquele item usando o `intent_uri` dele (ou, na falta, o `app_link_intent_uri` do canal ou o próprio app). Ele nunca reproduz vídeo automaticamente, não roda nenhum serviço em segundo plano e nunca faz consultas periódicas: lê o `TvProvider` somente quando a tela é mostrada ou atualizada.
+O Preview rows (Prévias dos aplicativos) mostra as fileiras que outros apps publicam como canais de pré-visualização do Android TV (`TvContract.PreviewPrograms`, como YouTube, Prime Video, Netflix, DAZN ou Jellyfin) em fileiras de cartões estáticos. Pressionar **OK** em um cartão abre aquele item usando o `intent_uri` dele (ou, na falta, o `app_link_intent_uri` do canal ou o próprio app). Ele nunca reproduz vídeo automaticamente, não roda nenhum serviço em segundo plano e nunca faz consultas periódicas: lê o `TvProvider` somente quando a tela é mostrada ou atualizada.
 
 Para o launcher [Clean Your TV](../../../../README.pt-BR.md) ele declara um [cartão de módulo](../../modules.md): depois que você responde **Mostrar cartão**, o bloco dele mostra "Preview rows · Channel picks" com um brilho azul. Em qualquer outra tela inicial de Android TV ele funciona como um app Leanback independente.
 

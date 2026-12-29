@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Abrir ao ligar</string>
-    <string name="watching">Abrindo um app quando a TV liga</string>
-    <string name="hint">Abre o app que você escolher sempre que a tela acende.</string>
-    <string name="enabled_state">Abrir ao ligar: %1$s</string>
+    <string name="app_name">Inicialização automática</string>
+    <string name="watching">Abertura automática de aplicativo</string>
+    <string name="hint">Abre o aplicativo selecionado ao ligar a TV ou sair do modo de espera.</string>
+    <string name="enabled_state">Inicialização automática: %1$s</string>
     <string name="link_state">Link: %1$s (pressione OK para apagar)</string>
-    <string name="delay_state">Esperar após ligar: %1$d segundos</string>
+    <string name="delay_state">Atraso na inicialização: %1$d s</string>
     <string name="test">Testar agora</string>
     <string name="on">ligado</string>
     <string name="off">desligado</string>
-    <string name="none">nenhum escolhido</string>
-    <string name="choose">Pressione OK para escolher um app</string>
-    <string name="change">Pressione OK para trocar o app</string>
+    <string name="none">nenhum selecionado</string>
+    <string name="choose">Pressione OK para selecionar um aplicativo</string>
+    <string name="change">Pressione OK para trocar o aplicativo</string>
     <string name="missing">%1$s (não instalado)</string>
-    <string name="pick_title">Escolha o app</string>
-    <string name="pick_hint">OK Escolher app · Voltar Cancelar</string>
+    <string name="pick_title">Selecione o aplicativo</string>
+    <string name="pick_hint">OK Selecionar · Voltar Cancelar</string>
 </resources>

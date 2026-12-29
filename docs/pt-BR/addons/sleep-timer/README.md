@@ -4,9 +4,9 @@
 
 Um timer de desligamento para Android TV: escolha 15, 30, 60, 90 ou 120 minutos, e a TV entra em espera quando ele
 acaba. Um minuto antes, uma pequena contagem regressiva aparece por cima do que estiver tocando, com **Mais 15 minutos** e
-**Desligar agora**; se ninguém responder, a TV entra em espera. Voltar fecha o aviso, mas não cancela o timer.
+**Desligar agora**; se ninguém responder, a TV entra em espera. Voltar fecha o aviso, mas não cancela o temporizador.
 
-Pacote `io.github.luyzfernando08.sleeptimer`. Ele aparece como **Sleep Timer** (em português do Brasil: **Desligar**). Na tela
+Pacote `io.github.luyzfernando08.sleeptimer`. Ele aparece como **Sleep Timer** (em português do Brasil: **Temporizador**). Na tela
 inicial do cleanyourtv, ele também é um cartão de módulo, **Sleep Timer**, que abre o seletor. Um botão do controle
 mapeado para sua barra rápida (o `app_keys` do launcher: `hold:178:io.github.luyzfernando08.sleeptimer/.QuickActivity`)
 abre uma pequena barra na parte de baixo, por cima do que estiver tocando: Esquerda/Direita escolhem o tempo, OK a fecha.

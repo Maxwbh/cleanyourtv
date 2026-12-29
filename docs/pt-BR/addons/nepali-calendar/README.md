@@ -22,7 +22,7 @@ tela do próprio calendário; ele não consegue colocar uma data dinâmica no ca
 A tela mostra o relógio, a data como "मंगलबार, कार्तिक १०, २०८३" e "Kartik 10, 2083 BS" e a
 data gregoriana no idioma da TV. A grade mostra o mês BS, começando no domingo, cada dia com seu
 dia gregoriano embaixo; hoje fica marcado, e os sábados, os domingos e os dias nacionais de data fixa ficam em vermelho.
-**Anterior**, **Hoje** e **Próximo** paginam a grade, assim como Canal +/− e Retroceder/Avançar.
+Use **Mês anterior**, **Hoje** e **Próximo mês** para navegar pelo calendário. Também é possível usar os botões Canal +/− e Retroceder/Avançar do controle remoto.
 O dia BS muda à meia-noite local, então mantenha corretos a data, a hora e o fuso horário da TV.
 
 Os dias nacionais são os que têm data BS fixa: Ano Novo (Baishakh 1), Loktantra Diwas

@@ -5,7 +5,7 @@
     <string name="clock_format">Formato do relógio</string>
     <string name="local">Local</string>
     <string name="search_city">Cidade ou fuso horário</string>
-    <string name="search_hint">Pressione OK para digitar; Baixo para escolher uma cidade</string>
+    <string name="search_hint">OK Digitar · ↓ Selecionar cidade</string>
     <string name="no_cities">Nenhuma cidade encontrada</string>
     <string name="change_city">Trocar cidade</string>
     <string name="move_earlier">Mover para a posição anterior</string>
@@ -28,7 +28,7 @@
     <string name="format_24">Formato de 24 horas</string>
     <string name="close">Fechar</string>
     <string name="screensaver">Proteção de tela</string>
-    <string name="preview">Pré-visualização · qualquer botão fecha</string>
+    <string name="preview">Pré-visualização · Pressione qualquer botão para fechar</string>
     <string name="background_option">Fundo: %1$s</string>
     <string name="motion_option">Movimento: %1$s</string>
     <string name="brightness_option">Brilho do relógio: %1$s</string>
@@ -41,7 +41,7 @@
     <string name="medium">Médio</string>
     <string name="bright">Forte</string>
     <string name="tv_screensaver_settings">Configurações de proteção de tela da TV</string>
-    <string name="screensaver_unavailable">Esta TV não oferece configurações de proteção de tela. A pré-visualização continua disponível.</string>
+    <string name="screensaver_unavailable">Configurações da proteção de tela indisponíveis nesta TV. Você ainda pode visualizar o efeito.</string>
     <string name="background">Fundo</string>
     <string name="starfield">Campo de estrelas</string>
     <string name="world_map">Mapa-múndi</string>

@@ -31,7 +31,7 @@
     <string name="sharp_info">Para TVs 4K que exibem os apps em 1080p. Usa mais memória: cerca de 33 MB por foto em 4K.</string>
     <string name="preview">Pré-visualização</string>
     <string name="seconds_per_picture">Tempo por foto: %d segundos</string>
-    <string name="idle_minutes">Iniciar a proteção de tela após: %d minutos</string>
+    <string name="idle_minutes">Iniciar a proteção de tela após: %d min</string>
     <string name="option_web">Fotos do dia do Bing (somente em tela cheia)</string>
     <string name="web_info">100 fotos do dia do Bing guardadas na TV (cerca de 340 MB em uma TV 4K), as mais novas e outras a partir de dezembro de 2023, com 10 trocadas por outras a cada dia. Somente imagens com pelo menos o tamanho do painel da TV, cada uma com seu crédito. Usa bing.com e, uma vez por semana, uma lista de fotos antigas de bing.npanuhin.me, enquanto a proteção de tela está em execução. Desativado: nada é baixado.</string>
     <string name="web_fetching_title">Buscando fotos na web</string>

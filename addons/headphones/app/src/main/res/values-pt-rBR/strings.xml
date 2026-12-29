@@ -5,7 +5,7 @@
     <string name="output_speakers">alto-falantes da TV</string>
     <string name="output_fixed">saída de áudio da TV (HDMI ARC ou óptica)</string>
     <string name="allow_title">Permitir acesso ao Bluetooth</string>
-    <string name="allow_detail">Permite listar seus fones e detectar desconexões. OK para solicitar.</string>
+    <string name="allow_detail">Permite listar seus fones e detectar desconexões. Pressione OK para solicitar a permissão.</string>
     <string name="not_allowed">Não permitido</string>
     <string name="pair_title">Parear ou conectar fones</string>
     <string name="pair_detail">Abre as configurações de Bluetooth da TV. Antes, coloque os fones em modo de pareamento.</string>

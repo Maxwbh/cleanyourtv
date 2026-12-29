@@ -31,10 +31,10 @@ começa com 84 pássaros; o controle ajusta o bando de 24 a 180. A busca de vizi
 
 | Tecla do controle | Ação |
 |---|---|
-| **OK / Enter** | Pausar ou retomar a simulação |
-| **↑** | Adicionar 12 pássaros, até 180 |
-| **↓** | Remover 12 pássaros, até o mínimo de 24 |
-| **Voltar** | Fechar a simulação |
+| **OK / Enter** | Pausar ou continuar a simulação |
+| **↑** | Aumentar a quantidade em 12, até 180 |
+| **↓** | Diminuir a quantidade em 12, até 24 |
+| **Voltar** | Encerrar a simulação |
 
 Os rótulos na tela estão em inglês, italiano e português do Brasil.
 
