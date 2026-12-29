@@ -25,7 +25,7 @@
     <string name="none_yet_detail">Use a linha acima para parear.</string>
     <string name="connected">Conectado</string>
     <string name="connected_battery">Conectado, bateria %1$s</string>
-    <string name="not_connected_detail">Não conectado. OK abre as configurações de Bluetooth para conectar.</string>
+    <string name="not_connected_detail">Não conectado. Pressione OK para abrir o Bluetooth e conectar.</string>
     <string name="unnamed">Dispositivo sem nome</string>
     <string name="heading_several">Vários fones ao mesmo tempo</string>
     <string name="sharing_one_pair">Esta TV envia som para um par de fones Bluetooth por vez. Para dois pares, use um transmissor Bluetooth de conexão dupla na saída de fone ou óptica da TV.</string>

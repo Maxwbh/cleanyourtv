@@ -49,10 +49,10 @@
     <string name="checking">Verificando o link</string>
     <string name="checked">Verificado: %1$s. O nome é usado apenas nesta lista.</string>
     <string name="name_bad">O nome está vazio ou tem mais de 40 caracteres.</string>
-    <string name="colour_hint">Esquerda e Direita para escolher, Cima e Baixo para o tom, OK para salvar · um ponto marca uma cor usada por outro calendário</string>
+    <string name="colour_hint">◀ ▶ Escolher cor · ▲ ▼ Tom · OK Salvar · o ponto marca uma cor usada por outro calendário</string>
     <string name="on_home">Na tela inicial</string>
     <string name="no_entry">Nada nos próximos 7 dias</string>
     <string name="live_now">Ao vivo agora</string>
     <string name="seconds_text">Quanto tempo cada time fica na tela inicial antes do próximo</string>
-    <string name="seconds_hint">De 10 a 120 segundos, de 5 em 5 · OK para salvar</string>
+    <string name="seconds_hint">De 10 a 120 segundos, de 5 em 5 · OK Salvar</string>
 </resources>

@@ -22,13 +22,13 @@
         <item quantity="other">%1$+d dias em relação ao local</item>
     </plurals>
     <string name="local_reference">Datas comparadas com %1$s</string>
-    <string name="controls">Setas para mover · OK para opções da cidade · Voltar para retornar</string>
+    <string name="controls">Setas Mover · OK Opções da cidade · Voltar Sair</string>
     <string name="format_system">Usar a configuração da TV</string>
     <string name="format_12">Formato de 12 horas</string>
     <string name="format_24">Formato de 24 horas</string>
     <string name="close">Fechar</string>
     <string name="screensaver">Proteção de tela</string>
-    <string name="preview">Pré-visualização · qualquer botão retorna</string>
+    <string name="preview">Pré-visualização · qualquer botão fecha</string>
     <string name="background_option">Fundo: %1$s</string>
     <string name="motion_option">Movimento: %1$s</string>
     <string name="brightness_option">Brilho do relógio: %1$s</string>
