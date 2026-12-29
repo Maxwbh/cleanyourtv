@@ -1,4 +1,4 @@
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
     <string name="app_name">TV Inspector</string>
     <string name="intro">What this TV\'s remote sends, and what the TV can play. Handy when you write a tv.json, map a button or file a bug.</string>
     <string name="keys">Remote keys</string>

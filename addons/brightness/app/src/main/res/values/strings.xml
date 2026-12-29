@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
     <string name="app_name">Brightness</string>
     <string name="quick_brightness">Brightness %1$d%%</string>
     <string name="quick_night_brightness">Night brightness %1$d%%</string>
