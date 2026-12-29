@@ -20,4 +20,9 @@
     <string name="abhijit">Abhijit</string>
     <string name="no_sun">Hoje não há nascer nem pôr do sol nesta latitude.</string>
     <string name="sun_times">Nascer do sol %1$s · Pôr do sol %2$s</string>
+    <string name="region_north">Norte da Índia</string>
+    <string name="region_gujarati">Guzerate</string>
+    <string name="region_marathi">Marata</string>
+    <string name="region_tamil">Tâmil</string>
+    <string name="region_bengali">Bengali</string>
 </resources>

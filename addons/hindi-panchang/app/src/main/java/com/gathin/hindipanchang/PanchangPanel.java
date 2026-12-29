@@ -345,7 +345,7 @@ final class PanchangPanel extends FrameLayout {
 
             btnTodayPin = makePillButton(todayPillLabel(), v -> jumpToToday());
             btnTodayPin.setId(View.generateViewId());
-            btnTodayPin.setContentDescription("Jump to Today");
+            btnTodayPin.setContentDescription(getContext().getString(R.string.jump_today));
 
             btnSettingsGear = new CircleIconButtonView(context, CircleIconButtonView.TYPE_SETTINGS, v -> {
                 if (callbacks != null) callbacks.onOpenSettingsRequested();
@@ -1047,7 +1047,8 @@ final class PanchangPanel extends FrameLayout {
     private void rebuildCalendarAndHeader() {
         if (btnLocationChip != null) {
             btnLocationChip.setText(formatLocationChipText(place, selectedDate, langMode));
-            btnLocationChip.setContentDescription("Location " + place.name + ", timezone " + place.timezone);
+            btnLocationChip.setContentDescription(
+                    getContext().getString(R.string.location_description, place.name, place.timezone));
         }
 
         LocalDate today = LocalDate.now(place.zoneId());
