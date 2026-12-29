@@ -13,5 +13,5 @@
     <string name="now">Desligar agora</string>
     <string name="service_label">Temporizador</string>
     <string name="service_description">Coloca a TV em modo de espera ao fim da contagem. Não acessa o conteúdo da tela.</string>
-    <string name="quick_hint">◀ ▶ Definir duração · OK Confirmar</string>
+    <string name="quick_hint">◀ ▶ Ajustar duração · OK Fechar</string>
 </resources>

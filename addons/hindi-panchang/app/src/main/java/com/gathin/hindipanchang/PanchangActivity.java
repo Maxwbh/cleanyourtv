@@ -58,26 +58,23 @@ public final class PanchangActivity extends Activity {
         LocationStore.Place suggested = LocationStore.load(this);
         String langLabel = langName(LocationStore.getLang(this));
         new AlertDialog.Builder(this, android.R.style.Theme_DeviceDefault_Dialog_Alert)
-                .setTitle("स्वागत है · Setup City & Language")
-                .setMessage("Sunrise, Sunset, and Muhurat timings depend on your exact city.\n\n"
-                        + "Timezone (" + suggested.timezone + ") alone cannot identify your city "
-                        + "(e.g. Asia/Kolkata covers all of India).\n"
-                        + "Approximate fallback: " + suggested.displayLabel() + "\n"
-                        + "Language: " + langLabel)
-                .setPositiveButton("शहर चुनें (Choose City)", (d, w) -> showCityPickerMenu(false))
-                .setNeutralButton("Language: " + langLabel, (d, w) -> {
+                .setTitle(R.string.setup_title)
+                .setMessage(getString(R.string.setup_message,
+                        suggested.timezone, suggested.displayLabel(), langLabel))
+                .setPositiveButton(R.string.setup_choose_city, (d, w) -> showCityPickerMenu(false))
+                .setNeutralButton(getString(R.string.setup_language, langLabel), (d, w) -> {
                     LocationStore.cycleLang(this);
                     panel.reloadSettings();
                     showFirstLaunchCityPrompt();
                 })
-                .setNegativeButton("अनुमानित रखें (Use Approx.)", (d, w) -> LocationStore.save(this, suggested))
+                .setNegativeButton(R.string.setup_use_approx, (d, w) -> LocationStore.save(this, suggested))
                 .show();
     }
 
-    private static String langName(int lang) {
-        if (lang == LocationStore.LANG_HINDI) return "हिन्दी (Hindi)";
-        if (lang == LocationStore.LANG_ENGLISH) return "English";
-        return "हिन्दी + English";
+    private String langName(int lang) {
+        if (lang == LocationStore.LANG_HINDI) return getString(R.string.lang_hindi);
+        if (lang == LocationStore.LANG_ENGLISH) return getString(R.string.lang_english);
+        return getString(R.string.lang_both);
     }
 
     private void showSettingsMenu() {

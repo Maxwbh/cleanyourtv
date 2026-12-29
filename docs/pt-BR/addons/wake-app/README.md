@@ -14,10 +14,10 @@ Abra o cartão (ou o bloco do próprio app). OK em uma linha muda o valor:
 
 | Configuração | Opções |
 |---|---|
-| Inicialização automática | ligado (padrão), desligado |
+| Inicialização automática | ativada (padrão), desativada |
 | App | abre uma grade com todos os apps que um launcher mostraria, exceto telas iniciais; OK em um deles o escolhe. No começo nenhum está escolhido, então nada abre até você escolher |
 | Link | aparece só quando há um definido (veja abaixo); OK o apaga |
-| Esperar após ligar | 0 s (padrão), 3 s, 5 s, 10 s, 15 s |
+| Atraso na inicialização | 0 s (padrão), 3 s, 5 s, 10 s, 15 s |
 | Testar agora | abre o app escolhido uma vez |
 
 Escolher outro app apaga o link, já que um link pertence ao app para o qual foi feito.

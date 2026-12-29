@@ -1,9 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Calendário hindu (Panchang)</string>
+    <string name="app_name">Panchang hindu</string>
     <string name="prev_month">◀ Mês anterior</string>
     <string name="today_btn">Hoje</string>
     <string name="next_month">Próximo mês ▶</string>
     <string name="screensaver">Proteção de tela</string>
     <string name="screensaver_missing">Configurações da proteção de tela indisponíveis nesta TV.</string>
+    <string name="setup_title">Configurar cidade e idioma</string>
+    <string name="setup_message">Os horários do nascer e do pôr do sol e os períodos auspiciosos (muhurat) dependem da sua localização.\n\nO fuso horário (%1$s) não é suficiente para identificar sua cidade.\n\nLocalização sugerida: %2$s\nIdioma do calendário: %3$s</string>
+    <string name="setup_choose_city">Escolher cidade</string>
+    <string name="setup_language">Idioma: %1$s</string>
+    <string name="setup_use_approx">Usar localização sugerida</string>
+    <string name="lang_hindi">Híndi</string>
+    <string name="lang_english">Inglês</string>
+    <string name="lang_both">Híndi e inglês</string>
 </resources>

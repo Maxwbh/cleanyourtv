@@ -5,5 +5,13 @@
     <string name="next_month">अगला माह · Next ▶</string>
     <string name="screensaver">स्क्रीनसेवर · Screensaver</string>
     <string name="screensaver_missing">Screensaver settings are not available on this TV</string>
+    <string name="setup_title">स्वागत है · Setup City &amp; Language</string>
+    <string name="setup_message">Sunrise, Sunset, and Muhurat timings depend on your exact city.\n\nTimezone (%1$s) alone cannot identify your city (e.g. Asia/Kolkata covers all of India).\nApproximate fallback: %2$s\nLanguage: %3$s</string>
+    <string name="setup_choose_city">शहर चुनें (Choose City)</string>
+    <string name="setup_language">Language: %1$s</string>
+    <string name="setup_use_approx">अनुमानित रखें (Use Approx.)</string>
+    <string name="lang_hindi">हिन्दी (Hindi)</string>
+    <string name="lang_english">English</string>
+    <string name="lang_both">हिन्दी + English</string>
 </resources>
 

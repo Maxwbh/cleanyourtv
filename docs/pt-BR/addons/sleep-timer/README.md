@@ -2,7 +2,7 @@
 
 # Sleep Timer
 
-Um timer de desligamento para Android TV: escolha 15, 30, 60, 90 ou 120 minutos, e a TV entra em espera quando ele
+Um temporizador de desligamento para Android TV: escolha 15, 30, 60, 90 ou 120 minutos, e a TV entra em espera quando ele
 acaba. Um minuto antes, uma pequena contagem regressiva aparece por cima do que estiver tocando, com **Mais 15 minutos** e
 **Desligar agora**; se ninguém responder, a TV entra em espera. Voltar fecha o aviso, mas não cancela o temporizador.
 
@@ -10,7 +10,7 @@ Pacote `io.github.luyzfernando08.sleeptimer`. Ele aparece como **Sleep Timer** (
 inicial do cleanyourtv, ele também é um cartão de módulo, **Sleep Timer**, que abre o seletor. Um botão do controle
 mapeado para sua barra rápida (o `app_keys` do launcher: `hold:178:io.github.luyzfernando08.sleeptimer/.QuickActivity`)
 abre uma pequena barra na parte de baixo, por cima do que estiver tocando: Esquerda/Direita escolhem o tempo, OK a fecha.
-`.BedtimeActivity` no lugar dela é a hora de dormir em um só toque: um timer de 30 minutos mais o modo noturno do
+`.BedtimeActivity` no lugar dela é a hora de dormir em um só toque: um temporizador de 30 minutos mais o modo noturno do
 complemento Brightness, quando ele está instalado, ambos desligados de novo no toque seguinte. O seletor mostra quando a
 TV vai desligar e pode cancelar o timer.
 
@@ -52,7 +52,7 @@ dormir; por isso, o app tem um serviço de acessibilidade que faz essa única co
 Em um box ligado por HDMI, dormir também desliga a TV quando o box está com o HDMI-CEC ligado: o Android envia
 `<Inactive Source>`, espera as ações CEC pendentes terminarem e então envia `<Standby>` para a TV, exatamente como
 na tecla liga/desliga do controle. Um detalhe, visto no Mi Box S: por alguns segundos depois de acordar, o box executa uma
-ação de "one touch play" (reprodução com um toque) que segura o `<Standby>`, então só o box dorme. Um timer de 15 minutos
+ação de "one touch play" (reprodução com um toque) que segura o `<Standby>`, então só o box dorme. Um temporizador de 15 minutos
 ou mais nunca passa por isso.
 
 ## Instalar
@@ -70,7 +70,7 @@ powershell -ExecutionPolicy Bypass -File addons\sleep-timer\build-and-install.ps
 ```
 
 Depois, pressione Home e responda **Mostrar cartão** se quiser o cartão; Manter oculto deixa um bloco de app comum. Para
-testar sem esperar, as primeiras linhas de `build-and-install.sh` têm um comando adb para um timer de 70 segundos.
+testar sem esperar, as primeiras linhas de `build-and-install.sh` têm um comando adb para um temporizador de 70 segundos.
 
 ## Permissões
 
@@ -83,11 +83,11 @@ testar sem esperar, as primeiras linhas de `build-and-install.sh` têm um comand
   continuamente.
 - **Iniciar com o sistema** (`RECEIVE_BOOT_COMPLETED`): restaura os alarmes salvos depois de reiniciar.
 - **Alarmes exatos** (`SCHEDULE_EXACT_ALARM`), concedida com `appops` onde existe (Android 12+), para que o
-  timer dispare no minuto certo; sem ela, o alarme pode chegar alguns minutos atrasado.
+  temporizador dispare no minuto certo; sem ela, o alarme pode chegar alguns minutos atrasado.
 - **Início automático** (`AUTO_START` ou `APP_AUTO_START`, só TCL), concedida com `appops` e salva com
   `appops write-settings`: sem isso, o TclAppBoot da TCL se recusa a vincular o `SleepService` enquanto o app não está
-  em execução, e o timer termina sem colocar a TV em espera. Outras TVs não têm essa operação e a ignoram.
-- Nenhuma permissão de rede ou armazenamento. Alarmes conduzem o timer; o complemento não executa um serviço de app em
+  em execução, e o temporizador termina sem colocar a TV em espera. Outras TVs não têm essa operação e a ignoram.
+- Nenhuma permissão de rede ou armazenamento. Alarmes conduzem o temporizador; o complemento não executa um serviço de app em
   primeiro plano nem fica consultando configurações.
 - **`AlarmReceiver`** é exportado apenas para quem tem `WRITE_SECURE_SETTINGS`, que o shell do adb tem e
   apps comuns não conseguem obter, para a ação de teste acima. **`TimerActivity`** (exportada) é o bloco e o cartão; `QuickActivity` e `BedtimeActivity` (exportadas) respondem a um botão do controle.

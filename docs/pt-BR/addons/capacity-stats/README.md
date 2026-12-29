@@ -30,8 +30,8 @@ contadores globais de CPU para apps comuns, então o monitor não exibe uma porc
 
 ## Fechar apps em segundo plano
 
-**Fechar apps** tira um novo retrato de diagnóstico e lista os apps de TV ativados que têm um
-processo residente, incluindo a tela inicial e apps pré-instalados como o YouTube. Processos em cache contam
+Ao selecionar **Fechar apps**, o complemento atualiza o diagnóstico e lista os aplicativos de TV habilitados que
+possuem processos em memória, incluindo a tela inicial e apps pré-instalados como o YouTube. Processos em cache contam
 como residentes; isso não significa que um app esteja reproduzindo algo ou visível. Apps sem processo, apps
 desativados e apps com parada forçada são omitidos. A tabela de processos também inclui serviços ativos sem
 ícone na TV. No Android 8–13, selecione os apps elegíveis, revise

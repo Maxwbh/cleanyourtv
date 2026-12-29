@@ -16,12 +16,12 @@ Abra o cartão (ou o bloco do próprio app). OK em uma linha muda o valor:
 | Configuração | Opções |
 |---|---|
 | Efeito ao ligar | ligado (padrão), desligado |
-| Estilo | chiado (padrão), barras coloridas, sem sinal, aleatório |
+| Estilo | chuvisco (padrão), barras coloridas, sem sinal, aleatório |
 | Som | com som (padrão), sem som |
 | Duração | 3 s (padrão), 5 s, 10 s |
 | Testar agora | reproduz uma vez |
 
-Os estilos: **chiado**, estática de contornos duros com uma faixa escura descendo e um chiado sonoro; **barras
+Os estilos: **chuvisco**, estática de contornos duros com uma faixa escura descendo e um chiado sonoro; **barras
 coloridas**, um padrão de teste SMPTE 75% com um tom de 1 kHz; **sem sinal**, a tela azul de uma TV antiga com
 textos em blocos (um "CANAL 03" verde no canto, "SEM SINAL" piscando no meio, linhas de varredura e cantos escuros de
 tubo), sem som; e **aleatório**, um dos três a cada vez.
