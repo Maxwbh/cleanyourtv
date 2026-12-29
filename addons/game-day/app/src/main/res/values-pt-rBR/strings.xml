@@ -10,11 +10,13 @@
     <string name="none_yet">Nenhum calendário ainda.</string>
     <string name="none_yet_more">Adicione o link do calendário de um time (do Stanza, do site do time ou o \"Endereço secreto no formato iCal\" do Google Agenda) ou configure todos de uma vez pelo computador com o setup.sh.</string>
     <string name="footer">Atualizado %1$s · %2$s · os links nunca são exibidos por completo</string>
+    <string name="no_calendars">0 calendários</string>
     <plurals name="calendars">
         <item quantity="one">%d calendário</item>
         <item quantity="many">%d calendários</item>
         <item quantity="other">%d calendários</item>
     </plurals>
+    <string name="no_entries">0 eventos</string>
     <plurals name="entries">
         <item quantity="one">%d evento</item>
         <item quantity="many">%d eventos</item>
@@ -24,7 +26,7 @@
     <string name="failed">Última atualização: %1$s. %2$s. Exibindo essa cópia.</string>
     <string name="failed_never">Não foi possível carregar: %1$s.</string>
     <string name="help_title">Pelo computador</string>
-    <string name="help_text">É mais fácil colar links longos do que digitá-los com o controle. Em um computador com este repositório e acesso ADB à TV, coloque um calendário por linha em addons/game-day/calendars.txt, no formato\n\nsport | name | link\n\ne execute\n\nTV_HOST=&lt;ip da tv&gt; addons/game-day/setup.sh\n\n(setup.ps1 no Windows). Isso substitui esta lista e mostra o resultado do carregamento de cada calendário. Os links nunca são exibidos.</string>
+    <string name="help_text">É mais fácil colar links longos do que digitá-los com o controle. Em um computador com este repositório e acesso ADB à TV, coloque um calendário por linha em addons/game-day/calendars.txt, no formato\n\nesporte | nome | link\n\ne execute\n\nTV_HOST=&lt;ip da tv&gt; addons/game-day/setup.sh\n\n(setup.ps1 no Windows). Isso substitui esta lista e mostra o resultado do carregamento de cada calendário. Os links nunca são exibidos.</string>
     <string name="ok">OK</string>
     <string name="sport">Esporte</string>
     <string name="colour">Cor</string>

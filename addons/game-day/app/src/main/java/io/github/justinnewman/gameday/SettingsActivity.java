@@ -112,7 +112,8 @@ public final class SettingsActivity extends Activity {
             }
             int turn = repo.turnSeconds();
             String footerText = getString(R.string.footer, Words.ago(this, now, updated),
-                    getResources().getQuantityString(R.plurals.calendars, rows.size(), rows.size()));
+                    rows.isEmpty() ? getString(R.string.no_calendars)
+                            : getResources().getQuantityString(R.plurals.calendars, rows.size(), rows.size()));
             main.post(() -> show(rows, turn, footerText));
         });
     }

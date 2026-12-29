@@ -66,7 +66,7 @@ Com o controle: abra o Game Day, **Adicionar calendário**, e digite ou cole o l
 por isso existe também um script.
 
 De um computador: copie `calendars.example.txt` para `calendars.txt` (ignorado pelo git: os links são segredos),
-coloque um calendário por linha no formato `sport | name | link`, opcionalmente `| colour`, e execute
+coloque um calendário por linha no formato `esporte | nome | link`, opcionalmente `| cor`, e execute
 
 ```bash
 TV_HOST=<tv ip> addons/game-day/setup.sh        # Windows: addons\game-day\setup.ps1 -TvHost <tv ip>
