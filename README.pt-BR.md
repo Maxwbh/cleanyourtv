@@ -27,7 +27,7 @@ Não é necessário root, reinstalar o firmware ou utilizar um cabo USB. Os apli
 
 Esta página apresenta os principais recursos e como utilizá-los. Cada modelo de TV, região e versão de firmware possui sua própria lista de aplicativos e limitações. Por isso, verifique primeiro as informações específicas da sua TV.
 
-Em caso de divergência, prevalece o [README em inglês](README.md). As observações específicas de cada modelo estão disponíveis na [lista de TVs compatíveis](examples/README.md).
+Os guias traduzidos estão reunidos em [docs/pt-BR](docs/pt-BR/README.md). Em caso de divergência, prevalece o [README em inglês](README.md). As observações específicas de cada modelo estão disponíveis na [lista de TVs compatíveis](examples/README.md).
 
 > [!WARNING]
 > **Sua TV é Samsung, LG, Roku ou de outra marca que não utiliza Android?**
@@ -55,7 +55,7 @@ O CleanYourTV não publica aplicativos em nenhuma loja de aplicativos, e clean-y
 
 ## Como funciona
 
-As As Android TVs têm a mesma ponte de depuração (ADB) dos celulares Android. Ative a depuração USB nas
+As Android TVs têm a mesma ponte de depuração (ADB) dos celulares Android. Ative a depuração USB nas
 opções do desenvolvedor da TV, autorize seu computador uma única vez e o restante é feito com ferramentas
 padrão do Android:
 
@@ -149,7 +149,7 @@ com mais listas, cada uma com um link para seus modelos no site:
 
 Sua TV não está na lista? O prompt identifica os aplicativos desnecessários por conta própria. Depois, adicione
 sua lista para que a próxima pessoa com o mesmo modelo não precise repetir esse trabalho:
-[CONTRIBUTING.md](CONTRIBUTING.md).
+[docs/pt-BR/CONTRIBUTING.md](docs/pt-BR/CONTRIBUTING.md).
 
 ## Fazendo manualmente
 
@@ -167,7 +167,7 @@ o Google TV Streamer), faça o pareamento uma vez usando o `adb` padrão. Depois
 `adb tcpip 5555` para abrir a porta — o que normalmente dura apenas até a TV reiniciar — ou mantê-la fechada:
 configure `TV_ADB_BINARY` para apontar para esse mesmo `adb` e `TV_HOST` para a porta exibida na tela de
 Depuração sem fio. Assim, as ferramentas acessam a TV pela conexão pareada, sem que nada fique escutando
-na porta 5555 ([tools/native-adb.md](tools/native-adb.md)). O guia de [solução de problemas](docs/TROUBLESHOOTING.md#connecting)
+na porta 5555 ([tools/native-adb.md](tools/native-adb.md)). O guia de [solução de problemas](docs/pt-BR/TROUBLESHOOTING.md#conexão)
 explica as duas opções e as etapas de pareamento.
 
 ```bash
@@ -269,7 +269,7 @@ enquanto clientes de ACR conseguem analisar a tela sem sequer ter permissão de 
 possível recurso de voz, ACR e telemetria:
 `TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/privacy.py`. A opção `--write` transforma os resultados
 em uma lista normal de remoção de aplicativos. O que essa auditoria não consegue fazer é provar a intenção
-por trás de cada recurso: [docs/privacy.md](docs/privacy.md) explica o motivo.
+por trás de cada recurso: [docs/pt-BR/privacy.md](docs/pt-BR/privacy.md) explica o motivo.
 
 ## O launcher
 
@@ -277,7 +277,7 @@ Uma tela inicial nativa e leve para Android TV: **cerca de 609 KB**, feita em Ja
 com 1 GB de RAM. Sem blur, sem vídeo, sem permissão de rede e sem serviços em segundo plano. A **TV** precisa
 ter Android 8.0 (API 26) ou superior, conforme o `minSdk` em
 [`launcher/app/build.gradle`](launcher/app/build.gradle). O que ainda funciona em modelos mais antigos está
-explicado em [Solução de problemas](docs/TROUBLESHOOTING.md).
+explicado em [Solução de problemas](docs/pt-BR/TROUBLESHOOTING.md).
 
 | Recurso | Como funciona |
 |---|---|
@@ -285,16 +285,16 @@ explicado em [Solução de problemas](docs/TROUBLESHOOTING.md).
 | **Configurações na TV** | Mantenha OK pressionado em Configurações para abrir as configurações do launcher. Opcionalmente, `launcher_settings_button` faz com que um clique normal as abra diretamente; as configurações da TV continuam disponíveis na página de configurações e no bloco do aplicativo correspondente. |
 | **36 idiomas** | Segue o idioma da TV, com layout totalmente espelhado da direita para a esquerda em hebraico. |
 | **Temas** | Plano de fundo, papel de parede e layout definidos em um `config.json` enviado pelo Wi-Fi, sem recompilação. 37 temas estão incluídos em [`themes/`](themes/), incluindo o `default/` integrado. |
-| **Biblioteca de aplicativos** | Opcional: permite navegar por todos os aplicativos instalados e adicionar ou remover atalhos da tela inicial. Consulte [o guia da biblioteca de aplicativos](docs/app-library.md). |
+| **Biblioteca de aplicativos** | Opcional: permite navegar por todos os aplicativos instalados e adicionar ou remover atalhos da tela inicial. Consulte [o guia da biblioteca de aplicativos](docs/pt-BR/app-library.md). |
 | **Menu dos blocos** | Ativado por padrão (`tile_menu`): mantenha OK pressionado em um bloco para acessar Mover, Remover da tela inicial e Informações do app. Se estiver desativado, manter OK pressionado abre Informações do app. |
-| **Cartões de módulos** | Qualquer aplicativo de TV pode oferecer seu próprio bloco; você aprova cada um apenas uma vez. Consulte [`docs/modules.md`](docs/modules.md). |
+| **Cartões de módulos** | Qualquer aplicativo de TV pode oferecer seu próprio bloco; você aprova cada um apenas uma vez. Consulte [`docs/pt-BR/modules.md`](docs/pt-BR/modules.md). |
 | **Complementos** | Aplicativos opcionais que se integram como cartões de módulos, armazenados em [`addons/`](addons/) e nunca incorporados ao launcher. |
 | **Proteção de tela com relógio** | Um relógio em movimento sobre o brilho ambiente, para evitar marcas permanentes na tela. |
 | **Teclas do controle remoto** | Mantém funcionando os botões de Entradas, YouTube e engrenagem mesmo depois que o launcher original é removido. |
 
 Temas, opções e complementos, todos com capturas de tela: [cleanyour.tv/addons](https://cleanyour.tv/addons).
 
-**Saiba mais:** [docs/launcher.md](docs/launcher.md) explica cada linha da página de configurações do launcher,
+**Saiba mais:** [docs/pt-BR/launcher.md](docs/pt-BR/launcher.md) explica cada linha da página de configurações do launcher,
 como alterar a tela inicial padrão, os idiomas, as teclas do controle remoto, a proteção de tela com relógio,
 a navegação e como compilar o projeto por conta própria.
 
@@ -314,7 +314,7 @@ TV_HOST=192.168.1.50 tools/restore.sh examples/<your tv>/debloat.txt com.google.
 | **O launcher continua instalado** | Se quiser removê-lo, faça isso em Configurações → Apps na própria TV. |
 | **Está sem computador?** | Se não conseguir acessar a TV, a própria tela Configurações → Apps permite reativar os pacotes. |
 
-**Saiba mais:** [docs/restore.md](docs/restore.md) explica o que o registro armazena, quando o argumento
+**Saiba mais:** [docs/pt-BR/restore.md](docs/pt-BR/restore.md) explica o que o registro armazena, quando o argumento
 do launcher original é necessário e o que acontece quando não existe um registro.
 
 ## Depois de uma atualização de firmware
@@ -328,13 +328,13 @@ com a lista aplicada. A opção `--fix` restaura as alterações:
 TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/<your tv>/debloat.txt
 ```
 
-**Saiba mais:** [docs/firmware-updates.md](docs/firmware-updates.md) explica os códigos de saída, uma
+**Saiba mais:** [docs/pt-BR/firmware-updates.md](docs/pt-BR/firmware-updates.md) explica os códigos de saída, uma
 verificação semanal, o que `--fix` altera, quais TVs mantêm o launcher original como tela inicial e quais
 listas desativam o atualizador.
 
 ## Quando algo dá errado
 
-A lista completa de problemas que encontramos está em [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md).
+A lista completa de problemas que encontramos está em [docs/pt-BR/TROUBLESHOOTING.md](docs/pt-BR/TROUBLESHOOTING.md).
 Estes são os três pontos mais importantes:
 
 - 🍎 **O macOS bloqueia `adb connect`** ("No route to host") por causa das permissões de privacidade da
@@ -349,7 +349,7 @@ Estes são os três pontos mais importantes:
     configuração, ela pertence ao `setupwraith`, e desativá-lo apagará essa rede. Conecte-se novamente em
     Configurações antes; `tools/disable.sh` ignora o `setupwraith` até que você faça isso.
   - Nos Chromecasts do Google e no Google TV Streamer, isso também impede a transmissão de conteúdo pelo
-    celular. Consulte [Solução de problemas](docs/TROUBLESHOOTING.md).
+    celular. Consulte [Solução de problemas](docs/pt-BR/TROUBLESHOOTING.md).
   - Já ficou preso nessa situação? Execute
     `tools/tv.py 'pm enable --user 0 com.google.android.apps.tv.launcherx'`.
 
@@ -384,7 +384,7 @@ em pequenos grupos e o script de restauração deve estar pronto. A própria tel
 permite reativar pacotes, mesmo sem as ferramentas. Se a TV não iniciar o suficiente para permitir isso,
 normalmente é possível recuperá-la com uma restauração de fábrica pelo menu de recuperação.
 
-Mais informações: [docs/faq.md](docs/faq.md#is-this-safe-can-it-brick-the-tv)
+Mais informações: [docs/pt-BR/faq.md](docs/pt-BR/faq.md#isso-é-seguro-pode-inutilizar-a-tv)
 
 </details>
 
@@ -415,7 +415,7 @@ Mantenha OK pressionado em **Configurações** (no canto superior direito) e esc
 Pressione OK para selecionar um aplicativo, use as setas para movê-lo, pressione Voltar para posicioná-lo
 e Voltar novamente para finalizar. Manter OK pressionado em um bloco também oferece a opção **Mover**
 (`tile_menu`, ativada por padrão), que seleciona o aplicativo imediatamente. Mais informações:
-[docs/launcher.md](docs/launcher.md#launcher-settings-and-the-default-home)
+[docs/pt-BR/launcher.md](docs/pt-BR/launcher.md#configurações-do-launcher-e-a-tela-inicial-padrão)
 
 </details>
 
@@ -425,7 +425,7 @@ e Voltar novamente para finalizar. Manter OK pressionado em um bloco também ofe
 Sim, usando uma conexão privada pelo [Tailscale](https://tailscale.com), em vez de estar na mesma rede Wi-Fi.
 Você pode instalar o Tailscale na TV da outra pessoa e compartilhar o acesso com ela, ou usar um computador
 ou Apple TV na casa dela para encaminhar a conexão. Nunca faça isso abrindo a porta ADB no roteador dela.
-Veja o passo a passo em [docs/REMOTE.md](docs/REMOTE.md).
+Veja o passo a passo em [docs/pt-BR/REMOTE.md](docs/pt-BR/REMOTE.md).
 
 </details>
 
@@ -444,7 +444,7 @@ porta quando terminar:
    `python3 tools/adb-closed.py <tv ip>` deve informar que a porta está fechada.
 
 O launcher continua funcionando sem a depuração ativada. Mais informações, incluindo como verificar a
-própria porta da Depuração sem fio: [docs/faq.md](docs/faq.md#isnt-adb-access-a-security-hole)
+própria porta da Depuração sem fio: [docs/pt-BR/faq.md](docs/pt-BR/faq.md#o-acesso-adb-não-é-uma-falha-de-segurança)
 
 </details>
 
@@ -458,7 +458,7 @@ esse resolvedor passa a receber todas as consultas DNS feitas pela TV, e isso n�
 YouTube.
 
 Mais informações, incluindo os dois comandos necessários e como voltar à configuração anterior:
-[docs/faq.md](docs/faq.md#can-it-block-ads-inside-apps-too)
+[docs/pt-BR/faq.md](docs/pt-BR/faq.md#também-dá-para-bloquear-anúncios-dentro-dos-aplicativos)
 
 </details>
 
@@ -471,7 +471,7 @@ diagnóstico antes de remover os aplicativos; em algumas TVs, a própria página
 durante o processo.
 
 Mais informações, com os caminhos para Google TV, Android TV e Fire OS:
-[docs/faq.md](docs/faq.md#are-there-switches-in-the-tvs-own-settings-worth-flipping-too)
+[docs/pt-BR/faq.md](docs/pt-BR/faq.md#há-opções-nas-próprias-configurações-da-tv-que-também-vale-a-pena-mudar)
 
 </details>
 
@@ -510,7 +510,7 @@ Em 20 de novembro, eram 59 mil estrelas e 7,8 mil forks. As listas agora abrange
 ## Como contribuir
 
 A contribuição mais útil é a lista de remoção de aplicativos da sua TV. Assim, a próxima pessoa com o mesmo
-modelo não precisará descobrir tudo novamente. [CONTRIBUTING.md](CONTRIBUTING.md) explica o formato e os
+modelo não precisará descobrir tudo novamente. [docs/pt-BR/CONTRIBUTING.md](docs/pt-BR/CONTRIBUTING.md) explica o formato e os
 testes solicitados. Se você for contribuir usando um agente de programação, [AGENTS.md](AGENTS.md) apresenta
 as mesmas regras para ele.
 
@@ -537,7 +537,7 @@ As pessoas cujo trabalho faz parte deste repositório:
 |---|---|
 | **Dúvidas sobre sua TV** | [GitHub Discussions](https://github.com/Gathin23/cleanyourtv/discussions) |
 | **Imprensa e outras consultas** | [hello@itsgathin.com](mailto:hello@itsgathin.com) |
-| **Problemas de segurança** | Faça uma denúncia privada pela aba [Security](https://github.com/Gathin23/cleanyourtv/security). Consulte também [`SECURITY.md`](SECURITY.md). |
+| **Problemas de segurança** | Faça uma denúncia privada pela aba [Security](https://github.com/Gathin23/cleanyourtv/security). Consulte também [`docs/pt-BR/SECURITY.md`](docs/pt-BR/SECURITY.md). |
 
 ## Informações legais
 
