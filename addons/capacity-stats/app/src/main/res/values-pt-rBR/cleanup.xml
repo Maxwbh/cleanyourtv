@@ -2,7 +2,7 @@
 <resources>
     <string name="protected_apps">Apps protegidos</string>
     <string name="no_apps_to_close">Não há apps disponíveis para fechar.</string>
-    <string name="close_apps">Fechar apps em segundo plano</string>
+    <string name="close_apps">Fechar apps</string>
     <string name="exceptions">Exceções</string>
     <string name="exceptions_title">Exceções · apps marcados continuam abertos</string>
     <string name="app_settings">Configurações do app</string>
