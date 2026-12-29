@@ -16,6 +16,6 @@
     <string name="save">Salvar</string>
     <string name="cancel">Cancelar</string>
     <string name="screensaver">Configurações de proteção de tela do sistema</string>
-    <string name="screensaver_missing">As configurações de proteção de tela não estão disponíveis nesta TV.</string>
+    <string name="screensaver_missing">Configurações da proteção de tela indisponíveis nesta TV.</string>
     <string name="timing_note">Pôr do sol aproximado; não corresponde aos horários de acendimento das velas nem da Havdalá.</string>
 </resources>

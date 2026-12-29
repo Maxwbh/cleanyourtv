@@ -8,7 +8,7 @@
     <string name="city">Cidade</string>
     <string name="region">Região</string>
     <string name="screensaver">Proteção de tela</string>
-    <string name="screensaver_missing">As configurações de proteção de tela não estão disponíveis nesta TV.</string>
+    <string name="screensaver_missing">Configurações da proteção de tela indisponíveis nesta TV.</string>
     <string name="tithi">Tithi</string>
     <string name="nakshatra">Nakshatra</string>
     <string name="yoga">Yoga</string>
