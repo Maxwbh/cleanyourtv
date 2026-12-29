@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fileiras de prévias</string>
+    <string name="loading">Lendo os canais de prévia…</string>
+    <string name="refresh">Atualizar</string>
+    <string name="allow_permission">Conceder permissão</string>
+    <string name="open_settings">Informações do app</string>
+    <string name="permission_needed_title">É necessária a permissão de programação da TV</string>
+    <string name="permission_needed_body">Permita READ_TV_LISTINGS para ler os canais de prévia publicados pelos apps desta TV.\n\nVocê também pode concedê-la via ADB:\nadb shell pm grant io.github.jain05vaibhav.previewrows android.permission.READ_TV_LISTINGS</string>
+    <string name="permission_denied_status">Permissão negada: conceda READ_TV_LISTINGS para exibir as fileiras de prévias.</string>
+    <string name="empty_title">Nenhuma fileira de prévias encontrada</string>
+    <string name="empty_body">Os apps desta TV não retornaram nenhum programa de prévia pesquisável. Alguns apps não publicam canais de prévia ou publicam apenas fileiras não pesquisáveis.</string>
+    <string name="error_status">Não foi possível ler os canais de prévia nesta TV.</string>
+    <string name="cant_open">Não foi possível abrir esse item.</string>
+    <plurals name="summary_counts">
+        <item quantity="one">%1$d canal · %2$d itens · OK abre</item>
+        <item quantity="many">%1$d canais · %2$d itens · OK abre</item>
+        <item quantity="other">%1$d canais · %2$d itens · OK abre</item>
+    </plurals>
+</resources>

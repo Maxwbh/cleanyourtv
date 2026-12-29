@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Frigate Glance</string>
+    <string name="key_service_description">Permite que dois botões do controle dispensem ou adiem um cartão de câmera enquanto ele está na tela. Nenhuma outra tecla é lida, e nenhuma tecla é lida quando não há cartão na tela.</string>
+</resources>

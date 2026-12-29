@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Inspetor de TV</string>
+    <string name="intro">O que o controle desta TV envia e o que a TV consegue reproduzir. Útil ao escrever um tv.json, mapear um botão ou relatar um problema.</string>
+    <string name="keys">Teclas do controle</string>
+    <string name="info">Informações da TV</string>
+    <string name="back">Voltar</string>
+    <string name="keys_hint">Pressione qualquer botão do controle. Pressione Voltar duas vezes para sair.</string>
+    <string name="keys_waiting">Aguardando uma tecla…</string>
+    <string name="keys_held">mantida, repetição %1$d</string>
+    <string name="keys_back_again">Pressione Voltar novamente para sair.</string>
+    <string name="keys_missing">Os botões Home e Liga/desliga nunca chegam aos apps. Um botão que não mostra nada aqui é capturado antes pelo sistema ou por um assistente de acessibilidade. As teclas de volume continuam alterando o volume.</string>
+    <string name="keys_recent">Teclas recentes</string>
+    <string name="loading">Lendo a TV…</string>
+    <string name="section_tv">Esta TV</string>
+    <string name="section_screen">Tela</string>
+    <string name="section_video">Decodificadores de vídeo</string>
+    <string name="section_audio">Áudio</string>
+    <string name="section_inputs">Controles e dispositivos de entrada</string>
+    <string name="logcat">As mesmas linhas estão no logcat: tools/tv.py \'logcat -d -s TvInspector\'</string>
+</resources>

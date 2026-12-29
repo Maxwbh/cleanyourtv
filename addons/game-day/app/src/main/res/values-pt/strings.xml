@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dia de jogo</string>
+    <string name="subtitle">Os próximos jogos dos seus times na tela inicial, a partir dos seus calendários</string>
+    <string name="add">Adicionar calendário</string>
+    <string name="seconds">Segundos por vez</string>
+    <string name="fetch_now">Buscar agora</string>
+    <string name="fetching">Buscando</string>
+    <string name="help">Como adicionar calendários pelo computador</string>
+    <string name="none_yet">Nenhum calendário ainda.</string>
+    <string name="none_yet_more">Adicione o link do calendário de um time (do Stanza, do site do time ou o \"Endereço secreto no formato iCal\" do Google Agenda) ou configure todos de uma vez pelo computador com o setup.sh.</string>
+    <string name="footer">Atualizado %1$s · %2$s · os links nunca são exibidos por completo</string>
+    <plurals name="calendars">
+        <item quantity="one">%d calendário</item>
+        <item quantity="many">%d calendários</item>
+        <item quantity="other">%d calendários</item>
+    </plurals>
+    <plurals name="entries">
+        <item quantity="one">%d evento</item>
+        <item quantity="many">%d eventos</item>
+        <item quantity="other">%d eventos</item>
+    </plurals>
+    <string name="full">No máximo 20 calendários</string>
+    <string name="failed">Última atualização: %1$s. %2$s. Exibindo essa cópia.</string>
+    <string name="failed_never">Não foi possível carregar: %1$s.</string>
+    <string name="help_title">Pelo computador</string>
+    <string name="help_text">É mais fácil colar links longos do que digitá-los com o controle. Em um computador com este repositório e acesso ADB à TV, coloque um calendário por linha em addons/game-day/calendars.txt, no formato\n\nsport | name | link\n\ne execute\n\nTV_HOST=&lt;ip da tv&gt; addons/game-day/setup.sh\n\n(setup.ps1 no Windows). Isso substitui esta lista e mostra o resultado do carregamento de cada calendário. Os links nunca são exibidos.</string>
+    <string name="ok">OK</string>
+    <string name="sport">Esporte</string>
+    <string name="colour">Cor</string>
+    <string name="name">Nome</string>
+    <string name="link">Link</string>
+    <string name="fetch_one">Buscar este calendário agora</string>
+    <string name="move_up">Mover para cima na lista</string>
+    <string name="remove">Remover calendário</string>
+    <string name="loaded">Carregado %1$s · próximo: %2$s</string>
+    <string name="remove_title">Remover %1$s?</string>
+    <string name="remove_text">Os jogos dele saem da tela inicial. O link é apagado da TV; o calendário em si não é alterado.</string>
+    <string name="keep">Manter</string>
+    <string name="remove_short">Remover</string>
+    <string name="step_link">1 Link</string>
+    <string name="step_name">2 Nome</string>
+    <string name="step_sport">3 Esporte</string>
+    <string name="step_colour">4 Cor</string>
+    <string name="next">Avançar</string>
+    <string name="link_hint">Links que começam com webcal:// também funcionam</string>
+    <string name="link_bad">Isso não é um link de calendário. Ele começa com https://, http:// ou webcal://.</string>
+    <string name="link_twice">Esse calendário já está na lista.</string>
+    <string name="checking">Verificando o link</string>
+    <string name="checked">Verificado: %1$s. O nome é usado apenas nesta lista.</string>
+    <string name="name_bad">O nome está vazio ou tem mais de 40 caracteres.</string>
+    <string name="colour_hint">Esquerda e Direita para escolher, Cima e Baixo para o tom, OK para salvar · um ponto marca uma cor usada por outro calendário</string>
+    <string name="on_home">Na tela inicial</string>
+    <string name="no_entry">Nada nos próximos 7 dias</string>
+    <string name="live_now">Ao vivo agora</string>
+    <string name="seconds_text">Quanto tempo cada time fica na tela inicial antes do próximo</string>
+    <string name="seconds_hint">De 10 a 120 segundos, de 5 em 5 · OK para salvar</string>
+</resources>

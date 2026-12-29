@@ -14,6 +14,7 @@
     <string name="good_morning">Bom dia</string>
     <string name="good_afternoon">Boa tarde</string>
     <string name="good_evening">Boa noite</string>
+    <string name="good_forenoon">Bom dia</string>
     <string name="good_night">Boa noite</string>
     <string name="festival_dussehra_greeting">Feliz Dussehra</string>
     <string name="festival_diwali_greeting">Feliz Diwali</string>
@@ -79,8 +80,8 @@
     <string name="dock_edit_pick_place">Escolha o lugar do dock para este app e pressione OK. Voltar para cancelar.</string>
     <string name="reorder">Reordenar apps</string>
     <string name="tile_move">Mover</string>
-    <string name="reorder_hint">OK pega numa app, as setas movem-na, Voltar pousa-a. Voltar outra vez para terminar.</string>
-    <string name="reorder_not_saved">Não foi possível guardar a nova ordem</string>
+    <string name="reorder_hint">OK pega um app, as setas o movem, Voltar o solta. Voltar de novo para terminar.</string>
+    <string name="reorder_not_saved">Não foi possível salvar a nova ordem</string>
     <string name="app_library">Biblioteca de apps</string>
     <string name="library_empty">Nenhum app disponível para abrir</string>
     <string name="library_on_home">Na tela inicial</string>
