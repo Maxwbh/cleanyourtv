@@ -6,7 +6,7 @@ Abre o app que você escolher toda vez que a tela acende, para que a TV acorde d
 ao vivo ou no que você assiste primeiro, em vez da tela inicial. Separado do launcher.
 
 Pacote `io.github.luyzfernando08.wakeapp`. Em português ele aparece como **Abrir ao ligar** (em inglês: **Open on
-wake**). Na Home do cleanyourtv também é um cartão de módulo, **Abrir ao ligar**, que abre suas configurações.
+wake**). Na tela Início do cleanyourtv também é um cartão de módulo, **Abrir ao ligar**, que abre suas configurações.
 
 ## Configurações
 

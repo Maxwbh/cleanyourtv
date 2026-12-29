@@ -4,7 +4,7 @@
 
 Obrigado por ajudar mais TVs a se livrarem dos anúncios. Três tipos de contribuição são especialmente bem-vindos.
 
-Vai trabalhar com um agente de código? Aponte-o para [`AGENTS.md`](../../AGENTS.md): as mesmas regras, escritas para agentes.
+Vai trabalhar com um agente de código? Aponte-o para [`AGENTS.md`](AGENTS.pt-BR.md): as mesmas regras, escritas para agentes.
 
 Os motivos pelos quais um pull request mais voltou para ajustes ou foi fechado, com um exemplo de cada, estão
 em [`docs/DOS-AND-DONTS.md`](DOS-AND-DONTS.md). É a lista curta de erros a evitar e
@@ -19,8 +19,8 @@ O launcher é pequeno de propósito, então escolha o menor lugar em que ela cai
 | Um modelo de TV, uma correção, uma tradução, uma pequena opção que vem desligada por padrão | Um pull request aqui (seções 1 a 3 abaixo); uma opção nova com captura de tela em [`docs/switches.md`](switches.md) |
 | Um visual novo: cores, papel de parede, dock, colunas | [`themes/`](themes/README.md), com uma captura de tela de uma TV real |
 | Um widget ou bloco que pode ser um pequeno app próprio | [`addons/`](addons/README.md), como cartão de módulo com uma captura de tela de uma TV real; nunca mexe em `launcher/` |
-| Uma ferramenta nova que a maioria dos donos não vai executar, como um gravador de tela ou um analisador de heap dump | Um gist ou o seu próprio repositório, não [`tools/`](../../tools/), com link em [`SHOWCASE.md`](../../SHOWCASE.md) ou no PR que ela ajuda ([#4531](https://github.com/Gathin23/cleanyourtv/pull/4531), [#4533](https://github.com/Gathin23/cleanyourtv/pull/4533)) |
-| Um launcher inteiro novo, uma reformulação visual pesada, um port para outra plataforma | O seu próprio repositório, mais uma linha em [`SHOWCASE.md`](../../SHOWCASE.md) (seção 4) |
+| Uma ferramenta nova que a maioria dos donos não vai executar, como um gravador de tela ou um analisador de heap dump | Um gist ou o seu próprio repositório, não [`tools/`](../../tools/), com link em [`SHOWCASE.md`](SHOWCASE.md) ou no PR que ela ajuda ([#4531](https://github.com/Gathin23/cleanyourtv/pull/4531), [#4533](https://github.com/Gathin23/cleanyourtv/pull/4533)) |
+| Um launcher inteiro novo, uma reformulação visual pesada, um port para outra plataforma | O seu próprio repositório, mais uma linha em [`SHOWCASE.md`](SHOWCASE.md) (seção 4) |
 
 Tudo o que é mesclado em `themes/` e `addons/` aparece em [cleanyour.tv/addons](https://cleanyour.tv/addons).
 
@@ -28,7 +28,7 @@ Tudo o que é mesclado em `themes/` e `addons/` aparece em [cleanyour.tv/addons]
 
 Cada marca vem com um bloat diferente. Se você rodou o prompt (ou fez à mão) em uma TV que não está em
 `examples/`, adicione-a. Os mesmos passos para um agente de código estão em
-[`docs/workflows/tv-list.md`](../workflows/tv-list.md).
+[`docs/workflows/tv-list.md`](workflows/tv-list.md).
 
 1. Crie `examples/<brand>-<model>/debloat.txt`. Copie o formato de
    `examples/xiaomi-mi-tv-4a/debloat.txt`: um pacote por linha, agrupados com um comentário que diz
@@ -37,7 +37,7 @@ Cada marca vem com um bloat diferente. Se você rodou o prompt (ou fez à mão) 
 2. Coloque no cabeçalho o nome exato do modelo, a versão do Android e o build do firmware, para que as pessoas
    saibam se corresponde ao delas. `tools/tv.py --probe` mostra os três.
 3. Liste somente pacotes que você realmente desativou e com os quais conviveu por alguns dias. Reinicie a TV uma vez
-   com a lista aplicada e escreva no cabeçalho o que se manteve: os pacotes ainda desativados, a Home ainda
+   com a lista aplicada e escreva no cabeçalho o que se manteve: os pacotes ainda desativados, a tela Início ainda
    funcionando (no launcher que você instalou, se instalou um) e o Wi-Fi voltando sozinho. A maioria dos cabeçalhos
    aqui registra essa verificação
    (`examples/amazon-fire-tv-stick-4k-max-2021/debloat.txt`: "Rebooted twice after applying: everything
@@ -47,15 +47,15 @@ Cada marca vem com um bloat diferente. Se você rodou o prompt (ou fez à mão) 
    `examples/xiaomi-mi-tv-4a/tv.json`: `tv` (o modelo como as tabelas o chamam), `os`, `brand` (escrita como
    na grade de marcas do README; uma marca nova pode) e `notes` (uma linha: o que a lista desativa e
    mantém). Um pacote que essa linha cita entre crases com `kept`, `disabled` ou `refused` logo em seguida é uma
-   afirmação, e o passo 4 de [`docs/workflows/tv-list.md`](../workflows/tv-list.md) diz com o que os testes a
+   afirmação, e o passo 4 de [`docs/workflows/tv-list.md`](workflows/tv-list.md) diz com o que os testes a
    comparam. Uma chave opcional, `readme_os`, é a célula de sistema da tabela curta em `README.nl.md`, para quando
    ela deve ficar mais curta do que `os` fica em `examples/README.md`. Não mude nada fora da sua pasta: a tabela de
    TVs em `examples/README.md`, a grade de marcas nos READMEs e as contagens são geradas a partir do `tv.json` de
    cada pasta depois do merge, então um PR que as edita só colide com as outras listas abertas.
 5. Se o app de TV ao vivo ou o launcher original da sua TV tiver outro nome de pacote, diga isso no cabeçalho. Se uma
    linha ativa inclui o launcher original, o cabeçalho também diz o que vem antes: o launcher novo instalado
-   e definido como Home, depois a lista. `tools/disable.sh` mantém o pacote com que a TV responde à Home
-   enquanto nada mais puder assumir a Home, então uma lista aplicada na outra ordem deixa essa linha ativada e
+   e definido como Início, depois a lista. `tools/disable.sh` mantém o pacote com que a TV responde à tela Início
+   enquanto nada mais puder assumir a tela Início, então uma lista aplicada na outra ordem deixa essa linha ativada e
    desativa um conjunto menor do que o arquivo diz.
    Quando um script precisa do launcher original, `tools/restore.sh` o recebe como segundo argumento
    (`tools/restore.sh <list> <package>`) e `launcher/build-and-install.sh` o recebe no
@@ -79,9 +79,9 @@ contornar, e um pull request que os cite volta para ser refeito.
 
 O launcher fica em `launcher/` e é pequeno de propósito: Java puro, AndroidX RecyclerView e
 DynamicAnimation, sem Kotlin, sem Compose, sem rede. É voltado para TVs com 1 GB de RAM. Uma opção nova segue
-[`docs/workflows/launcher-switch.md`](../workflows/launcher-switch.md), um idioma novo segue
-[`docs/workflows/translation.md`](../workflows/translation.md), e um ganho ou perda de velocidade é medido com
-[`docs/workflows/perf-ab.md`](../workflows/perf-ab.md). Em toda mudança:
+[`docs/workflows/launcher-switch.md`](workflows/launcher-switch.md), um idioma novo segue
+[`docs/workflows/translation.md`](workflows/translation.md), e um ganho ou perda de velocidade é medido com
+[`docs/workflows/perf-ab.md`](workflows/perf-ab.md). Em toda mudança:
 
 - Sem desfoque, sem vídeo de fundo, sem polling, sem serviços em segundo plano.
 - Tudo o que depende de uma TV específica vai em `app/src/main/res/values/config.xml`, não no código.
@@ -110,12 +110,12 @@ DynamicAnimation, sem Kotlin, sem Compose, sem rede. É voltado para TVs com 1 G
   e verifique o bloco em foco antes de continuar com asserções de D-pad.
 - Depois de Home, de uma transição de app ou de uma reinicialização, espere, com tempo limite, pela interface do
   launcher e pela janela em foco antes de enviar navegação ou capturar uma hierarquia. Um sleep fixo ou
-  uma propriedade de boot concluído, sozinhos, não comprovam que a Home está pronta. A
+  uma propriedade de boot concluído, sozinhos, não comprovam que a tela Início está pronta. A
   [orientação do UI Automator](https://developer.android.com/training/testing/other-components/ui-automator-legacy#wait)
   do Android demonstra como esperar pelo launcher e por condições específicas da interface.
 - Em verificações sintéticas de memória, registre o estado do processo, o nível de trim pedido e o resultado do
   comando. O ActivityManager [pode rejeitar níveis de trim de segundo plano para processos em primeiro plano](https://android.googlesource.com/platform/frameworks/base/+/master/services/core/java/com/android/server/am/ActivityManagerService.java).
-  Para exercitar a Home oculta, coloque um app opaco na frente e verifique o estado do processo da Home;
+  Para exercitar a tela Início oculta, coloque um app opaco na frente e verifique o estado do processo da tela Início;
   use um nível de trim compatível com a versão de Android de destino. Trate um comando rejeitado como
   falha de preparação do teste. Um callback de trim entregue testa o comportamento de recuperação, não o desempenho
   sob pressão real de memória.
@@ -143,7 +143,7 @@ por padrão é `assembleRelease`). Ele grava o APK no mesmo lugar, então
 `SKIP_BUILD=1 TV_HOST=<ip> launcher/build-and-install.sh` o instala. A chave de debug dele fica no volume
 `cleanyourtv-gradle`, e não em `~/.android`, então instalar por cima de um APK compilado aqui falha com
 `INSTALL_FAILED_UPDATE_INCOMPATIBLE`, a menos que os dois usem a mesma chave (`HOST_KEY_DIR=~/.android`);
-[`tools/docker-build.md`](../../tools/docker-build.md) tem o resto.
+[`tools/docker-build.md`](tools/docker-build.md) tem o resto.
 
 Ideias que combinam com a direção: uma proteção de tela de ociosidade com relógio e cor ambiente, pacotes de ícones
 por TV para apps sem banner, uma tela de configurações para editar o dock pela TV, localização.
@@ -165,7 +165,7 @@ você encontrar uma alternativa mais limpa, abra uma issue primeiro.
 
 Construiu seu próprio launcher, um port para outra plataforma ou um complemento grande demais ou pessoal demais
 para o launcher compartilhado? Coloque-o em um repositório próprio e adicione uma linha a
-[`SHOWCASE.md`](../../SHOWCASE.md). Aquela página é o lugar para launchers alternativos, forks com
+[`SHOWCASE.md`](SHOWCASE.md). Aquela página é o lugar para launchers alternativos, forks com
 outro visual e ferramentas em torno do launcher; este repositório mantém um único launcher de referência, pequeno, e
 aponta para todo o resto. As regras para uma linha estão naquela página.
 

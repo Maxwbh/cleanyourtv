@@ -68,7 +68,7 @@ pequeno app próprio, pode morar aqui. Veja as regras abaixo.
 
 Um complemento é um app comum de Android TV com seu próprio projeto Gradle em `addons/<name>/`. Ele declara um
 cartão com o contrato de cartão de módulo já existente: o passo a passo está em [`docs/modules.md`](../modules.md)
-e a especificação em [`docs/specs/card.md`](../../specs/card.md). O launcher encontra o cartão, pergunta uma vez
+e a especificação em [`docs/specs/card.md`](../specs/card.md). O launcher encontra o cartão, pergunta uma vez
 ao dono da TV e o mostra como um bloco com o nome, a legenda e a cor de brilho do complemento. Nada mais
 liga os dois.
 
@@ -154,8 +154,8 @@ O `tv-static`, o `wake-app` e o `startup-branding` também aceitam `--uninstall`
   nenhuma telemetria sem consentimento prévio (opt-in), nenhum anúncio, arte própria.
 - **O que o repositório não aceita.** Um complemento baseado em serviço de acessibilidade, acesso às notificações, READ_LOGS, sobreposição, receptor
   de boot, WRITE_SECURE_SETTINGS, injeção de entrada ou servidor na rede local fica de fora (a regra está em
-  [`MAINTAINER.md`](../../../.github/maintainer/MAINTAINER.md)), e um projeto que precise de um deles fica em seu próprio repositório, com uma linha em
-  [`SHOWCASE.md`](../../../SHOWCASE.md). O acesso à rede é solicitado em uma issue ou no pull
+  [`MAINTAINER.md`](../github/maintainer/MAINTAINER.md)), e um projeto que precise de um deles fica em seu próprio repositório, com uma linha em
+  [`SHOWCASE.md`](../SHOWCASE.md). O acesso à rede é solicitado em uma issue ou no pull
   request antes de a pasta ser escrita, e um complemento cujo propósito é reativar a depuração sem fio
   fica retido em vez de ser aceito.
 - **Testado em uma TV de verdade.** Diga qual no README e na tabela acima.
@@ -168,7 +168,7 @@ O `tv-static`, o `wake-app` e o `startup-branding` também aceitam `--uninstall`
   são anteriores a esta regra; uma captura de tela para um deles é bem-vinda.
 - **Quem criou mantém.** Issues sobre um complemento são atribuídas ao autor dele. Um complemento que
   quebra nas versões atuais do Android TV, ou que fica sem manutenção, pode ser removido. O histórico continua no
-  git, e você pode mantê-lo vivo em um fork listado em [`SHOWCASE.md`](../../../SHOWCASE.md).
+  git, e você pode mantê-lo vivo em um fork listado em [`SHOWCASE.md`](../SHOWCASE.md).
 
 ## Como adicionar um
 

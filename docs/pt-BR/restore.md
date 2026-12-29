@@ -26,7 +26,7 @@ PowerShell: isso define uma variável e depois chama um programa que o Windows n
 Antes de alterar qualquer coisa, `tools/disable.sh` anota como a TV estava:
 
 - para cada pacote da lista, se estava ativado, já desativado ou não instalado;
-- qual componente era o dono da Home;
+- qual componente era o dono da tela Início;
 - as três escalas de animação.
 
 Esse registro fica em `~/.cleanyourtv/`, um arquivo por TV e lista.
@@ -59,11 +59,11 @@ Esse registro fica em `~/.cleanyourtv/`, um arquivo por TV e lista.
 - `check.py --fix` faz o mesmo antes de desativar qualquer coisa.
 
 Guarde a lista que você aplicou. O script de restauração reproduz o registro, então um pacote que você mesmo tinha
-desativado continua desativado e a Home volta para o componente que era o dono dela.
+desativado continua desativado e a tela Início volta para o componente que era o dono dela.
 
 ## O argumento do launcher original
 
-O argumento `stock launcher` é só um plano B: havendo registro, é o launcher que de fato era o dono da Home
+O argumento `stock launcher` é só um plano B: havendo registro, é o launcher que de fato era o dono da tela Início
 que a recebe de volta, e o argumento só é usado quando nada respondia pela HOME na ocasião
 ou quando o launcher deste projeto era o dono dela.
 
@@ -71,7 +71,7 @@ O registro também anota se os launchers originais conhecidos estavam ativados, 
 original só é reativado se estava:
 
 - Um que já estava desativado (de fábrica, ou porque o script de instalação o tinha desativado antes de você
-  aplicar esta lista) continua desativado e, se o launcher deste projeto era o dono da Home então, a Home volta para ele.
+  aplicar esta lista) continua desativado e, se o launcher deste projeto era o dono da tela Início então, a tela Início volta para ele.
 - Um registro anterior a essa anotação não informa isso; nesse caso, o script deixa aquele launcher como está
   e mostra o `tools/tv.py 'pm enable <package>'` que o reativa.
 
@@ -94,7 +94,7 @@ Ao desfazer, cada comando é mostrado com `$ ` conforme é enviado. O mesmo lote
 TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/recovery.py --commands examples/<your tv>/debloat.txt
 ```
 
-Ele mostra as linhas `pm enable`, o `cmd package set-home-activity` que devolve a Home e as três
+Ele mostra as linhas `pm enable`, o `cmd package set-home-activity` que devolve a tela Início e as três
 escalas de animação. Não é preciso TV nem cliente ADB: o endereço em `TV_HOST` é só o que dá nome ao
 registro, então uma execução sem ele para e avisa, em vez de procurar sob um nome que não pode conhecer. Também é
 assim que se vê o plano B sem registro, descrito acima, antes de rodar: sem registro naquele endereço, o lote
@@ -104,9 +104,9 @@ ativa todos os pacotes da lista, e o comando o mostra e avisa, em vez de enviá-
 
 Depois do lote, `tools/restore.sh` relê a TV e sai com 1 quando a restauração, afinal, não se
 confirmou - um pacote que o plano ativou e que continua desativado para o usuário 0 (`Still disabled after the restore,
-although the plan enables them`) ou uma Home que resolve para um componente diferente do que está no
+although the plan enables them`) ou uma tela Início que resolve para um componente diferente do que está no
 registro (`Home did not go back`). Cada uma dessas linhas termina com o comando `tools/tv.py` que conclui
-aquele pacote ou aquela Home manualmente. Uma leitura que falha ou não informa nenhum componente só diz que a
+aquele pacote ou aquela tela Início manualmente. Uma leitura que falha ou não informa nenhum componente só diz que a
 verificação não pôde rodar (`Could not check Home`), o que não é o mesmo que uma restauração que falhou.
 
 A saída 2 diz respeito à linha de comando, não à restauração: uma palavra que não é uma lista de debloat mais o
@@ -118,7 +118,7 @@ nada foi enviado à TV.
 Três listas daqui são aplicadas com `pm hide` em vez de `pm disable-user`, porque o firmware delas recusa
 o segundo para o shell: [FFALCON r34a0](../../examples/ffalcon-r34a0-cn/debloat.txt),
 [PPTV p34a4p](../../examples/pptv-p34a4p/debloat.txt) e
-[Redmi MiTV-ANTL0](../../examples/redmi-mitv-antl0/debloat.txt). O [XGIMI H1](../devices/xgimi-h1.md) oculta pelo
+[Redmi MiTV-ANTL0](../../examples/redmi-mitv-antl0/debloat.txt). O [XGIMI H1](devices/xgimi-h1.md) oculta pelo
 mesmo motivo, sem lista. Nelas, o comando de desfazer acima não consegue trazer um pacote de volta: ele envia
 `pm enable`, que muda se um pacote está ativado e deixa oculto um que está oculto, e a verificação lê
 `pm list packages -d --user 0`, que também não o informa - então a execução pode terminar sem erros com a TV
@@ -137,7 +137,7 @@ desse limite.
 
 Ela deixa o novo launcher instalado (remova-o em Configurações → Apps da TV se quiser)
 e não sabe de pacotes que você desativou fora da lista. Para voltar a usá-lo depois, execute o
-script de instalação de novo; ele descobre qual launcher desativar mesmo quando a Home voltou para o
+script de instalação de novo; ele descobre qual launcher desativar mesmo quando a tela Início voltou para o
 seletor do Android. Se a TV estiver inacessível, a própria página Configurações → Apps também pode reativar pacotes.
 
 A proteção de tela também não está no registro. Se você escolheu a proteção de tela Relógio

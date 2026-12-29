@@ -11,7 +11,7 @@ Um relógio de bolinhas rolantes que solta uma bolinha a cada minuto.
 - Leia somando: horas, mais cincos, mais minutos. A hora também aparece escrita acima.
 - Tudo é calculado a partir do relógio, então está certo desde o primeiro quadro.
 
-É uma proteção de tela, e um cartão de módulo na Home do CleanYourTV que o mostra na hora: Voltar sai. Direita vai para pouco antes dos próximos cinco minutos e, depois, para a hora, quando caem mais bolinhas.
+É uma proteção de tela, e um cartão de módulo na tela Início do CleanYourTV que o mostra na hora: Voltar sai. Direita vai para pouco antes dos próximos cinco minutos e, depois, para a hora, quando caem mais bolinhas.
 Em alemão em uma TV em alemão, em inglês em qualquer outra.
 
 Uma imagem em movimento: [o repositório do autor](https://github.com/magicdude4eva/CleanyourTV-TCL-65Q7D-Pro/tree/main/addons/marble-clock).

@@ -34,7 +34,7 @@ Uma TV que só oferece Depuração sem fio não precisa da porta em texto puro: 
 de fora, aponte `TV_ADB_BINARY` para o mesmo `adb` do platform-tools e `TV_HOST` para a porta de conexão da
 Depuração sem fio, e a verificação passa pelo transporte já pareado, sem nada escutando na 5555
 e sem a pergunta "Allow USB debugging?" para aceitar
-([tools/native-adb.md](../../tools/native-adb.md)). Leia essa porta de novo antes de cada execução, pois ela muda
+([tools/native-adb.md](tools/native-adb.md)). Leia essa porta de novo antes de cada execução, pois ela muda
 quando a Depuração sem fio é desligada e ligada.
 
 ## Códigos de saída e uma tarefa semanal
@@ -43,7 +43,7 @@ Ele sai com `0` quando a TV ainda corresponde à lista, `1` quando algo mudou e 
 conseguiu verificar: a TV não respondeu, ninguém aceitou a pergunta "Allow USB debugging?" a
 tempo, o caminho da lista não existe, a lista desativa pacotes centrais do Android ou, com `--fix`, o
 registro de recuperação desta TV e desta lista não pôde ser lido ou atualizado (nesse caso nada é alterado na TV).
-Um aparelho que não consegue dizer qual aplicativo é o dono da Home também sai com 2: `cmd package` não existe antes
+Um aparelho que não consegue dizer qual aplicativo é o dono da tela Início também sai com 2: `cmd package` não existe antes
 do Android 7 e, quando `dumpsys activity` também não informa nenhum processo de Home, a execução não tem o que
 relatar e não altera nada ([#795](https://github.com/Gathin23/cleanyourtv/issues/795)). Esses aparelhos são lidos
 por `dumpsys activity`, a mesma linha que `tools/disable.sh` já lê, então um que informa ali o processo de Home
@@ -71,34 +71,34 @@ verificação manualmente depois de uma atualização, com o ADB aberto de novo 
 
 ## Colocando tudo de volta com `--fix`
 
-`--fix` reaplica a lista ao que mudou: passa a Home para o launcher que a lista não
+`--fix` reaplica a lista ao que mudou: passa a tela Início para o launcher que a lista não
 desativa (informe um pacote como segundo argumento se você usa um fork), depois desativa os pacotes da lista
 que voltaram e relê a TV para confirmar as duas coisas. Ele nunca grava um registro de recuperação próprio,
 porque só o registro da primeira execução guarda o estado de antes da limpeza. Quando há um, `--fix`
 primeiro acrescenta a ele o que uma segunda execução de `tools/disable.sh` acrescentaria (nomes que a lista ganhou e
 um pacote que não estava instalado antes e agora está instalado e ativado), para que `tools/restore.sh` ainda
-devolva a TV ao estado original depois. A Home é corrigida primeiro; se não sobrar nenhum launcher para assumi-la,
+devolva a TV ao estado original depois. A tela Início é corrigida primeiro; se não sobrar nenhum launcher para assumi-la,
 `--fix` não altera nada e avisa.
 
 Ele faz as mesmas verificações de segurança que `tools/disable.sh` antes de desativar qualquer coisa, já que uma
 atualização é o momento em que elas voltam a importar: mantém o setupwraith ativado enquanto a rede Wi-Fi salva
 pertence a ele (`FORCE_SETUPWRAITH=1` em Ethernet), mantém ativados os pacotes por trás das entradas HDMI/AV
 (`TVINPUT_ALLOW=1` se você realmente os quer desativados), mantém ativados os aplicativos com que a TV abre as
-entradas e as Configurações (`HANDLERS_ALLOW=1`) e nunca passa a Home para um `FallbackHome` do fabricante nem para
+entradas e as Configurações (`HANDLERS_ALLOW=1`) e nunca passa a tela Início para um `FallbackHome` do fabricante nem para
 um aplicativo de teste de fábrica.
 Cada pacote que ele mantém ativado vem com o motivo e faz a saída ser 1, porque a TV não volta a corresponder à lista
 enquanto você não resolver aquele pacote manualmente.
 
-## Quando o launcher original continua como Home de propósito
+## Quando o launcher original continua como Início de propósito
 
-Com `stock_home_redirect`, o launcher original pode continuar como Home de propósito: a lista o deixa de fora, o
-script de instalação foi executado com `STOCK_LAUNCHER=none`, o Android o mantém como Home, e o `HomeKeyService`
+Com `stock_home_redirect`, o launcher original pode continuar como Início de propósito: a lista o deixa de fora, o
+script de instalação foi executado com `STOCK_LAUNCHER=none`, o Android o mantém como Início, e o `HomeKeyService`
 redireciona a tela inicial dele para este launcher. No Chromecast with Google TV 4K, essa configuração corresponde ao
 `debloat-keep-cast.txt` da pasta, não ao `debloat.txt`, que desativa o setupwraith e o
 par de proteção de tela que o redirecionamento mantém. No Acer AR55AR2851UDPRO é o
 `debloat.txt` da pasta. Verifique essas listas com o launcher original como segundo argumento. Sem ele, a
-verificação espera `com.gathin.tvhome` como Home, então toda execução acusa uma mudança na Home, e `--fix` tenta
-passar a Home para ele, o que essas TVs não mantêm:
+verificação espera `com.gathin.tvhome` como Início, então toda execução acusa uma mudança na tela Início, e `--fix` tenta
+passar a tela Início para ele, o que essas TVs não mantêm:
 
 ```bash
 TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/google-chromecast-gtv-4k/debloat-keep-cast.txt com.google.android.apps.tv.launcherx
@@ -107,10 +107,10 @@ TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/acer-ar55a
 
 Omita o argumento quando o launcher original deve estar desativado. Quando é o script de instalação que
 o desativa, como com o `debloat.txt` do Chromecast e a lista do XGIMI MoGo 3 Pro (onde o
-redirecionamento só cobre o firmware que o reativa), o launcher original como Home é uma mudança, e
+redirecionamento só cobre o firmware que o reativa), o launcher original como Início é uma mudança, e
 informá-lo como segundo argumento esconderia isso. Quando é a própria lista que o desativa, como a do
 XGIMI MoGo 4, `check.py` recusa esse argumento com saída 2 e não verifica nada: um launcher que a
-lista desativa não pode ser aquele em que a Home permanece.
+lista desativa não pode ser aquele em que a tela Início permanece.
 
 ## Listas que desativam o atualizador
 

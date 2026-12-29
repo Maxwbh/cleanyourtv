@@ -37,7 +37,7 @@ Instale por ADB:
 adb install -r app/build/outputs/apk/release/app-release.apk
 ```
 
-Na tela inicial, aprove **Hindi Panchang** quando o launcher perguntar sobre o cartão dele, ou ative-o em Configurações → Cartões de módulo.
+Na tela inicial, aprove **Calendário hindu (Panchang)** quando o launcher perguntar sobre o cartão dele, ou ative-o em Configurações → Cartões de módulo.
 
 ## Permissões
 

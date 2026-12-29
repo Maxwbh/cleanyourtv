@@ -9,7 +9,7 @@ cartão e pergunta ao dono uma única vez; se a resposta for Show (Mostrar), seu
 cartão dali em diante: seu nome, uma legenda opcional e a sua cor no brilho ambiente, colocado antes da grade
 em ordem alfabética.
 
-O contrato é [`docs/specs/card.md`](../specs/card.md). Esta página é a versão curta.
+O contrato é [`docs/specs/card.md`](specs/card.md). Esta página é a versão curta.
 
 ## 1. Declare o cartão
 

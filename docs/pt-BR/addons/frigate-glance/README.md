@@ -90,7 +90,7 @@ pertença ao complemento e não ao shell, e o `TestCardReceiver` mostra um cart�
 | `boxes` | `true` | caixas em volta dos objetos detectados |
 | `fullscreen`, `fullscreenKey` | `false`, `KEYCODE_DPAD_UP` | uma terceira tecla do cartão que abre a câmera em tela cheia; Voltar retorna |
 | `dismissHold`, `snoozeHold`, `fullscreenHold` | `false` | a tecla só age quando mantida pressionada por 0,6 s; um toque rápido não faz nada |
-| `dismissKey`, `snoozeKey` | `KEYCODE_DPAD_LEFT`, `KEYCODE_DPAD_RIGHT` | nomes de teclas do Android; Voltar, OK, Enter e Home são recusadas |
+| `dismissKey`, `snoozeKey` | `KEYCODE_DPAD_LEFT`, `KEYCODE_DPAD_RIGHT` | nomes de teclas do Android; Voltar, OK, Enter e Início são recusadas |
 
 ## Vídeo ao vivo
 

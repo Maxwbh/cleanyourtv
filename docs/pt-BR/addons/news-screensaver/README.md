@@ -16,8 +16,8 @@ Esquerda e Direita no controle avançam e voltam pelas manchetes, na hora, e o t
 tecla acorda a TV de volta para onde ela estava.
 
 Pacote `com.gathin.newsdream`. Ele aparece como **Notícias** (em dinamarquês: **Nyheder**) nas configurações de
-proteção de tela da TV. Na Home do cleanyourtv também é um cartão de módulo, **Notícias**: OK mostra as manchetes na
-hora, Esquerda e Direita passam por elas, e qualquer outra tecla volta para a Home, como na proteção de tela.
+proteção de tela da TV. Na tela Início do cleanyourtv também é um cartão de módulo, **Notícias**: OK mostra as manchetes na
+hora, Esquerda e Direita passam por elas, e qualquer outra tecla volta para a tela Início, como na proteção de tela.
 
 ![A proteção de tela de notícias em uma TV Philips: uma manchete da TV 2 com seu código QR](../../../../addons/news-screensaver/screenshot.jpg)
 

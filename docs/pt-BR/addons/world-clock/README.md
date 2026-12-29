@@ -4,7 +4,7 @@
 
 Complemento opcional e off-line do CleanYourTV. Ele abre por um bloco comum da Android TV ou por um cartão de
 módulo spec-1. A primeira visualização contém **Local, Londres e Sydney**. É um app Android
-independente; nada muda no código-fonte, na configuração, na identidade de assinatura ou no comportamento da Home do launcher.
+independente; nada muda no código-fonte, na configuração, na identidade de assinatura ou no comportamento da tela Início do launcher.
 
 Escolha até seis relógios. Cada um mostra a hora, a data local, a diferença em relação ao UTC e a diferença de
 dias de calendário em relação à data local da TV. Local segue o fuso horário configurado na TV. Os fusos com
@@ -44,9 +44,9 @@ máximo 15 atualizações por segundo. O movimento reduzido mantém tudo parado 
 animação. O brilho do relógio muda apenas a opacidade do texto; ele não grava o brilho do sistema. O Android
 também pode escurecer uma proteção de tela real de acordo com a política de energia da TV. Não se usa flag de tela ligada nem wake lock.
 
-O relógio de inatividade do CleanYourTV, exclusivo da Home (`home_idle_clock_minutes`), é separado da proteção de
+O relógio de inatividade do CleanYourTV, exclusivo da tela Início (`home_idle_clock_minutes`), é separado da proteção de
 tela selecionada no Android. Selecionar Relógio mundial substitui o dream do Android, não essa Activity explícita
-da Home. O temporizador exclusivo da Home tem padrão 0/desativado; deixe-o desativado ao usar a proteção de tela
+da Home. O temporizador exclusivo da tela Início tem padrão 0/desativado; deixe-o desativado ao usar a proteção de tela
 do Android. Este complemento nunca edita o launcher, seu tema, a função de Home ou as configurações. Firmwares de
 TV sem seletor de proteção de tela ainda podem usar a Prévia; apps comuns não têm permissão para gravar a seleção segura diretamente.
 
@@ -85,7 +85,7 @@ para atualizações posteriores sem desinstalar; nenhuma chave nem APK pré-comp
 
 O app tem como alvo o Android 8.0/API 26 e posteriores e não tem restrição de ABI nativa. O JUnit é só para
 testes; não há dependências em tempo de execução. Um cartão de módulo tem legenda estática e abre esta tela; ele
-não pode exibir relógios ao vivo dentro da grade da Home do launcher. A proteção de tela usa o DreamService da plataforma.
+não pode exibir relógios ao vivo dentro da grade da tela Início do launcher. A proteção de tela usa o DreamService da plataforma.
 
 ## Validação
 

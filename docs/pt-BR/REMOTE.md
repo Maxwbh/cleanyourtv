@@ -102,7 +102,7 @@ adb connect 100.x.y.z:<connect port>
 Dois caminhos levam à TV a partir daí, e só um deles abre a porta em texto puro. Pelo próprio
 pareamento, sem mais nada escutando: aponte `TV_ADB_BINARY` para esse mesmo `adb`, mantenha `TV_HOST`
 com a porta de conexão da tela, e as ferramentas funcionam pelo transporte pareado
-([tools/native-adb.md](../../tools/native-adb.md)):
+([tools/native-adb.md](tools/native-adb.md)):
 
 ```bash
 export TV_ADB_BINARY=/absolute/path/to/adb
@@ -155,7 +155,7 @@ antes de remover o acesso: sem o túnel, ninguém consegue verificar de fora da 
    Depuração sem fio logo antes de desativá-la; o mDNS não atravessa o túnel, então
    só eles podem vê-la. Não reaproveite a porta de conexão da seção Conectando: a Depuração sem fio usa uma
    porta nova cada vez que inicia e, em uma
-   [TCL 65Q7D Pro](../../examples/tcl-q7c-google-tv/README.md#connecting-wireless-debugging-only-and-its-port-moves),
+   [TCL 65Q7D Pro](examples/tcl-q7c-google-tv/README.md#conexão-só-depuração-sem-fio-e-a-porta-dela-muda),
    ela mudou assim que `tcpip 5555` reiniciou o adbd. Verifique essa porta logo depois de a Depuração
    sem fio ser desativada, antes de reiniciar: `python3 tools/adb-closed.py <tv ip> <port>` precisa dizer que essa
    porta está fechada.

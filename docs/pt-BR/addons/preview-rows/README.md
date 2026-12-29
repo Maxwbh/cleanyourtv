@@ -20,7 +20,7 @@ Sem permissão `INTERNET` na v1: nada sai da TV. Se a URI do pôster de um cart�
 
 ## Compilar e instalar
 
-JDK 17 e Android SDK platform 34 com build-tools 34.0.0, como para o launcher (ou compile no Docker com `tools/docker-build.sh` / `tools\docker-build.ps1`; veja [`tools/docker-build.md`](../../../../tools/docker-build.md)).
+JDK 17 e Android SDK platform 34 com build-tools 34.0.0, como para o launcher (ou compile no Docker com `tools/docker-build.sh` / `tools\docker-build.ps1`; veja [`tools/docker-build.md`](../../tools/docker-build.md)).
 
 **macOS / Linux:**
 

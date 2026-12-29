@@ -25,12 +25,12 @@ e `sdkmanager "platforms;android-34" "build-tools;34.0.0"`. No Linux, o script d
 
 A compilação lê três propriedades do projeto. A primeira é `launcherApplicationId`
 ([`launcher/app/build.gradle`](../../launcher/app/build.gradle)), que vale `com.gathin.tvhome` quando não é
-passada. Ela existe porque alguns firmwares só aceitam como Home um nome de pacote que esteja na lista de permitidos;
+passada. Ela existe porque alguns firmwares só aceitam como Início um nome de pacote que esteja na lista de permitidos;
 esses aparelhos são compilados com outro id - `com.ts.launcher` em Xiaomi do mercado chinês, `com.coocaa.tvhome` em uma
 Coocaa. `launcher/build-and-install.sh` compila e instala o id padrão e também aceita outro:
 `LAUNCHER_APPLICATION_ID=com.ts.launcher launcher/build-and-install.sh` (no equivalente em PowerShell,
 `-LauncherApplicationId`) compila o APK com ele e o usa nas etapas seguintes - a verificação de início,
-a passagem da Home, as concessões de acessibilidade - no lugar do padrão. É uma opção explícita, sem detecção: a
+a passagem da tela Início, as concessões de acessibilidade - no lugar do padrão. É uma opção explícita, sem detecção: a
 lista de permitidos é uma propriedade do launcher instalado, então nada distingue de antemão um aparelho da China de um
 global. As classes não acompanham o id, então o componente é
 `com.ts.launcher/com.gathin.tvhome.MainActivity`, e os scripts escrevem a classe por extenso quando os dois nomes
@@ -145,7 +145,7 @@ corrida, saudações de festivais e a data Shamsi. Os outros idiomas mantêm o l
 Qualquer aplicativo de TV pode declarar o próprio bloco (nome, legenda, brilho). O launcher pergunta uma vez por
 aplicativo, mantém o cartão oculto por padrão e lembra a resposta para a chave de assinatura e o nome do cartão daquele
 aplicativo. Mantenha OK pressionado em Configurações e escolha Cartões de módulo para mudar de ideia. Como criar um:
-[`docs/modules.md`](modules.md); o contrato: [`docs/specs/card.md`](../specs/card.md). Há cartões prontos em
+[`docs/modules.md`](modules.md); o contrato: [`docs/specs/card.md`](specs/card.md). Há cartões prontos em
 [`addons/`](../../addons/), e [cleanyour.tv/addons](https://cleanyour.tv/addons) mostra juntos os temas, as opções e os
 complementos.
 
@@ -175,7 +175,7 @@ tools/tv.py 'settings put secure screensaver_components com.gathin.tvhome/.Clock
   assim, um botão colorido sem uso pode silenciar a TV ou, ao ser mantido pressionado, colocá-la em espera.
   `action:<intent action>` inicia essa ação de intent, para uma tela do fabricante que se fecha sozinha se não for aberta
   por ela, como o painel de imagem da TCL (`action:android.settings.DISPLAY_SETTINGS`).
-- `HOME_KEY_SERVICE=1` também corrige sticks cuja tecla Home envia ALL_APPS e abre as Configurações pelo botão de
+- `HOME_KEY_SERVICE=1` também corrige sticks cuja tecla Início envia ALL_APPS e abre as Configurações pelo botão de
   **engrenagem** do controle, mesmo um que o Android não mapeia (scancodes ou keycodes em config.xml).
 - Com `settings_key_panel`, a engrenagem abre um [pequeno painel de configurações rápidas](../quick-settings-panel.jpg)
   sobre a tela inicial ou qualquer aplicativo: configurações da TV, Imagem, Rede, Apps e Configurações do launcher.

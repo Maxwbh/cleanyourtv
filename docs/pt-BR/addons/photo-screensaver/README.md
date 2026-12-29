@@ -10,7 +10,7 @@ sem som e cortado para preencher a tela, e então o ciclo continua; um clipe soz
 Qualquer tecla acorda a TV de volta para onde ela estava.
 
 Pacote `com.gathin.photodream`. Ele aparece como **Fotos** (em holandês: **Foto's**) nas configurações de
-proteção de tela da TV. Na Home do cleanyourtv também é um cartão de módulo, **Fotos**: OK inicia a mesma
+proteção de tela da TV. Na tela Início do cleanyourtv também é um cartão de módulo, **Fotos**: OK inicia a mesma
 apresentação na hora; manter OK pressionado, Menu ou o botão Configurações do controle abre as configurações;
 Voltar sai. Os controles TCL com Google TV enviam o botão de engrenagem como `KEYCODE_NOTIFICATION`, que a
 apresentação também trata como Configurações.
@@ -103,7 +103,7 @@ padrão 20). A sincronização grava `seconds.txt`, que fornece o intervalo até
 app. Só abrir as configurações ou focar o campo não salva um valor próprio. Um valor salvo tem prioridade sobre
 sincronizações posteriores, tanto em tela cheia quanto no modo de três fotos impressas. Abra as configurações
 da proteção de tela na TV (configurações da TV > proteção de tela > Fotos > configurações) ou mantenha OK
-pressionado / pressione Menu no cartão Fotos na Home do launcher. O tempo de inatividade (quando a proteção de
+pressionado / pressione Menu no cartão Fotos na tela Início do launcher. O tempo de inatividade (quando a proteção de
 tela começa) é definido com `sync.ps1 -IdleMinutes` ou com a variável de ambiente `IDLE_MINUTES` no `sync.sh`.
 
 ## Fotos do dia do Bing

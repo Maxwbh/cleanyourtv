@@ -11,7 +11,7 @@ Um tema escuro e de alto contraste, otimizado para TVs OLED e salas de cinema em
 - **Brilho ambiente desativado**: desativa o halo ambiente com a cor do ícone (`ambient_glow: false`) para preservar o preto profundo real do OLED e as cores puras do fundo.
 - **Relógio de inatividade**: passa para um relógio tranquilo que se desloca pela tela após 2 minutos de inatividade (`home_idle_clock_minutes: 2`).
 
-Para o launcher dinâmico com fundos e avaliações do TMDb ao vivo, veja o fork [CleanYourTV Cinema & OLED Edition](https://github.com/RuckieOfficial/cleanyourtv) em [SHOWCASE.md](../../../../SHOWCASE.md).
+Para o launcher dinâmico com fundos e avaliações do TMDb ao vivo, veja o fork [CleanYourTV Cinema & OLED Edition](https://github.com/RuckieOfficial/cleanyourtv) em [SHOWCASE.md](../../SHOWCASE.md).
 
 ## Créditos
 

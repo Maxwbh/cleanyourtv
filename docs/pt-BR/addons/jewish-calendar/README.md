@@ -15,7 +15,7 @@ Compile a partir desta pasta com JDK 17 e Android SDK 34:
 ./gradlew --no-daemon testReleaseUnitTest lintRelease assembleRelease
 ```
 
-Faça o sideload do APK com as ferramentas ADB normais do repositório. Na Home, aprove **Calendário judaico** quando o
+Faça o sideload do APK com as ferramentas ADB normais do repositório. Na tela Início, aprove **Calendário judaico** quando o
 launcher perguntar sobre o cartão, ou ative-o depois em Configurações → Cartões de módulo. O cartão abre a tela do
 próprio calendário; ele não pode colocar uma data ou saudação ao vivo no cabeçalho do launcher nem na legenda do bloco.
 

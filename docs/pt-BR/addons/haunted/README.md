@@ -8,7 +8,7 @@ meio minuto, um brilho de abóbora iluminada tremulando no canto inferior direit
 no app (sete, 1280x720, cerca de 1 MB no total) e tudo é desenhado em um único Canvas a cerca de 20 quadros por
 segundo, então é leve o bastante para uma TV de 1 GB.
 
-Na Home do cleanyourtv também é um cartão de módulo, **Mal-assombrada**: pressione OK nele para iniciar na hora e
+Na tela Início do cleanyourtv também é um cartão de módulo, **Mal-assombrada**: pressione OK nele para iniciar na hora e
 Voltar para sair.
 
 - Pacote: `com.gathin.haunted`
@@ -60,7 +60,7 @@ aparecem (`nextBat`, `nextGhost`).
 ## Créditos das fotos
 
 As fotos são os papéis de parede do tema de Halloween (`themes/halloween/`), cortadas, com as cores ajustadas para um
-clima noturno e escurecidas nas bordas (veja o [CREDITS.md](../../../../themes/halloween/CREDITS.md) do tema), aqui
+clima noturno e escurecidas nas bordas (veja o [CREDITS.md](../../themes/halloween/CREDITS.md) do tema), aqui
 redimensionadas para 1280x720. Cada uma mantém sua própria licença, não a licença MIT do repositório; a proteção de
 tela não mostra texto de crédito, então os créditos abaixo são a atribuição. Adaptações das fotos CC BY-SA continuam sob CC BY-SA.
 

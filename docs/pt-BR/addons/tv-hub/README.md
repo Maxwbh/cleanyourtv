@@ -143,7 +143,7 @@ não altera nada em `launcher/`. Em outros launchers o cartão é ignorado e o T
 ## Testado em
 
 MOKA R8G (Android 14, 1080p, 2 GB de RAM): fontes, guia, reprodução, alternativa em caso de falha, favoritos e atalhos
-de apps; os resultados e o que ainda não foi testado estão em [docs/TESTING.md](../../../../addons/tv-hub/docs/TESTING.md). O cartão em si
+de apps; os resultados e o que ainda não foi testado estão em [docs/TESTING.md](docs/TESTING.md). O cartão em si
 foi conferido no APK compilado, mas ainda não em uma TV com este launcher.
 
 Hisense HiSmartTV A4 (xiaoyushan, MStar m7322, Android TV 9 / SDK 28, firmware PTMR.190127.037,
@@ -184,6 +184,6 @@ ui/         MainActivity and its pages, GuideView (canvas grid), SourceEditorAct
 player/     PlayerActivity (Media3)
 ```
 
-Como testar em uma TV, com fontes de demonstração: [docs/TESTING.md](../../../../addons/tv-hub/docs/TESTING.md).
-Licenças de terceiros: [THIRD_PARTY_NOTICES.md](../../../../addons/tv-hub/THIRD_PARTY_NOTICES.md).
+Como testar em uma TV, com fontes de demonstração: [docs/TESTING.md](docs/TESTING.md).
+Licenças de terceiros: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 Mantido por [@maxhayim](https://github.com/maxhayim); os problemas do TV Hub vão para lá.

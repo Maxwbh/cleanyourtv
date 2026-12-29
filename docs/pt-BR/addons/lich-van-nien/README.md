@@ -8,7 +8,7 @@ que basta olhar a tela inicial. OK abre uma tela cheia com a data lunar, o *can 
 do mês e do ano, a estrela do dia, um anel de 12 horas com os animais do zodíaco (a fonte de emoji da própria TV)
 que marca as boas horas e a atual, e o *trực* do dia com o que ele favorece e o que evitar. Esquerda/Direita
 percorre os dias, OK volta para hoje. Tudo é calculado na TV para o Vietnã (UTC+7); nenhum dado é baixado.
-Notas de design em [DESIGN.md](../../../../addons/lich-van-nien/DESIGN.md). A tela é em vietnamita.
+Notas de design em [DESIGN.md](DESIGN.md). A tela é em vietnamita.
 
 ## Como o bloco muda todos os dias
 

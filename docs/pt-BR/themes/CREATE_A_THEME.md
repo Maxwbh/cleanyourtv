@@ -40,7 +40,7 @@ exemplo completo.
 - Estática: salve uma como `themes/<name>/wallpaper.jpg`.
 - Nunca faça commit de uma imagem que você não tem o direito de compartilhar.
 - Uma imagem que não foi desenhada por você precisa de um `CREDITS.md` ao lado, no formato que
-  [`sweden/CREDITS.md`](../../../themes/sweden/CREDITS.md) usa: o arquivo de origem de cada imagem, quem a fotografou e
+  [`sweden/CREDITS.md`](sweden/CREDITS.md) usa: o arquivo de origem de cada imagem, quem a fotografou e
   a licença sob a qual é redistribuída. É desse arquivo que o crédito é lido:
   `tests/test_theme_picture_credits.py` exige uma linha nele para cada imagem que a pasta traz, e
   `tests/test_theme_row_claims.py` confere com ele a licença que a sua linha declara (passo 6), então uma
