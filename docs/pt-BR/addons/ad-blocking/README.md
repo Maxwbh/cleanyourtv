@@ -14,10 +14,10 @@ nem afiliado a eles. Para o launcher [Clean Your TV](../../../../README.pt-BR.md
 
 | Linha | O que faz |
 |---|---|
-| **Blocking** (Bloqueio) | On (Ativado) ou Paused (Pausado). OK pausa o bloqueio por 5 minutos ou o ativa de novo. |
-| **Queries today** (Consultas hoje), **Blocked today** (Bloqueadas hoje), **Blocked share** (Proporção bloqueada) | Os contadores do próprio servidor. |
-| **Blocker** (Bloqueador) | Pi-hole ou AdGuard Home; OK alterna. |
-| **Address** (Endereço), **Username** (Usuário, AdGuard Home), **Password** (Senha) | A conexão. |
+| **Bloqueio** | Ativado ou Pausado. OK pausa o bloqueio por 5 minutos ou o ativa de novo. |
+| **Consultas hoje**, **Bloqueadas hoje**, **Taxa de bloqueio** | Os contadores do próprio servidor. |
+| **Bloqueador** | Pi-hole ou AdGuard Home; OK alterna. |
+| **Endereço**, **Usuário** (AdGuard Home), **Senha** (ou **Senha ou token de API**, no Pi-hole) | A conexão. |
 
 Ele lê o servidor a cada 30 segundos enquanto a tela está aberta, e nada quando ela está fechada.
 

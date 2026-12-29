@@ -19,15 +19,15 @@ abrem as configurações, uma única lista usada só com o controle:
 
 | Linha | O que faz |
 |---|---|
-| **Dimming** (escurecimento) | O interruptor geral, o primeiro a receber o foco. **Off (desativado) devolve a tela ao normal na hora**; as outras configurações ficam para a próxima vez. |
-| **Brightness** (brilho) | Um controle deslizante de 100 % até 1 % (◀ ▶): passos de 5 %, depois passos de 1 % abaixo de 10 %. Usado fora do modo noturno. |
-| **Night mode** (modo noturno) | Off, On (agora, até ser desativado) ou Scheduled (programado: todos os dias entre dois horários). |
-| **Night brightness** (brilho noturno) | Um controle deslizante próprio, de 1 % a 100 %. |
-| **Warmth** (tom quente) | Só no modo noturno: um tom âmbar que tira o azul da imagem, de 0 a 100 %. |
-| **Night starts**, **Night ends** (a noite começa, a noite termina) | A programação, em passos de 15 minutos; uma noite pode passar da meia-noite (das 21:00 às 07:00 é o padrão). |
-| **TV picture at night** (imagem da TV à noite) | Só em TVs baseadas em Realtek: também reduz a luz de fundo, o contraste e o brilho da própria TV durante a noite, com a luz de fundo dinâmica ativada, e traz de volta a imagem do dia pela manhã. Veja abaixo. |
-| **Night backlight**, **Night contrast**, **Night TV brightness**, **Night dynamic backlight** (luz de fundo, contraste, brilho da TV e luz de fundo dinâmica à noite) | A imagem da própria TV para a noite: luz de fundo 0, contraste 15, brilho 35 e luz de fundo dinâmica ativada por padrão. As mudanças chegam à TV na hora enquanto é noite. |
-| **Use the TV's picture now** (usar a imagem atual da TV) | Usa o que está definido no menu de imagem da própria TV como os valores da noite. |
+| **Escurecimento** | O interruptor geral, o primeiro a receber o foco. **Desativado devolve a tela ao normal na hora**; as outras configurações ficam para a próxima vez. |
+| **Brilho** | Um controle deslizante de 100 % até 1 % (◀ ▶): passos de 5 %, depois passos de 1 % abaixo de 10 %. Usado fora do modo noturno. |
+| **Modo noturno** | Desativado, Ativado (agora, até ser desativado) ou Programado (todos os dias entre dois horários). |
+| **Brilho noturno** | Um controle deslizante próprio, de 1 % a 100 %. |
+| **Tom quente** | Só no modo noturno: um tom âmbar que tira o azul da imagem, de 0 a 100 %. |
+| **Início da noite**, **Fim da noite** | A programação, em passos de 15 minutos; uma noite pode passar da meia-noite (das 21:00 às 07:00 é o padrão). |
+| **Imagem da TV à noite** | Só em TVs baseadas em Realtek: também reduz a luz de fundo, o contraste e o brilho da própria TV durante a noite, com a luz de fundo dinâmica ativada, e traz de volta a imagem do dia pela manhã. Veja abaixo. |
+| **Luz de fundo noturna**, **Contraste noturno**, **Brilho noturno da TV**, **Luz de fundo dinâmica à noite** | A imagem da própria TV para a noite: luz de fundo 0, contraste 15, brilho 35 e luz de fundo dinâmica ativada por padrão. As mudanças chegam à TV na hora enquanto é noite. |
+| **Usar a imagem atual da TV** | Usa o que está definido no menu de imagem da própria TV como os valores da noite. |
 
 Cada mudança aparece na hora, também por cima da tela de configurações, então você vê o resultado enquanto move o
 controle deslizante. As configurações são mantidas, e a camada e a programação voltam depois de reiniciar.
@@ -36,7 +36,7 @@ A camada nunca fica abaixo de 1 %. Abaixo de cerca de 5 % é difícil ver a imag
 normal é sempre a primeira linha. Se algum dia estiver escuro demais para achar o caminho, qualquer um destes devolve a
 tela normal:
 
-- abra o Brightness e pressione OK em **Dimming**;
+- abra o app (na lista de apps, **Brilho**) e pressione OK em **Escurecimento**;
 - de um computador, `adb shell am broadcast -a io.github.maxhayim.brightness.OFF -n io.github.maxhayim.brightness/.OffReceiver`;
 - `adb shell am force-stop io.github.maxhayim.brightness`, ou desinstale-o.
 
@@ -125,7 +125,7 @@ builds com a sua própria chave se for distribuí-los; o launcher vincula a resp
 MOKA R8G (Android 14), via ADB, com o app de tela inicial dela: a permissão de sobreposição concedida por ADB, a camada
 desenhada por cima da tela de configurações e da tela inicial, o modo noturno programado entrando às 21:13 dentro de uma
 janela das 21:00 às 07:00 (40 %, depois até 1 %, quente), cada controle deslizante alterando a camada na hora,
-**Dimming** em Off e o broadcast por ADB removendo a camada na hora e On trazendo-a de volta, a opção de imagem da TV
+**Escurecimento** em Desativado e o broadcast por ADB removendo a camada na hora e Ativado trazendo-a de volta, a opção de imagem da TV
 pedindo e recebendo a permissão de slices e movendo a luz de fundo da própria TV para 1 e de volta para 0 conforme o
 controle deslizante se movia, a imagem do dia da TV (luz de fundo 100, contraste 50, brilho 50) voltando sozinha às 07:00
 depois de uma noite com luz de fundo 0, a pergunta do cartão, o cartão em primeiro na grade e abrindo o app (em um app de

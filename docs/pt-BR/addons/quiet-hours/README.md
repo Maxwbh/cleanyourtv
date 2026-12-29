@@ -13,10 +13,10 @@ com um brilho violeta. Em qualquer outra tela inicial de Android TV ele é um ap
 
 | Linha | O que faz |
 |---|---|
-| **Quiet hours** (horário de silêncio) | Off (desativado), Scheduled (programado: todos os dias entre os horários abaixo) ou Always (sempre). A primeira a receber o foco. |
-| **Volume cap** (limite de volume) | O volume mais alto que a TV pode usar, de 5 % a 100 % da faixa de volume dela, em passos de 5 % (◀ ▶). A linha embaixo diz qual é esse passo de volume nesta TV. Nunca 0, para que um limite não pareça uma TV quebrada. |
-| **Starts**, **Ends** (começa, termina) | A programação, em passos de 15 minutos; das 20:00 às 07:00 por padrão, e uma janela pode passar da meia-noite. |
-| **Headphones** (fones de ouvido) | No cap (sem limite, o padrão) ou Capped too (também com limite), para fones Bluetooth, com fio e USB. |
+| **Horário de silêncio** | Desativado, Programado (todos os dias entre os horários abaixo) ou Sempre. A primeira a receber o foco. |
+| **Limite de volume** | O volume mais alto que a TV pode usar, de 5 % a 100 % da faixa de volume dela, em passos de 5 % (◀ ▶). A linha embaixo diz qual é esse passo de volume nesta TV. Nunca 0, para que um limite não pareça uma TV quebrada. |
+| **Início**, **Fim** | A programação, em passos de 15 minutos; das 20:00 às 07:00 por padrão, e uma janela pode passar da meia-noite. |
+| **Fones de ouvido** | Sem limite (o padrão) ou Com limite, para fones Bluetooth, com fio e USB. |
 
 A linha no topo mostra o volume atual e se o limite está valendo, e acompanha as teclas de volume do controle enquanto a
 tela está aberta. Ele combina com o [Headphones](../headphones/README.md) (a proteção de silêncio dele pausa e silencia quando os
@@ -26,7 +26,7 @@ fones caem) e com o [Brightness](../brightness/README.md) (uma imagem noturna es
 
 | Permissão | Por quê |
 |---|---|
-| Serviço em primeiro plano (`FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_SPECIAL_USE`) | Um serviço observa as mudanças de volume e traz o volume de volta ao limite. Ele roda enquanto o Quiet Hours está ativado (Scheduled ou Always) e para quando é desativado. |
+| Serviço em primeiro plano (`FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_SPECIAL_USE`) | Um serviço observa as mudanças de volume e traz o volume de volta ao limite. Ele roda enquanto o Quiet Hours está ativado (Programado ou Sempre) e para quando é desativado. |
 | Iniciar com o sistema (`RECEIVE_BOOT_COMPLETED`) | Para trazer o limite de volta depois de reiniciar ou de uma atualização. |
 
 Alterar o volume de mídia não exige permissão. Sem permissão de internet: nada sai da TV. Sem contas,
@@ -61,7 +61,7 @@ O build de release é assinado com a chave de debug para poder ser instalado via
 
 ## Testado em
 
-MOKA R8G (Android 14), via ADB, em um app de tela inicial que implementa a spec dos cartões de módulo: a pergunta do cartão e o cartão, a tela com a linha de volume e o serviço rodando enquanto Quiet Hours está em Scheduled. O teste mostrou que baixar o volume de um stream silenciado pode reativar o som dele no Android, então agora o limite não mexe em uma TV sem som (um teste de JVM cobre isso). O volume sendo baixado até o limite não foi testado com som: a TV de teste fica silenciada porque um bebê dorme por perto. Os testes de JVM cobrem as decisões (a janela que passa da meia-noite, o limite como passo de volume, nunca silêncio, fones de ouvido, volume fixo, sem som).
+MOKA R8G (Android 14), via ADB, em um app de tela inicial que implementa a spec dos cartões de módulo: a pergunta do cartão e o cartão, a tela com a linha de volume e o serviço rodando enquanto Quiet Hours está em Programado. O teste mostrou que baixar o volume de um stream silenciado pode reativar o som dele no Android, então agora o limite não mexe em uma TV sem som (um teste de JVM cobre isso). O volume sendo baixado até o limite não foi testado com som: a TV de teste fica silenciada porque um bebê dorme por perto. Os testes de JVM cobrem as decisões (a janela que passa da meia-noite, o limite como passo de volume, nunca silêncio, fones de ouvido, volume fixo, sem som).
 
 ## Mantenedor
 

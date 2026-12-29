@@ -12,9 +12,8 @@ para um canto no momento em que o [Frigate](https://frigate.video) gera um alert
 alto da imagem, que fica vermelha enquanto o evento continua e vai se esgotando depois que ele termina, como no
 Peek. O cartão sai sozinho alguns segundos depois do fim do evento.
 
-Enquanto há um cartão na tela, os botões do controle indicados nele agem sobre ele: **Dismiss** (Dispensar,
-padrão ◀) o fecha, **Snooze** (Adiar, padrão ▶) o fecha e mantém todos os cartões afastados por um tempo
-(padrão: 1 hora), e o opcional **Full screen** (Tela cheia, padrão ▲) abre aquela câmera na tela inteira até
+Enquanto há um cartão na tela, os botões do controle indicados nele agem sobre ele: **Dispensar** (padrão ◀) o fecha, **Adiar** (padrão ▶) o fecha e mantém todos os cartões afastados por um tempo
+(padrão: 1 hora), e o opcional **Tela cheia** (padrão ▲) abre aquela câmera na tela inteira até
 você apertar Voltar. Cada um pode ser configurado para agir só quando mantido pressionado, contra um toque
 acidental enquanto você navega em um app; nesse caso, uma pílula vai se desenhando em volta da ação enquanto o
 botão é mantido pressionado e fica verde quando soltar vai acioná-la. Todos os outros botões continuam
@@ -32,7 +31,7 @@ tela de configurações restringe ainda mais por câmera e objeto.
 | Permissão | Por quê |
 |---|---|
 | Sobrepor a outros apps (`SYSTEM_ALERT_WINDOW`) | Para desenhar o cartão sobre o que estiver passando. O cartão nunca recebe foco nem toques. Concedida pelo `install.sh` (a TCL a esconde nas Configurações). |
-| Serviço de acessibilidade (`KeyService`) | Para captar os botões do cartão (Dismiss, Snooze e, quando ativado, Full screen) enquanto há um cartão na tela. Ele liga a filtragem de teclas só enquanto um cartão aparece e a desliga em seguida, e não lê nenhuma outra tecla nem o conteúdo da tela. |
+| Serviço de acessibilidade (`KeyService`) | Para captar os botões do cartão (Dispensar, Adiar e, quando ativado, Tela cheia) enquanto há um cartão na tela. Ele liga a filtragem de teclas só enquanto um cartão aparece e a desliga em seguida, e não lê nenhuma outra tecla nem o conteúdo da tela. |
 | Internet (`INTERNET`) | Para acessar o seu broker MQTT e o seu servidor Frigate, e nada mais: sem telemetria, sem verificação de atualizações, sem anúncios. |
 | Serviço em primeiro plano (`FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_DATA_SYNC`) | Um único serviço em segundo plano mantém a conexão MQTT aberta (um keep-alive a cada 30 s, sem polling). |
 | Iniciar com a TV (`RECEIVE_BOOT_COMPLETED`) | Para reconectar depois de reiniciar. Em aparelhos TCL, o `install.sh` também permite o app-op `APP_AUTO_START`, sem o qual o firmware da TCL bloqueia isso. |
@@ -60,10 +59,10 @@ pertença ao complemento e não ao shell, e o `TestCardReceiver` mostra um cart�
    `MQTT: ok` e `Frigate: ok` (ou o que deu errado); depois mostra um cartão de teste. O arquivo enviado é
    apagado da TV assim que o complemento o lê.
 3. Aperte Home e responda **Mostrar cartão** quando o launcher perguntar sobre o cartão do complemento. Abra-o
-   para ver as configurações, em cinco seções: **Overview** (Visão geral: adiamento, estado da conexão),
-   **Cameras** (Câmeras: quais câmeras, e se as adicionadas depois contam), **Alerts** (Alertas: só alertas ou
-   também detecções, quais objetos), **Card** (Cartão: um cartão de teste para qualquer câmera, tamanho, canto,
-   quanto tempo fica, vídeo ao vivo, caixas) e **Remote** (Controle: cada tecla escolhida ao apertá-la, manter
+   para ver as configurações, em cinco seções: **Visão geral** (adiamento, estado da conexão),
+   **Câmeras** (quais câmeras, e se as adicionadas depois contam), **Alertas** (só alertas ou
+   também detecções, quais objetos), **Cartão** (um cartão de teste para qualquer câmera, tamanho, canto,
+   quanto tempo fica, vídeo ao vivo, caixas) e **Controle** (cada tecla escolhida ao apertá-la, manter
    pressionado para agir, tela cheia). As configurações alteradas ali valem até o próximo envio de configuração.
 
 ## Chaves de configuração
@@ -72,7 +71,7 @@ pertença ao complemento e não ao shell, e o `TestCardReceiver` mostra um cart�
 |---|---|---|
 | `mqtt` | obrigatória | `mqtt://user:password@host:1883`; use codificação percentual para `@ : /` no usuário ou na senha |
 | `frigateUrl` | obrigatória | `https://host:8971` (porta autenticada) ou `http://host:5000` |
-| `frigateUser`, `frigatePassword` | vazio | Login do Frigate; o certificado é aceito no primeiro contato e fixado. O Frigate cria um novo, autoassinado, sempre que o contêiner dele é recriado (uma atualização), a menos que `/etc/letsencrypt` seja um volume; nesse caso, Overview mostra **New certificate** (Novo certificado) com as duas impressões digitais, e OK na linha do Frigate passa a confiar nele |
+| `frigateUser`, `frigatePassword` | vazio | Login do Frigate; o certificado é aceito no primeiro contato e fixado. O Frigate cria um novo, autoassinado, sempre que o contêiner dele é recriado (uma atualização), a menos que `/etc/letsencrypt` seja um volume; nesse caso, a Visão geral mostra **Certificado novo** com as duas impressões digitais, e OK na linha do Frigate passa a confiar nele |
 | `topicPrefix` | `frigate` | Prefixo dos tópicos MQTT do Frigate |
 | `cameras` | `{}` (todas) | nome da câmera para o nome mostrado no cartão; só as câmeras listadas |
 | `newCameras` | `false` | com `cameras` preenchida: câmeras que o Frigate ganhar depois também abrem cartões |
@@ -102,13 +101,13 @@ stream principal de uma câmera pode ser grande (as câmeras de teste enviam 256
 câmera no go2rtc e indicá-lo em `streams` deixa tudo mais leve.
 
 Um replay de depuração do Frigate (câmera `_replay_<name>`) conta como a câmera que ele reproduz e aparece como
-"Name (replay)". O Frigate não publica itens de revisão para um replay, então cada objeto rastreado faz as vezes
+"Name (reprise)". O Frigate não publica itens de revisão para um replay, então cada objeto rastreado faz as vezes
 de um alerta, e o go2rtc não tem stream para ele, por isso um cartão de replay sempre mostra instantâneos.
 
 ## Testado em
 
 TCL 65Q650G (Android TV 11, Realtek RTD2851, 2 GB) com o launcher de referência 2.6, Frigate 0.18.2 e o
-broker Mosquitto do Home Assistant. Conferido com o controle real: Dismiss e Snooze sobre um vídeo do YouTube em
+broker Mosquitto do Home Assistant. Conferido com o controle real: Dispensar e Adiar sobre um vídeo do YouTube em
 reprodução sem que ele avançasse ou voltasse, todas as outras teclas passando direto, os botões Netflix,
 YouTube, Prime, Configurações e Entrada do launcher inalterados, o cartão sobre a tela inicial, o YouTube e a
 tela de configurações, a reconexão depois de reiniciar sem abrir o app, manter pressionado para adiar, e um

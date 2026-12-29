@@ -15,11 +15,11 @@ esse projeto, nem afiliado a eles. Para o launcher [Clean Your TV](../../../../R
 
 | Linha | O que mostra |
 |---|---|
-| **iPhones and Macs see this TV as** (iPhones e Macs veem esta TV como) | O nome no menu do AirPlay, ou Not seen (Não vista). |
-| **Screen mirroring** (Espelhamento de tela) | Offered (Oferecido), Audio only (Só áudio) ou No (Não). |
-| **Other AirPlay receivers here** (Outros receptores AirPlay aqui) | Quantos, com os nomes. |
+| **iPhones e Macs veem esta TV como** | O nome no menu do AirPlay, ou Não encontrada. |
+| **Espelhamento de tela** | Disponível, Só áudio ou Não. |
+| **Outros receptores AirPlay aqui** | Quantos, com os nomes. |
 | **AirPlay Server** | Abre o app, ou diz que ele não está instalado. |
-| **Look again** (Procurar de novo) | Escuta mais uma vez. |
+| **Procurar de novo** | Escuta mais uma vez. |
 
 A linha no topo explica o que fazer. O problema mais comum que ele detecta: um nome de AirPlay exatamente igual ao nome
 de dispositivo da própria TV. Nesse caso, o Android 14 recusa o segundo serviço mDNS com esse nome, então só o serviço de áudio é

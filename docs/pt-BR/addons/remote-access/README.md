@@ -6,17 +6,17 @@ Esta TV está aberta ao controle remoto pela rede agora? Uma única tela diz se 
 qual porta, o endereço da TV na sua rede doméstica e se o [Tailscale](https://tailscale.com) está instalado e
 conectado, com seu endereço. Um botão desativa a depuração de rede: a depuração ativada para configurar uma TV
 e depois esquecida é o motivo mais comum de uma TV continuar aberta. Para o launcher do [Clean Your TV](../../../../README.pt-BR.md), ele declara
-um [cartão de módulo](../../modules.md): depois que você responde **Mostrar cartão**, seu bloco mostra "Acesso remoto" com um
+um [cartão de módulo](../../modules.md): depois que você responde **Mostrar cartão**, seu bloco mostra "Remote Access" com um
 brilho vermelho. Em qualquer outra tela inicial de Android TV, é um app comum.
 
 ![Acesso remoto em uma TV](../../../../addons/remote-access/screenshot.jpg)
 
 | Linha | O que faz |
 |---|---|
-| **Network debugging (ADB)** (Depuração de rede) | Off (desativada), USB only (somente USB), On (ativada, porta 5555) ou Wireless debugging (Depuração sem fio). Recebe o foco primeiro. OK duas vezes em cinco segundos a desativa, o que também encerra qualquer sessão ADB em andamento. |
-| **This TV's address** (Endereço desta TV) | Seu endereço IPv4 na rede doméstica. |
-| **Tailscale** | Not installed (não instalado), Installed, not connected (instalado e não conectado) ou Connected (conectado) com seu endereço 100.x. OK abre o Tailscale. |
-| **Developer options** (Opções do desenvolvedor) | Abre as opções, onde a depuração é ativada de novo. |
+| **Depuração de rede (ADB)** | Desativada, Só USB, Ativada, porta 5555, ou Depuração por Wi-Fi. Recebe o foco primeiro. OK duas vezes em cinco segundos a desativa, o que também encerra qualquer sessão ADB em andamento. |
+| **Endereço desta TV** | Seu endereço IPv4 na rede doméstica. |
+| **Tailscale** | Não instalado, Instalado, desconectado, ou Conectado, com seu endereço 100.x. OK abre o Tailscale. |
+| **Opções do desenvolvedor** | Abre as opções, onde a depuração é ativada de novo. |
 
 Ele nunca ativa a depuração: isso continua nas Opções do desenvolvedor da própria TV.
 
@@ -46,7 +46,7 @@ pelo app encerra a conexão ADB que o script usou; é esse o objetivo. Para apen
 ## Limitações
 
 - **A porta** vem de uma propriedade do sistema que fica oculta para os apps em alguns firmwares; nesse caso a linha
-  diz On (ativada), sem a porta.
+  diz Ativada, sem a porta.
 - **Outros apps de controle** (o app de celular de um fabricante, Chromecast, AirPlay) não são ADB e não são cobertos.
 
 ## Testado em

@@ -6,7 +6,7 @@ Os próximos jogos dos seus times na tela inicial (Game Day = Dia de jogo), em c
 calendários que você já tem. Para o launcher [Clean Your TV](../../../../README.pt-BR.md) ele declara um
 [cartão de módulo](../../modules.md) ("Game Day", em que OK abre as configurações dele) e, com a chave
 `game_day` do launcher, entrega à tela inicial o próximo jogo de cada time: o painel abaixo do relógio mostra
-"Minnesota Wild at Dallas Stars" e "Puck drop in 2h 18m", depois "Live now" (Ao vivo agora) enquanto o jogo
+"Dallas Stars x Minnesota Wild" e "Disco em jogo em 2h 18min", depois "Ao vivo agora" enquanto o jogo
 acontece, e alterna entre os seus times a cada 30 segundos. Em qualquer outra tela inicial de Android TV ele é um
 app comum com as suas configurações.
 
@@ -19,38 +19,37 @@ app comum com as suas configurações.
 - **Uma vez por time.** O próximo evento de cada calendário dentro de uma semana ganha uma vez; um jogo que está
   em dois dos seus calendários (quando você segue os dois times) aparece uma vez só. Nada dentro de uma semana: o
   painel fica oculto.
-- **Sem placares.** Não há dados ao vivo: "Live now" vai do início do evento no calendário até o fim dele (ou a
+- **Sem placares.** Não há dados ao vivo: "Ao vivo agora" vai do início do evento no calendário até o fim dele (ou a
   duração típica de um jogo), e nunca se mostra placar, período nem entrada, então nada é estragado por spoiler.
 - **A palavra de cada esporte.** Cada calendário é associado a um esporte, que define a palavra antes da contagem
-  regressiva (o app a mostra em inglês):
+  regressiva:
 
 | Esporte | Palavra |
 |---|---|
-| American football, Rugby, Soccer (futebol americano, rúgbi, futebol) | Kickoff |
-| Australian rules football (futebol australiano) | First bounce |
-| Badminton, Pickleball, Table tennis, Tennis, Volleyball (badminton, pickleball, tênis de mesa, tênis, vôlei) | First serve |
-| Baseball, Softball (beisebol, softbol) | First pitch |
-| Basketball (basquete) | Tip-off |
-| Boxing, MMA (boxe, MMA) | Opening bell |
-| Cricket (críquete) | First ball |
-| Curling | First stone |
-| Darts (dardos) | Game on |
-| Field hockey (hóquei sobre a grama) | Push-back |
-| Gaelic football, Hurling (futebol gaélico, hurling) | Throw-in |
-| Golf (golfe) | Tee time |
-| Handball (handebol) | Throw-off |
-| Hockey (hóquei no gelo) | Puck drop |
-| Horse racing (corrida de cavalos) | Post time |
+| Futebol americano, Rúgbi, Futebol | Pontapé inicial |
+| Futebol australiano | Primeiro quique |
+| Badminton, Pickleball, Tênis de mesa, Tênis, Vôlei | Primeiro saque |
+| Beisebol, Softbol | Primeiro arremesso |
+| Basquete, Futebol gaélico, Hurling | Bola ao alto |
+| Boxe, MMA | Gongo inicial |
+| Críquete | Primeira bola |
+| Curling | Primeira pedra |
+| Dardos | Início da partida |
+| Hóquei sobre grama | Saída de bola |
+| Golfe | Saída do tee |
+| Handebol | Tiro de saída |
+| Hóquei | Disco em jogo |
+| Corrida de cavalos | Partida |
 | Lacrosse | Face-off |
-| Motor racing, flag start (automobilismo, largada com bandeira: NASCAR, IndyCar, carros esporte) | Green flag |
-| Motor racing, light start (automobilismo, largada com luzes: F1, F2, F3, MotoGP, Formula E) | Lights out |
-| Pro wrestling (luta livre profissional) | Bell time |
-| Rowing, Sailing (remo, vela) | Start gun |
-| Cycling, Esports, Other (ciclismo, e-sports, outro) | Starts |
+| Automobilismo, largada com bandeira (NASCAR, IndyCar, carros esporte) | Bandeira verde |
+| Automobilismo, largada com luzes (F1, F2, F3, MotoGP, Formula E) | Largada |
+| Luta livre profissional | Gongo |
+| Remo, Vela | Tiro de largada |
+| Ciclismo, E-sports, Outro | Começa |
 
   Um evento do calendário que não é um jogo (um draft, uma mensagem de boas-vindas) mostra o próprio título com
-  "Starts". No automobilismo e nos outros esportes individuais, treinos, classificações e sessões de shootout
-  dizem "Starts", e o evento principal recebe a palavra.
+  "Começa". No automobilismo e nos outros esportes individuais, treinos, classificações e sessões de shootout
+  dizem "Começa", e o evento principal recebe a palavra.
 
 ## Por que não há uma fonte de tabelas embutida
 
@@ -116,7 +115,7 @@ só o shell do ADB tem. Nada entra em backup.
 Hisense 75U75N (`hengshan`), Google TV 12, firmware `STT2.230310.002`, em 26 de outubro de 2026: dois calendários
 pelo script de configuração (um feed do Stanza por meio do endereço secreto do Google Agenda, e o feed do próprio
 time por meio de uma importação do Google), as configurações e a grade de 36 cores com o controle, e a tela
-inicial com a chave `game_day` do launcher: as contagens regressivas, "Live now" a partir de um calendário de
+inicial com a chave `game_day` do launcher: as contagens regressivas, "Ao vivo agora" a partir de um calendário de
 teste, o rodízio com pontos, e um fim de semana de F1 de teste como uma vez.
 
 ## Mantenedor

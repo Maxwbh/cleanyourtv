@@ -13,7 +13,7 @@ Um relógio cuco em forma de chalé na parede de uma sala de estar.
 - **Ele canta como um cuco na floresta**, depois que você liga o som, e nunca entre 22:00 e 8:00 nem por cima de música.
 
 É uma proteção de tela e um cartão de módulo na tela inicial do CleanYourTV que a mostra na hora: Voltar sai. Direita vai para a próxima hora. OK liga ou desliga o som.
-Em alemão em uma TV em alemão, em inglês em qualquer outra.
+Em alemão em uma TV em alemão, em português em uma TV em português, em inglês em qualquer outra.
 
 Uma imagem em movimento: [o repositório do autor](https://github.com/magicdude4eva/CleanyourTV-TCL-65Q7D-Pro/tree/main/addons/cuckoo-clock).
 

@@ -12,7 +12,7 @@ com um brilho verde-azulado. Em qualquer outra tela inicial de Android TV, é um
 
 | Linha | O que faz |
 |---|---|
-| **Cada caixa de som ou fone pareado** | Mostra Connected (Conectado) ou Not connected (Não conectado). OK conecta ou desconecta; a linha mostra Working... (Aguarde...) até o Android informar a mudança. Uma caixa de som desligada continua como Not connected. |
+| **Cada caixa de som ou fone pareado** | Mostra Conectado ou Não conectado. OK conecta ou desconecta; a linha mostra Aguarde… até o Android informar a mudança. Uma caixa de som desligada continua como Não conectado. |
 
 A API pública do Android não tem nenhuma das duas chamadas, então o complemento usa o conectar e o desconectar do próprio perfil de áudio, que um
 app comum pode chamar com a permissão Dispositivos por perto (BLUETOOTH_ADMIN até o Android 11). Ele atua somente em áudio Bluetooth clássico (A2DP). Na

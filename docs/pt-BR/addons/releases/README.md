@@ -8,22 +8,22 @@ adicionado por último, em uma única tela na TV. Para o launcher [Clean Your TV
 
 | Coluna | Mostra |
 |---|---|
-| Recently added (adicionados recentemente) | As últimas importações, da mais nova para a mais antiga, um cartão por importação: um filme, um episódio ("3x05") ou um pacote de temporada ("Season 1"). |
-| Today (hoje) | Os filmes, depois os episódios por horário de exibição, cada um com o pôster e "Downloaded" (baixado), "Downloading" (baixando), "Blocked" (bloqueado), "Missing" (faltando), "Not aired yet" (ainda não exibido) ou "Not monitored" (não monitorado). Today é o painel iluminado no meio. |
-| Coming up (em breve) | Os próximos 7 dias como uma agenda. Os dias sem lançamento ficam de fora. |
+| Adicionados recentemente | As últimas importações, da mais nova para a mais antiga, um cartão por importação: um filme, um episódio ("3x05") ou um pacote de temporada ("Temporada 1"). |
+| Hoje | Os filmes, depois os episódios por horário de exibição, cada um com o pôster e "Baixado", "Baixando", "Bloqueado", "Ausente", "Ainda não exibido" ou "Não monitorado". Hoje é o painel iluminado no meio. |
+| Em breve | Os próximos 7 dias como uma agenda. Os dias sem lançamento ficam de fora. |
 
 <img src="../../../../addons/releases/screenshot-downloads.jpg" width="640" alt="A visão Downloads do Releases em uma TV">
 
 Um título ou um detalhe que não cabe na linha rola enquanto essa linha tem o foco.
 
-No pé de Today fica o link Downloads, com quantos downloads estão na fila e quantas importações estão
+No pé de Hoje fica o link Downloads, com quantos downloads estão na fila e quantas importações estão
 bloqueadas. OK nele abre Downloads: cada download com o progresso, o tamanho, o tempo restante e o cliente, do que termina
 antes para o que termina depois, e cada importação bloqueada com o motivo que o Sonarr ou o Radarr informa. Um pacote de
 temporada é um único download.
 Voltar retorna. A fila é lida de novo uma vez por minuto enquanto a tela aparece: os servidores consultam seus clientes de
 download mais ou menos com essa frequência.
 
-- "Today" é o dia no relógio da TV. Um episódio conta pelo horário de exibição no fuso horário da TV.
+- "Hoje" é o dia no relógio da TV. Um episódio conta pelo horário de exibição no fuso horário da TV.
 - Um filme conta quando uma das datas de lançamento dele cai nesse dia.
 - Um servidor que não responde aparece como uma linha de erro, nunca como uma coluna vazia.
 

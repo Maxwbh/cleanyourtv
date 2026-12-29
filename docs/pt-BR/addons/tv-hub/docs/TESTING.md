@@ -41,38 +41,38 @@ Instale: `adb install -r app/build/outputs/apk/debug/app-debug.apk`. Anote o mod
 
 ### 1. Instalação e primeira abertura
 - [ ] O TV Hub aparece na fileira de apps (Android TV / Google TV) ou em Apps > Your Apps (Fire TV) com o banner dele.
-- [ ] A primeira abertura mostra a página de boas-vindas; **Skip for now** (pular por enquanto) abre Home com "No sources yet".
-- [ ] Settings > Run setup again traz a página de boas-vindas de volta.
+- [ ] A primeira abertura mostra a página de boas-vindas; **Pular por enquanto** abre o Início com "Nenhuma fonte ainda".
+- [ ] Configurações > Refazer a configuração inicial traz a página de boas-vindas de volta.
 
 ### 2. Fontes
-- [ ] Adicione `demo.m3u`; **Check** (verificar) informa "Found 5 channels, 1 skipped and a guide address".
-- [ ] Depois de salvar, Sources mostra 5 canais, "1 entries skipped" e um horário.
-- [ ] Um endereço errado (`http://IP:8000/nope.m3u`) mostra "Nothing at that address (HTTP 404)" em Check e, se for salvo, em vermelho em Sources.
-- [ ] `empty.m3u` mostra um erro; `invalid.xml` como fonte XMLTV mostra "not valid XMLTV"; os canais de demonstração permanecem.
-- [ ] Pare o http.server e pressione Refresh: as fontes mostram erros, os canais da última atualização permanecem.
-- [ ] Desative uma fonte: os canais dela saem de Live TV e do Guide. Ative-a: eles voltam.
+- [ ] Adicione `demo.m3u`; **Testar** informa "5 canais encontrados (ignorados: 1) e um endereço de guia. Salve para adicionar.".
+- [ ] Depois de salvar, Fontes mostra 5 canais, "1 item ignorado (não é http/https ou está criptografado)" e um horário.
+- [ ] Um endereço errado (`http://IP:8000/nope.m3u`) mostra "Não há nada nesse endereço (HTTP 404)" em Testar e, se for salvo, em vermelho em Fontes.
+- [ ] `empty.m3u` mostra um erro; `invalid.xml` como fonte XMLTV mostra "O guia não é um XMLTV válido"; os canais de demonstração permanecem.
+- [ ] Pare o http.server e pressione Atualizar: as fontes mostram erros, os canais da última atualização permanecem.
+- [ ] Desative uma fonte: os canais dela saem de TV ao vivo e do Guia. Ative-a: eles voltam.
 
 ### 3. Guia e listas
-- [ ] Guide: fileiras dos canais 1 a 5; de 1 a 3 têm programação, o 4 diz "No guide information", a linha do agora está na hora atual.
+- [ ] Guia: fileiras dos canais 1 a 5; de 1 a 3 têm programação, o 4 diz "Sem informações de programação", a linha do agora está na hora atual.
 - [ ] Cima/Baixo alternam entre canais, Esquerda/Direita entre programas; Esquerda no primeiro programa volta ao menu.
-- [ ] OK em um programa no ar o reproduz; OK em um posterior abre os detalhes com Watch e Favorite.
-- [ ] Manter OK pressionado: aparece a estrela; a página Favorites e o filtro Favorites o listam.
-- [ ] Live TV: categorias (All, Favorites, Demo, Sport, Films), a busca por "spo" encontra Demo Sport, o número "3" também o encontra.
-- [ ] Home: Recently watched se preenche depois da reprodução; fileira Favorites; fileira Apps se houver apps escolhidos.
+- [ ] OK em um programa no ar o reproduz; OK em um posterior abre os detalhes com "Assistir agora" e "Adicionar aos Favoritos".
+- [ ] Manter OK pressionado: aparece a estrela; a página Favoritos e o filtro Favoritos o listam.
+- [ ] TV ao vivo: categorias (Todos, Favoritos, Demo, Sport, Films), a busca por "spo" encontra Demo Sport, o número "3" também o encontra.
+- [ ] Início: "Assistidos recentemente" se preenche depois da reprodução; fileira Favoritos; fileira Apps se houver apps escolhidos.
 
 ### 4. Player
 - [ ] O canal 1 é reproduzido em poucos segundos, com um indicador de carregamento enquanto carrega; o banner mostra o programa atual e o próximo.
 - [ ] Cima/Baixo e Canal +/- mudam de canal; Esquerda volta ao anterior; digitar 4 sintoniza o canal 4.
-- [ ] O canal 2 (404) mostra "The stream was not found…" ou "refused it"; OK tenta de novo; Cima segue adiante.
-- [ ] O canal 5 (inacessível) tenta de novo e depois mostra "Can't reach the stream's server".
-- [ ] Com `backup.m3u` adicionado e a unificação ativada, o canal 3 mostra "Trying …backup" e é reproduzido.
-- [ ] Menu (ou manter OK pressionado) lista as faixas de áudio e "Subtitles: off".
+- [ ] O canal 2 (404) mostra "A transmissão não foi encontrada no servidor." ou "O servidor da transmissão a recusou…"; OK tenta de novo; Cima segue adiante.
+- [ ] O canal 5 (inacessível) tenta de novo e depois mostra "Não foi possível acessar o servidor da transmissão".
+- [ ] Com `backup.m3u` adicionado e a unificação ativada, o canal 3 mostra "Tentando …backup" e é reproduzido.
+- [ ] Menu (ou manter OK pressionado) lista as faixas de áudio e "Legendas: desativadas".
 - [ ] Voltar retorna à página de onde você partiu. Botão Início durante a reprodução, depois `adb shell dumpsys media.audio_flinger | grep -i tvhub` ou `top`: nenhuma reprodução do TV Hub continua.
 
 ### 5. Provedores que precisam de hardware
-- [ ] HDHomeRun: **Scan the network** (procurar na rede) encontra o sintonizador; os canais são reproduzidos (marque H.264 em um EXTEND se houver som mas não imagem).
+- [ ] HDHomeRun: **Procurar na rede** encontra o sintonizador; os canais são reproduzidos (marque H.264 em um EXTEND se houver som mas não imagem).
 - [ ] Dispatcharr: endereço do servidor e um perfil de saída; com a rede da TV não permitida, a mensagem de 403 aparece.
-- [ ] Apps de streaming: os apps conhecidos instalados vêm marcados; "Show every TV app" lista os demais; o atalho em Home abre o app; desinstale o app e ele some de Home.
+- [ ] Apps de streaming: os apps conhecidos instalados vêm marcados; "Mostrar todos os apps de TV" lista os demais; o atalho no Início abre o app; desinstale o app e ele some do Início.
 
 ### 6. Cartão de módulo do CleanYourTV
 Em uma TV com o CleanYourTV (com.gathin.tvhome) ou um fork que mantenha a categoria de cartão dele:
@@ -102,7 +102,7 @@ adb logcat -d -s TvHomeCards
 ### 8. Hardware limitado
 Em uma TV de 1 GB: adicione uma playlist com alguns milhares de canais e um guia XMLTV completo; cronometre a atualização;
 role o guia mantendo Baixo pressionado: ele deve acompanhar sem que a TV trave. `adb shell dumpsys meminfo io.github.maxhayim.tvhub`
-depois da rolagem deve ficar bem abaixo de 150 MB de PSS total. Settings > Animations desativado em TVs lentas.
+depois da rolagem deve ficar bem abaixo de 150 MB de PSS total. Configurações > Animações desativado em TVs lentas.
 
 ## Resultados até agora
 

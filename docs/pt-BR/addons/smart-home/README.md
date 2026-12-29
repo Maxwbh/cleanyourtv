@@ -20,7 +20,7 @@ projeto Home Assistant nem afiliado a ele. Para o launcher [Clean Your TV](../..
 | Climatização | `climate.*`: temperatura do ambiente → temperatura definida | ◀ ▶ muda a temperatura definida |
 | Sensores | `sensor.*` com classe de dispositivo temperatura ou umidade | Só exibição |
 | Portas e janelas | `binary_sensor.*` com classe de dispositivo porta, janela, porta de garagem ou abertura | Só exibição |
-| Fechaduras | `lock.*`, trancada ou destrancada | **Só exibição: um controle de TV nunca destranca uma porta** |
+| Fechaduras | `lock.*`, Trancado ou Destrancado | **Só exibição: um controle de TV nunca destranca uma porta** |
 
 No máximo 80 entidades, ordenadas por nome dentro de cada seção; as indisponíveis ficam esmaecidas. Uma cena que nunca
 foi executada aparece como `unknown` no Home Assistant e ainda pode ser executada. Os preços de combustível aparecem como o
@@ -33,7 +33,7 @@ Ele lê `GET /api/states` a cada 10 segundos enquanto a tela está aberta, e nad
 Você precisa do endereço do servidor (por exemplo, `http://192.168.1.50:8123`) e de um token de acesso de longa duração: no Home
 Assistant, abra seu perfil, depois Security (Segurança), Long-lived access tokens (Tokens de acesso de longa duração), Create token (Criar token). Depois, escolha uma opção:
 
-- abra o app e preencha **Home Assistant address** (Endereço do Home Assistant) e **Access token** (Token de acesso) com
+- abra o app e preencha **Endereço do Home Assistant** e **Token de acesso** com
   o teclado da TV (ou o do controle no celular), ou
 - coloque os dois em um arquivo e envie-o de um computador, para que o token nunca seja digitado na TV nem apareça em uma linha de comando:
 

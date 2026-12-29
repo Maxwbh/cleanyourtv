@@ -23,7 +23,7 @@ quando o launcher perguntar sobre o cartão dele, ou ative-o depois em Configura
 cartão abre a tela própria do panchang; ele não consegue colocar uma leitura ao vivo no cabeçalho do launcher
 nem na legenda do bloco.
 
-A tela mostra o calendário e a era com o ano ("North Indian · Vikram Samvat 2083"), o mês e o dia de hoje na
+A tela mostra o calendário e a era com o ano ("Norte da Índia · Vikram Samvat 2083"), o mês e o dia de hoje na
 escrita da região e em letras latinas, a data gregoriana no idioma da TV, os quatro
 membros com a hora em que cada um termina ("até 04:12", com "+1" quando cai depois da meia-noite), nascer e
 pôr do sol, o Rahu Kala, o Yamaganda, o Gulika e o Abhijit do dia em duas colunas de dois, e a cidade a que a
@@ -48,7 +48,7 @@ Um panchang é lido ao nascer do sol, e este o lê no nascer do sol da cidade es
 | Nakshatra | a mansão lunar em que a Lua está, entre 27 | `Rohini`, e quando termina |
 | Yoga | a longitude combinada do Sol e da Lua, em 27 partes | `Shiva`, e quando termina |
 | Karana | metade de um tithi, com um de 11 nomes | `Vishti`, e quando termina |
-| Nascer e pôr do sol | calculados para a cidade naquele dia | `Sunrise 06:31 · Sunset 18:28` |
+| Nascer e pôr do sol | calculados para a cidade naquele dia | `Nascer do sol 06:31 · Pôr do sol 18:28` |
 
 Os nomes dos membros ficam em letras latinas, como termos técnicos do panchang, enquanto o mês, o paksha
 e o número do dia são escritos na escrita e nos algarismos da própria região (o tâmil mantém os algarismos

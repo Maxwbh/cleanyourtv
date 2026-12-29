@@ -16,7 +16,7 @@ minutos cada, alternadamente.
   países, e nada pede a sua localização.
 
 É uma proteção de tela e um cartão de módulo na tela inicial do CleanYourTV que a mostra na hora: Voltar sai. Direita alterna entre o planetário e o céu.
-Em alemão em uma TV em alemão, em inglês em qualquer outra.
+Em alemão em uma TV em alemão, em português em uma TV em português, em inglês em qualquer outra.
 
 Uma imagem em movimento: [o repositório do autor](https://github.com/magicdude4eva/CleanyourTV-TCL-65Q7D-Pro/tree/main/addons/orrery).
 

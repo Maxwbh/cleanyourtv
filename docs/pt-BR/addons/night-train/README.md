@@ -21,7 +21,7 @@ A vista de um vagão-leito (Night Train = Trem noturno) dando a volta na Áustri
 
 É uma proteção de tela e um cartão de módulo na tela inicial do CleanYourTV que a mostra na hora: Voltar sai. Direita
 vai para a próxima chegada e, depois de Graz, primeiro para o túnel de Koralm, então 27 toques dão uma volta completa.
-Em alemão em uma TV em alemão, em inglês em qualquer outra.
+Em alemão em uma TV em alemão, em português em uma TV em português, em inglês em qualquer outra.
 
 Todas as 26 paradas e uma imagem em movimento: [o repositório do autor](https://github.com/magicdude4eva/CleanyourTV-TCL-65Q7D-Pro/tree/main/addons/night-train).
 

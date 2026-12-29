@@ -2,7 +2,7 @@
 
 # TV Inspector
 
-Cartão de módulo opcional e independente para Android TV, mantido por [@shaharukhs](https://github.com/shaharukhs).
+(Inspetor de TV) Cartão de módulo opcional e independente para Android TV, mantido por [@shaharukhs](https://github.com/shaharukhs).
 Ele responde às duas perguntas que uma lista de TV ou um relato de bug sempre faz: o que este controle realmente envia,
 e o que esta TV consegue reproduzir?
 

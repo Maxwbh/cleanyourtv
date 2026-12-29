@@ -38,7 +38,7 @@ não aparece nas capturas do player porque a TV o deixa de fora das capturas de 
 | Apps de TV ao vivo instalados | Atalhos que abrem o app (Pluto TV, Tubi, Plex, Kodi, Channels, HDHomeRun, YouTube TV, Sling, Philo, Haystack, Live Channels, TiviMate ou qualquer app de TV que você escolher) |
 | Guia | Grade de programação, agora e a seguir, categorias, favoritos, assistidos recentemente, busca, detalhes do programa |
 | Player | Media3: streams HLS e progressivos (MPEG-TS, MP4 e os outros contêineres que o Media3 lê), canal acima/abaixo, canal anterior, digitação de número, faixas de áudio e legenda, recuperação e alternativa em caso de falha |
-| Reproduzir um canal quando o app abre | Desativado por padrão. Ativado, o app abre direto no player, no último canal assistido, ou no menor número de canal na primeira vez, como faz um decodificador de TV. Voltar, no player, retorna ao hub |
+| Reproduzir um canal ao abrir o app | Desativado por padrão. Ativado, o app abre direto no player, no último canal assistido, ou no menor número de canal na primeira vez, como faz um decodificador de TV. Voltar, no player, retorna ao hub |
 | Unificação | Canais com o mesmo `tvg-id` em várias fontes aparecem uma vez só; o player alterna entre os streams deles em caso de falha. Pode ser desativada |
 | Cartão de módulo do CleanYourTV | Declarado conforme a spec 1 (`res/xml/module_card.xml`) |
 
@@ -51,11 +51,11 @@ não aparece nas capturas do player porque a TV o deixa de fora das capturas de 
 - **Nenhum sintonizador USB.** Isso exige uma entrada de TV ou um driver do fabricante; não foi tentado.
 - **Nenhum login do Xtream Codes.** Não implementado. Muitos serviços também fornecem um endereço M3U; o Dispatcharr
   pode receber uma conta Xtream e servi-la como M3U.
-- **Nada de DASH, RTSP, RTMP ou multicast UDP.** Essas entradas são ignoradas e contadas na tela Sources.
+- **Nada de DASH, RTSP, RTMP ou multicast UDP.** Essas entradas são ignoradas e contadas na tela Fontes.
 - **Nada de DRM.** Canais criptografados falham com uma mensagem que diz isso.
 - **Nada de gravação, catch-up ou atualização do guia em segundo plano.** O guia é atualizado quando o app abre
-  (se tiver mais de 12 horas, por padrão) ou quando você pressiona Refresh (Atualizar).
-- **Só em inglês** por enquanto; as strings estão no código, ainda não nos recursos.
+  (se tiver mais de 12 horas, por padrão) ou quando você pressiona **Atualizar**.
+- **Idiomas:** inglês e português do Brasil.
 - **Nenhum backup nem importação da configuração** por enquanto.
 
 ## Instalar
@@ -77,23 +77,23 @@ assinatura, e uma chave diferente faz com que ele pergunte de novo.
 
 ## Configurar
 
-Na primeira abertura, o TV Hub oferece cada fonte; todas são opcionais, e **Skip for now** (pular por enquanto) vai
-direto para o hub. Mais tarde, vá em **Sources > Add a source** (Fontes > Adicionar uma fonte).
+Na primeira abertura, o TV Hub oferece cada fonte; todas são opcionais, e **Pular por enquanto** vai
+direto para o hub. Mais tarde, vá em **Fontes > Adicionar fonte**.
 
-- **M3U playlist**: o endereço da playlist. Se a playlist indicar um guia no cabeçalho, esse guia também é
+- **Lista M3U**: o endereço da playlist. Se a playlist indicar um guia no cabeçalho, esse guia também é
   lido (dá para desativar por fonte). Você pode informar um endereço XMLTV separado.
-- **XMLTV guide**: um guia para canais de qualquer fonte.
+- **Guia XMLTV**: um guia para canais de qualquer fonte.
 - **Dispatcharr**: o endereço em que você abre o Dispatcharr, por exemplo `http://192.168.1.50:9191`, e, se quiser,
   o nome de um perfil de saída. O Dispatcharr só serve seu M3U/EPG às redes que você permite nas configurações dele;
-  "refused access (HTTP 403)" significa que a rede da TV ainda não está nessa lista.
-- **HDHomeRun**: **Scan the network** (procurar na rede), ou digite o endereço do sintonizador. A TV aberta muitas
+  "O servidor recusou o acesso (HTTP 403)" significa que a rede da TV ainda não está nessa lista.
+- **HDHomeRun**: **Procurar na rede**, ou digite o endereço do sintonizador. A TV aberta muitas
   vezes é vídeo MPEG-2, que muitos chips de Android TV não conseguem decodificar (o Chromecast com Google TV entre
-  eles); em um HDHomeRun EXTEND, marque **Ask the tuner for H.264** (pedir H.264 ao sintonizador).
-- **Streaming apps**: marque os apps instalados que devem aparecer como atalhos em Home.
+  eles); em um HDHomeRun EXTEND, marque **Pedir H.264 ao sintonizador**.
+- **Apps de streaming**: marque os apps instalados que devem aparecer como atalhos no Início.
 
-**Check** (verificar) lê uma fonte uma vez sem salvar, então um endereço errado aparece na hora.
+**Testar** lê uma fonte uma vez sem salvar, então um endereço errado aparece na hora.
 
-**Settings > Play a channel when the app opens** (reproduzir um canal quando o app abre) transforma o hub em um decodificador de TV: o app abre no player em vez de Home, retomando o último canal assistido, ou o menor número de canal na primeira execução. Os números dos canais vêm de `tvg-chno` na playlist; sem eles os canais continuam lá, na ordem da lista, e só a digitação de número não tem com o que corresponder.
+**Configurações > Reproduzir um canal ao abrir o app** transforma o hub em um decodificador de TV: o app abre no player em vez do Início, retomando o último canal assistido, ou o menor número de canal na primeira execução. Os números dos canais vêm de `tvg-chno` na playlist; sem eles os canais continuam lá, na ordem da lista, e só a digitação de número não tem com o que corresponder.
 
 ## Controle remoto
 
@@ -129,10 +129,10 @@ não altera nada em `launcher/`. Em outros launchers o cartão é ignorado e o T
 ## Permissões
 
 - `INTERNET` é a única permissão: playlists, guias, logos e streams, e somente para as fontes que você adiciona.
-- "Scan the network" envia um broadcast UDP na porta 65001 para a rede local, somente quando você o pressiona.
+- "Procurar na rede" envia um broadcast UDP na porta 65001 para a rede local, somente quando você o pressiona.
 - `usesCleartextTraffic` está ativado porque servidores domésticos (Dispatcharr, HDHomeRun, um NAS) e muitas playlists usam http simples.
-- Visibilidade de pacotes: os apps de TV ao vivo conhecidos estão listados em `<queries>`, e "Show every TV app"
-  (mostrar todos os apps de TV) usa uma consulta de intent `LEANBACK_LAUNCHER`. Sem `QUERY_ALL_PACKAGES`.
+- Visibilidade de pacotes: os apps de TV ao vivo conhecidos estão listados em `<queries>`, e "Mostrar todos os apps de TV"
+  usa uma consulta de intent `LEANBACK_LAUNCHER`. Sem `QUERY_ALL_PACKAGES`.
 - As configurações das fontes (endereços, que muitas vezes contêm nome de usuário e senha) são criptografadas com uma
   chave AES guardada no Android Keystore. Em uma TV cujo Keystore esteja com defeito, elas passam para o armazenamento
   privado do app, sem criptografia; o app registra no log uma linha que diz isso.
@@ -148,7 +148,7 @@ foi conferido no APK compilado, mas ainda não em uma TV com este launcher.
 
 Hisense HiSmartTV A4 (xiaoyushan, MStar m7322, Android TV 9 / SDK 28, firmware PTMR.190127.037,
 1.8 GB de RAM, armeabi-v7a): uma playlist M3U de 106 canais com `tvg-chno`, guia, reprodução,
-canal acima/abaixo, digitação de número e **Play a channel when the app opens** a partir de uma partida a frio. O
+canal acima/abaixo, digitação de número e **Reproduzir um canal ao abrir o app** a partir de uma partida a frio. O
 cartão de módulo foi oferecido pelo launcher e recusado ("Manter oculto"), então foi usado o bloco normal.
 
 ## Compilar
