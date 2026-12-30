@@ -27,7 +27,7 @@ Não é necessário root, reinstalar o firmware ou utilizar um cabo USB. Os apli
 
 Esta página apresenta os principais recursos e como utilizá-los. Cada modelo de TV, região e versão de firmware possui sua própria lista de aplicativos e limitações. Por isso, verifique primeiro as informações específicas da sua TV.
 
-Os guias traduzidos estão reunidos em [docs/pt-BR](docs/pt-BR/README.md). Em caso de divergência, prevalece o [README em inglês](README.md). As observações específicas de cada modelo estão disponíveis na [lista de TVs compatíveis](examples/README.md).
+Os guias traduzidos estão reunidos em [docs/pt-BR](docs/pt-BR/README.md). Em caso de divergência, prevalece o [README em inglês](README.md). As observações específicas de cada modelo estão disponíveis na [lista de TVs compatíveis](docs/pt-BR/examples/README.md).
 
 > [!WARNING]
 > **Sua TV é Samsung, LG, Roku ou de outra marca que não utiliza Android?**
@@ -145,7 +145,7 @@ Listas testadas e enviadas por colaboradores, com uma pasta por modelo em [`exam
 com mais listas, cada uma com um link para seus modelos no site:
 
 **Encontre sua TV:** pesquise em [cleanyour.tv/tvs](https://cleanyour.tv/tvs) ou consulte a tabela completa em
-[docs/pt-BR/examples/README.md](examples/README.md).
+[docs/pt-BR/examples/README.md](docs/pt-BR/examples/README.md).
 
 Sua TV não está na lista? O prompt identifica os aplicativos desnecessários por conta própria. Depois, adicione
 sua lista para que a próxima pessoa com o mesmo modelo não precise repetir esse trabalho:

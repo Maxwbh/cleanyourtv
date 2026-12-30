@@ -7,7 +7,7 @@ foi instalado e usado neste aparelho. A mudança de pacote e a transferência do
 na mesma sessão e após reiniciar. Na época deste relato, não havia uma lista testada por vários dias.
 Em 28 de dezembro de 2026, o dono relatou 44 dias de uso normal; uma nova verificação por ADB, somente de leitura,
 confirmou o Anoki ainda desativado, o mesmo firmware e o mesmo CleanYourTV 3.5, e o HomeKeyService ativado e vinculado.
-Veja a [lista testada e o acompanhamento](../../../examples/qilive-fhd-android-tv-11/README.md).
+Veja a [lista testada e o acompanhamento](../examples/qilive-fhd-android-tv-11/README.md).
 
 ## Identidade do aparelho verificada
 

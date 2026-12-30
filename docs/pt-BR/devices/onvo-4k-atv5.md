@@ -69,7 +69,7 @@ sessão a tenha ativado.
 ## Tela inicial: launcherx mantido, redirecionado
 
 Para manter a rede salva e o Cast sem reconectar, o launcherx e o setupwraith ficaram ativados. O launcher assumiu o
-Home através do redirecionamento de [`examples/sony-bravia-vu3/README.md`](../../../examples/sony-bravia-vu3/README.md):
+Home através do redirecionamento de [`examples/sony-bravia-vu3/README.md`](../examples/sony-bravia-vu3/README.md):
 `stock_home_redirect` definido como launcherx, `key_filter` false, `restore_key_services` true, mais o `live_tv_package`
 acima. Ele foi instalado com
 `STOCK_LAUNCHER=none RESTORE_KEY_SERVICES=1 HOME_KEY_SERVICE=1` [`launcher/build-and-install.sh`](../../../launcher/build-and-install.sh).

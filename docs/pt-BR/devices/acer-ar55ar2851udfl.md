@@ -4,7 +4,7 @@
 
 Este Acer do mercado indiano informa device SCBC `R4`, Realtek `rtd2851m`, Android TV 14 (SDK 34),
 build `UKR1.260308` / incremental `3272`. Ele é próximo do
-[exemplo AR55AR2851UDPRO](../../../examples/acer-ar55ar2851udpro/README.md), mas as escolhas de pacotes
+[exemplo AR55AR2851UDPRO](../examples/acer-ar55ar2851udpro/README.md), mas as escolhas de pacotes
 do dono e a troca da tela inicial foram diferentes. As mudanças foram feitas em 2026-10-23, e o
 dono relata dois dias de testes até 2026-10-24. Esta ainda não é uma lista de debloat de vários
 dias. O dono também relata um desligamento completo e reinício, com a tela Início limpa e os apps funcionando.

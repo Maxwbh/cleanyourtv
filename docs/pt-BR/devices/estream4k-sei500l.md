@@ -24,8 +24,8 @@ foi relatado uma vez antes, sem que o ADB fosse alcançado
 
 Todo `pm disable-user` responde `This command is illegal!`, e desinstalar é pior: `pm uninstall --user 0`
 responde `core application` e `pm uninstall` responde `DELETE_FAILED_INTERNAL_ERROR`. É a mesma recusa que o
-[TiVo Stream 4K](../../../examples/tivo-stream-4k/README.md), o
-[Nokia Streaming Box 8000](../../../examples/nokia-streaming-box-8000/README.md) e os
+[TiVo Stream 4K](../examples/tivo-stream-4k/README.md), o
+[Nokia Streaming Box 8000](../examples/nokia-streaming-box-8000/README.md) e os
 [boxes waipu.tv](waipu-tv-stick.md) dão: firmware construído sobre o middleware NES, com os serviços `com.nes.*`.
 
 O que funciona, por pacote: `pm suspend --user 0 <pkg>`, `cmd appops set <pkg> RUN_ANY_IN_BACKGROUND ignore` e

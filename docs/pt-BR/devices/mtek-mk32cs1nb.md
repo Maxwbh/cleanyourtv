@@ -16,7 +16,7 @@ dono compilou no lugar, mantido aqui porque é a parte que outro dono desta plac
 ## ADB, sem Opções do desenvolvedor
 
 Este firmware não tem a tela de Opções do desenvolvedor. O ADB fica no menu de fábrica da CVTE, o caminho que
-[`examples/super-general-cvte-t972`](../../../examples/super-general-cvte-t972/README.md) registra para a mesma placa
+[`examples/super-general-cvte-t972`](../examples/super-general-cvte-t972/README.md) registra para a mesma placa
 MT5863: com uma fonte na frente (TV ou HDMI, não o launcher), aperte MENU e depois 1 1 4 7 no controle, e
 configure DEBUG > ADB ENABLE.
 

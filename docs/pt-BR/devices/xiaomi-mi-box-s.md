@@ -62,7 +62,7 @@ Um `live_tv_package` vazio (sem sintonizador) pode ser enviado como um `config.j
 Uma quarta Mi Box S, feita no Windows com o Claude e uma versão em linguagem simples do `PROMPT.md`, sem
 terminal para o dono. Mesmo build das três primeiras: `Xiaomi/oneday/oneday:9/PI/3933:user/release-keys`, SDK
 28, 2 GB de RAM, 1920x1080 a 320 dpi, 5 GB em `/data`. O launcher é o 2.6.0 (`0bb7f7ed`); nada em `launcher/`
-foi mudado. O tema é [`examples/xiaomi-mi-box-s/theme/`](../../../examples/xiaomi-mi-box-s/theme/README.md).
+foi mudado. O tema é [`examples/xiaomi-mi-box-s/theme/`](../examples/xiaomi-mi-box-s/theme/README.md).
 
 O resultado, fotografado da própria TV. O LumiFlow alterna as fotos do próprio dono, embaralhadas, uma por
 minuto:

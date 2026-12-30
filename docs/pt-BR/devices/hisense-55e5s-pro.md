@@ -40,7 +40,7 @@ mantém o vod e o livetv.
 As Configurações originais do Android nesta unidade são **modificadas**: não há caminho utilizável até as
 Opções do desenvolvedor nem até a depuração USB / sem fio pelos menus da própria TV. Guias que funcionam em
 outros aparelhos Hisense / VIDAA — inclusive abrir um menu de fábrica e alternar o **ToFac** (como em
-[`examples/hisense-e5q-pro/`](../../../examples/hisense-e5q-pro/README.md)) — **não se aplicam** a este firmware:
+[`examples/hisense-e5q-pro/`](../examples/hisense-e5q-pro/README.md)) — **não se aplicam** a este firmware:
 os passos de modo de fábrica tentados aqui também não expuseram o ADB.
 
 **Não inicie pacotes de fábrica ou de teste** (`com.cvte.tv.hkcfac`, `mediatek.factorymenu.ui` e

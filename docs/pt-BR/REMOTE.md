@@ -155,7 +155,7 @@ antes de remover o acesso: sem o túnel, ninguém consegue verificar de fora da 
    Depuração sem fio logo antes de desativá-la; o mDNS não atravessa o túnel, então
    só eles podem vê-la. Não reaproveite a porta de conexão da seção Conectando: a Depuração sem fio usa uma
    porta nova cada vez que inicia e, em uma
-   [TCL 65Q7D Pro](../../examples/tcl-q7c-google-tv/README.md),
+   [TCL 65Q7D Pro](examples/tcl-q7c-google-tv/README.md#conexão-só-depuração-sem-fio-e-a-porta-dela-muda),
    ela mudou assim que `tcpip 5555` reiniciou o adbd. Verifique essa porta logo depois de a Depuração
    sem fio ser desativada, antes de reiniciar: `python3 tools/adb-closed.py <tv ip> <port>` precisa dizer que essa
    porta está fechada.

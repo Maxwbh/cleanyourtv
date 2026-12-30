@@ -96,7 +96,7 @@ cd launcher
 
 ### Passo 2: instale o launcher e o coocaa-home-shim
 
-Instale o launcher compilado e o complemento `coocaa-home-shim` (`com.ccos.tv.homepage`), que faz a ponte entre o despacho de Início do Coocaa OS e a atividade do CleanYourTV. O shim não faz parte deste repositório: é um projeto próprio, [coocaa-home-shim](https://github.com/VincentYe123/coocaa-home-shim), cuja página de releases traz o APK (ou compile-o a partir do código-fonte). O `tools/tv.py` não instala nada por conta própria, então um APK é enviado com o `tools/b64push.py` e o próprio `pm install` da TV o executa, como o [`examples/skyworth-7s60-a5`](../../../examples/skyworth-7s60-a5/README.md) faz no mesmo sistema:
+Instale o launcher compilado e o complemento `coocaa-home-shim` (`com.ccos.tv.homepage`), que faz a ponte entre o despacho de Início do Coocaa OS e a atividade do CleanYourTV. O shim não faz parte deste repositório: é um projeto próprio, [coocaa-home-shim](https://github.com/VincentYe123/coocaa-home-shim), cuja página de releases traz o APK (ou compile-o a partir do código-fonte). O `tools/tv.py` não instala nada por conta própria, então um APK é enviado com o `tools/b64push.py` e o próprio `pm install` da TV o executa, como o [`examples/skyworth-7s60-a5`](../examples/skyworth-7s60-a5/README.md) faz no mesmo sistema:
 
 ```bash
 TV_HOST=<tv ip> tools/venv/bin/python -I tools/b64push.py launcher/app/build/outputs/apk/release/app-release.apk /data/local/tmp/tvhome.apk

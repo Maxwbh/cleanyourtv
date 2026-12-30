@@ -24,7 +24,7 @@ transferência em si que está falhando.
 ## Listas testadas mais próximas
 
 O relato não informa a placa deste aparelho. As listas TCL testadas na mesma versão do Android são
-[examples/tcl-32s334](../../../examples/tcl-32s334/README.md) (BeyondTV5, América do Norte, Realtek RTD2851),
+[examples/tcl-32s334](../examples/tcl-32s334/README.md) (BeyondTV5, América do Norte, Realtek RTD2851),
 [examples/tcl-43ep660](../../../examples/tcl-43ep660/) (Europa, BeyondTV, Realtek,
 `V8-R851T02-LF1V378`) e [examples/tcl-55c715](../../../examples/tcl-55c715/) (Europa, BeyondTV2,
 Realtek RTD2851, `V8-R851T02-LF1V606`). Confira a string da build antes de aplicar qualquer uma; não

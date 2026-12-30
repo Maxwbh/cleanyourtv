@@ -11,8 +11,8 @@ firmware `HISI352U`, fingerprint `HiDPT/Hi3751V553_32_DMO_2layer_1024M/Hi3751V55
 plataforma `bigfish`, cerca de 1 GB de RAM. Conectada por Wi-Fi, com armazenamento USB conectado.
 
 A placa é Toptech com uma Home TitanOS da Zeasn, a mesma família de software da
-[RCA RC50A21S-4KSM](../../../examples/rca-rc50a21s-4ksm/README.md) e da
-[Seleco TV39020HDA9SMART](../../../examples/seleco-tv39020hda9smart/README.md), mas com um SoC HiSilicon e Android 14 em
+[RCA RC50A21S-4KSM](../examples/rca-rc50a21s-4ksm/README.md) e da
+[Seleco TV39020HDA9SMART](../examples/seleco-tv39020hda9smart/README.md), mas com um SoC HiSilicon e Android 14 em
 vez de Realtek e Android 9, e vários nomes de componentes diferem (veja Entradas abaixo). Não aplique
 nenhuma das duas listas só porque os nomes dos fornecedores coincidem.
 

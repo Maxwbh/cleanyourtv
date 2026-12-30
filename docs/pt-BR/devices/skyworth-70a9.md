@@ -11,7 +11,7 @@ que dá sequência à [#1339](https://github.com/Gathin23/cleanyourtv/issues/133
 firmware é o
 [skyworth-70a9-cleanup](https://github.com/v2j4b68z5/skyworth-70a9-cleanup), de @v2j4b68z5.
 
-Leia junto com elas [`examples/skyworth-7s60-a5`](../../../examples/skyworth-7s60-a5/README.md), a mesma
+Leia junto com elas [`examples/skyworth-7s60-a5`](../examples/skyworth-7s60-a5/README.md), a mesma
 placa (`6A658B`) e string de build `022.008.220`, onde um shim de página inicial chega ao Início, e
 [`docs/devices/coocaa-14k-8s61.md`](coocaa-14k-8s61.md), o membro mais antigo da família Coocaa, onde o
 `pm disable-user` é recusado por completo. Nenhuma das unidades 70A9 tem pasta em `examples/`: os conjuntos
@@ -165,7 +165,7 @@ O mesmo firmware recusa também os outros caminhos:
   `cmd package set-home-activity` imprime `Success` e não muda nada após reiniciar.
 - **O `BOOT_COMPLETED` nunca chega a um receptor de terceiros**, então a parte de um shim de página inicial
   que vigia a inicialização não consegue rodar: o diretório de log do shim nunca foi criado. Observe que o
-  [`examples/skyworth-7s60-a5`](../../../examples/skyworth-7s60-a5/README.md) relata a mesma placa e string de
+  [`examples/skyworth-7s60-a5`](../examples/skyworth-7s60-a5/README.md) relata a mesma placa e string de
   build com um shim que chega ao Início, portanto duas unidades na `022.008.220` divergem aqui — leia os dois
   antes de presumir como um aparelho se comporta.
 

@@ -4,7 +4,7 @@
 
 Observações do aparelho em 2026-10-21 em um Xiaomi `MiTV3S-48` / `hancock`, Android
 4.4.4 (API 19), firmware `7.7.21.1653`. Estas conclusões valem para este firmware,
-não para toda variante da Mi TV 3S. Veja as [listas e notas de aparelhos](../../../examples/README.md)
+não para toda variante da Mi TV 3S. Veja as [listas e notas de aparelhos](../examples/README.md)
 para outros modelos. O launcher de referência exige API 26; esta nota não estabelece
 compatibilidade com a API 19 nem oferece um launcher alternativo.
 

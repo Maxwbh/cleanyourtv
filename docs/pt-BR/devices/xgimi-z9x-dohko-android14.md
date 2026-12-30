@@ -6,7 +6,7 @@ Uma unidade, China continental, lida no projetor pelo dono e publicada como
 [#4478](https://github.com/Gathin23/cleanyourtv/issues/4478) em 2026-11-25. Isto registra o que aquela unidade
 fez; nada aqui foi medido por este repositório, e não é uma lista de debloat.
 
-**Não** é o aparelho de [`examples/xgimi-z9x-china`](../../../examples/xgimi-z9x-china/README.md). Aquela unidade
+**Não** é o aparelho de [`examples/xgimi-z9x-china`](../examples/xgimi-z9x-china/README.md). Aquela unidade
 é `Product_raptor` / `snake_deep` no Android 12 `v6.13.113`, e o comando de instalação dela passa
 `com.xgimi.home` para o `launcher/build-and-install.sh`, que o desativa. Mesmo nome comercial, placa, produto e
 firmware diferentes: não aplique aquela lista aqui.

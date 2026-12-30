@@ -92,7 +92,7 @@ que toda lista mantém. Os caminhos são os do Google TV; outros builds do Andro
 - **Configurações → Privacidade → Uso e diagnóstico** desativado, antes do debloat. Em um Chromecast with Google TV
   4K, a página vem do setupwraith, que a maioria das listas de Google TV desativa para a troca de launcher, e em uma
   [Hisense 50A6H4](../../examples/hisense-smarttv-4k-ffm-android11/debloat.txt) ela não abria nada depois do
-  debloat. As [notas do Xiaomi TV Box S 3ª geração](../../examples/xiaomi-mitv-afmu0/README.md)
+  debloat. As [notas do Xiaomi TV Box S 3ª geração](examples/xiaomi-mitv-afmu0/README.md#uso-e-diagnóstico-depois-do-debloat)
   trazem uma ordem testada para mudar isso depois.
 - **Configurações → Rede e internet → Busca sempre disponível** desativada. Ela deixa o serviço de localização do
   Google e outros aplicativos procurarem redes Wi-Fi mesmo com o Wi-Fi desligado, então importa mais em uma TV

@@ -29,7 +29,7 @@ Disney+ e Crunchyroll não fazem nada. Um assistente de teclas (`HomeKeyService`
 de volta, mas, como na VH22 e nos aparelhos da
 [seção sobre repetição de tecla](../TROUBLESHOOTING.md#um-assistente-de-teclas-está-vinculado-e-um-botão-do-controle-mantido-pressionado-parou-de-repetir),
 manter Volume pressionado passa a avançar um passo por toque. Manter o `launcherx` ativado com
-`stock_home_redirect` também funciona ([as notas da VU3](../../../examples/sony-bravia-vu3/README.md)), mas
+`stock_home_redirect` também funciona ([as notas da VU3](../examples/sony-bravia-vu3/README.md)), mas
 deixa o launcher original rodando.
 
 Por que eles morrem, a partir da descompilação do `SonySystemService.apk` (puxado da TV, lido com a

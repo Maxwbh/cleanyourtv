@@ -24,7 +24,7 @@ do [waipu.tv Stick](waipu-tv-stick.md) e se comporta da mesma forma na maior par
 `com.android.adservices.api`, `com.android.backupconfirm`, `com.android.cameraextensions`,
 `com.android.cts.ctsshim`) recebeu `Warning! This command is illegal!` para todos, e
 `pm list packages -d` continuou vazio, como no stick e no
-[Nokia Streaming Box 8000](../../../examples/nokia-streaming-box-8000/README.md).
+[Nokia Streaming Box 8000](../examples/nokia-streaming-box-8000/README.md).
 
 `pm uninstall --user 0` também é recusado para os apps pré-instalados:
 `Warning! com.google.android.play.games is a core application in the system, it can not be uninstalled!`,
@@ -66,7 +66,7 @@ até o primeiro toque de tecla. Diferentemente do `stock_home_redirect`, isso n�
 waipu de propósito. **Ainda não verificado depois de um boot a frio**, e também ainda não verificado se o
 launcher sobrevive a um reinício: `com.nes.coreservice` está neste box, e no TiVo Stream 4K ele remove no
 boot os apps HOME instalados por sideload (veja as
-[notas do TiVo](../../../examples/tivo-stream-4k/README.md)); no stick, não removeu.
+[notas do TiVo](../examples/tivo-stream-4k/README.md#o-launcher)); no stick, não removeu.
 
 ## Relógio
 

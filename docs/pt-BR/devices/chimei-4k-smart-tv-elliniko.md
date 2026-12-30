@@ -3,9 +3,9 @@
 # CHIMEI 4K Smart TV (KTC, elliniko), Google TV 14: conexão e a tecla de engrenagem
 
 O aparelho de um dono em Taiwan, configurado em 2026-12-28 com o launcher CleanYourTV como Home. Mesma placa KTC dos
-aparelhos [JVC](../../../examples/jvc-4k-smart-tv-elliniko/README.md),
-[Síragon](../../../examples/siragon-4k-smart-tv-elliniko/README.md) e
-[Challenger](../../../examples/challenger-qled-50kg190/README.md). São notas sobre duas coisas, não uma lista de debloat
+aparelhos [JVC](../examples/jvc-4k-smart-tv-elliniko/README.md),
+[Síragon](../examples/siragon-4k-smart-tv-elliniko/README.md) e
+[Challenger](../examples/challenger-qled-50kg190/README.md). São notas sobre duas coisas, não uma lista de debloat
 testada.
 
 | Campo | Valor observado |

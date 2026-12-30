@@ -22,7 +22,7 @@ isso isto é registrado aqui e não em `examples/`: o CONTRIBUTING pede alguns d
 Todo `pm disable-user`, e `pm disable <component>`, responde `Warning! This command is illegal!`, então o
 `tools/disable.sh` registra os pacotes e não desativa nenhum (`pm list packages -d` fica vazio).
 `/system/bin/pm` é um script de duas linhas (`cmd package "$@"`): a recusa está no serviço de pacotes do
-firmware. É a mesma recusa do [Nokia Streaming Box 8000](../../../examples/nokia-streaming-box-8000/README.md)
+firmware. É a mesma recusa do [Nokia Streaming Box 8000](../examples/nokia-streaming-box-8000/README.md)
 e do TiVo Stream 4K, que compartilham os serviços `com.nes.*`.
 
 O que funciona, como na box Nokia: `pm suspend --user 0 <pkg>` e

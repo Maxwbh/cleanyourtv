@@ -168,7 +168,7 @@ passo por aperto.
 ## Uma TCL G08 com Android 12, e `consume_volume_keys`
 
 Uma TCL 75Q7C (G08, Google TV 12, `STT2.221228.001 AS36`, a segunda unidade em
-[`examples/tcl-g08-eu-android12`](../../../examples/tcl-g08-eu-android12/README.md)) faz o mesmo com os dois
+[`examples/tcl-g08-eu-android12`](../examples/tcl-g08-eu-android12/README.md)) faz o mesmo com os dois
 assistentes vinculados: manter volume mais por dois segundos registra um
 `handleKeyBeforeQueueing ... ACTION_DOWN ... KEYCODE_VOLUME_UP ... repeatCount=0`, o `ACTION_UP` dois
 segundos depois, e uma mudança de volume (`setStreamVolumeIndex`) no meio. `consume_volume_keys` true não
@@ -183,13 +183,13 @@ assistentes vinculados, e depois com `enabled_accessibility_services` definido s
 (`dumpsys accessibility` mostrando um serviço vinculado), o volume mais mantido pelo dono andou um passo por
 aperto nas duas vezes. Essa rodada com um assistente também manteve funcionando os botões de apps em
 `app_keys` e a engrenagem em `settings_key_keycodes`. A 55Q6C em
-[`examples/tcl-q7c-google-tv`](../../../examples/tcl-q7c-google-tv/README.md), na mesma build, continuou subindo
+[`examples/tcl-q7c-google-tv`](../examples/tcl-q7c-google-tv/README.md), na mesma build, continuou subindo
 com o `HomeKeyService` vinculado, mas manteve o launcherx ativado e passou por `stock_home_redirect`; então
 nesta build um assistente vinculado basta para custar a subida depois que o launcherx sai. O controle com a
 lista vazia também não foi executado aqui.
 
 Uma TCL 55QM8B na mesma build (`G08_4K_GB`, `UTT2.250416.001 AU02`, Alemanha, a terceira unidade em
-[`examples/tcl-c89b-google-tv`](../../../examples/tcl-c89b-google-tv/README.md)), com launcherx e setupwraith
+[`examples/tcl-c89b-google-tv`](../examples/tcl-c89b-google-tv/README.md)), com launcherx e setupwraith
 desativados, mediu o mesmo: o dono manteve volume mais antes de o `HomeKeyService` ser vinculado e o volume
 subiu, depois com só ele vinculado e andou um passo por aperto. `consume_volume_keys` não mudou nada, como na
 75Q7C acima. `volume_pauses_filter` trouxe parte disso de volta: um manter pressionado a frio ainda andou um
@@ -320,7 +320,7 @@ fizer isso.
 
 - **Manter a repetição e dispensar os assistentes.** Não passe `INPUT_KEY_SERVICE=1` nem
   `HOME_KEY_SERVICE=1` na instalação. O preço é o botão de engrenagem e os botões de apps do controle: veja o
-  [exemplo G09](../../../examples/tcl-g09-google-tv/README.md), cuja linha de instalação passa
+  [exemplo G09](../examples/tcl-g09-google-tv/README.md), cuja linha de instalação passa
   `INPUT_KEY_SERVICE=1` exatamente para esses botões, então um aparelho que se comporta como este paga por
   eles com a subida do volume. O botão Input continua funcionando ali sem assistente nenhum.
 - **Manter os botões e aceitar o volume em passos.** As teclas de volume continuam mudando o volume, um passo
@@ -371,7 +371,7 @@ fizer isso.
   sendo um passo. Em uma G09, uma TCL 50P7K com AS23 e só `InputKeyService`, deu o mesmo: um toque e depois
   um manter subiu e desceu continuamente, e Netflix, Prime Video, YouTube e a engrenagem (`83:settings`)
   continuaram funcionando (a seção "TCL 50P7K" do
-  [exemplo G09](../../../examples/tcl-g09-google-tv/README.md)).
+  [exemplo G09](../examples/tcl-g09-google-tv/README.md)).
 
 As duas primeiras são uma alternância, não uma correção: duas gravações de `settings` de uma linha trocam
 entre os dois comportamentos quando você quiser, mas nunca os dois ao mesmo tempo.

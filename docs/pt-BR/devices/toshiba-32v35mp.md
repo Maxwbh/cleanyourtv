@@ -8,7 +8,7 @@ modelo comercial; o Android a identifica como `Toshiba TV`, Android 11 / SDK 30,
 `RTMA.250416.097`. É uma TV de 1 GB com interface de launcher (tela inicial) em 1280×720, conectada por
 Wi-Fi, sem nenhum dispositivo USB ou HDMI conectado.
 
-A [Motorola MT4310](../../../examples/motorola-mt4310/README.md) e a
+A [Motorola MT4310](../examples/motorola-mt4310/README.md) e a
 [Polytron 2K](../../../examples/polytron-2k-hayward/) compartilham a plataforma hayward, mas as listas delas
 cobrem firmware diferente e escolhas diferentes sobre pesquisa por voz, transmissão e apps de streaming.
 Não aplique nenhuma das duas listas só porque o nome da placa coincide.

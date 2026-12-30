@@ -13,7 +13,7 @@ e o Início original em `com.google.android.tvlauncher` (Android TV Leanback). N
 lista informam o modelo comercial: a string do modelo diz apenas `Android TV`.
 
 É a terceira unidade da família Vestel `shandao` no repositório.
-[examples/cecotec-shandao](../../../examples/cecotec-shandao/README.md) é a mesma placa `shandao` no Android
+[examples/cecotec-shandao](../examples/cecotec-shandao/README.md) é a mesma placa `shandao` no Android
 TV 14 (MediaTek), e sua segunda unidade já é uma Toshiba (65QA7D63DG, Noruega, `UKNV.260528.001`,
 onde o `com.google.android.tvrecommendations` volta ativado a cada inicialização); este aparelho tem o
 firmware mais antigo do Android TV 11, com Freeview. A lista própria deste aparelho é

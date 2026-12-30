@@ -43,7 +43,7 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
 - **Ligar a Depuração USB reinicia o box, e ele volta com a opção desligada**, então o item acima, "a
   Depuração USB sozinha abre a 5555", não tem de onde partir. Visto em um Xiaomi TV Box S 3ª geração
   (`MiTV-AFMU0`, `twilight`, Google TV 14) no build `UKG3.250107.001.V816.0.11.0.UZFAABX`, um build Android
-  mais antigo que o `UKG3.250826.001` das [notas da pasta](../../examples/xiaomi-mitv-afmu0/README.md)
+  mais antigo que o `UKG3.250826.001` das [notas da pasta](examples/xiaomi-mitv-afmu0/README.md)
   ([#4863](https://github.com/Gathin23/cleanyourtv/issues/4863)). Toda vez que era ligada, o box reiniciava em
   segundos, depois do boot as Opções do desenvolvedor mostravam a Depuração USB desligada, e esse firmware
   também não tem a entrada Depuração sem fio, então nada mais abre a porta. Um build que não consegue manter a
@@ -471,8 +471,8 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
   [waipu.tv Stick](devices/waipu-tv-stick.md) (SEI700WP, Android 11), o
   [waipu.tv Box](devices/waipu-tv-box.md) (SEID00BWP, Android 14), o NetTV
   [SEI700NTV](devices/nettv-sei700ntv.md) (Android 14), o
-  [Nokia Streaming Box 8000](../../examples/nokia-streaming-box-8000/README.md) (SEI600NK4, Android TV 14,
-  `UKG3.240613.001`) e o [TiVo Stream 4K](../../examples/tivo-stream-4k/README.md) (SEI400TV, Android
+  [Nokia Streaming Box 8000](examples/nokia-streaming-box-8000/README.md) (SEI600NK4, Android TV 14,
+  `UKG3.240613.001`) e o [TiVo Stream 4K](examples/tivo-stream-4k/README.md) (SEI400TV, Android
   TV 12, `SC.1272`). Ali, `/system/bin/pm` é um repasse de duas linhas para `cmd package "$@"`, e a
   recusa está no `PackageManagerService` modificado pelo fabricante: `pm disable`, `pm disable-until-used`
   e `pm hide` também são recusados, e `pm uninstall --user 0` é recusado para os apps essenciais dele.
@@ -1114,7 +1114,7 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
   interrompeu uma inicialização que teria dado certo. Nenhuma combinação de recovery para uma `Hi3751V350` com
   um único botão de energia foi publicada ([#2516](https://github.com/Gathin23/cleanyourtv/issues/2516)), e
   o menu de fábrica pelo qual aquela sessão tinha ativado o ADB - `MENU`, depois `1147`, depois `DEBUG`, como
-  [`examples/sankey-smart-tv-hi3751v350/README.md`](../../examples/sankey-smart-tv-hi3751v350/README.md)
+  [`examples/sankey-smart-tv-hi3751v350/README.md`](examples/sankey-smart-tv-hi3751v350/README.md)
   descreve no mesmo SoC - é desenhado pela TV em funcionamento, então também não é um caminho de volta.
   Não é uma combinação de botões, mas um dono recuperou um aparelho assim pela porta **Ethernet**
   ([#2516](https://github.com/Gathin23/cleanyourtv/issues/2516), uma HQ HQS32NKHM da mesma família de SoC,
@@ -1331,7 +1331,7 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
   `tools/tv.py "dumpsys activity oom | grep -A1 mediashell"`, e ele não congelou desde então. O launcher deste
   repositório não faz isso hoje. Que o congelamento cause a perda da descoberta é inferido de os dois
   aparecerem juntos, não comprovado: se `isFrozen=true` não estiver lá, o receptor está travado, como acima.
-  [As notas da G08 US](../../examples/tcl-g08-us-google-tv/README.md).
+  [As notas da G08 US](examples/tcl-g08-us-google-tv/README.md#quarta-unidade-cast-e-o-freezer).
   Sem mudar o launcher, desligar o congelador funciona pelo shell: em uma Xiaomi TV S Mini LED 65 2025
   (MiTV-MOEU0, `V816.0.26.10.12.1.ULBMIXM`), os celulares perdiam a TV com as mesmas linhas `freezing <pid>` e a
   8009 sem responder, e `tools/tv.py "settings put global cached_apps_freezer disabled"` seguido de uma
@@ -1360,7 +1360,7 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
   contrário do caso da TCL acima, em que a TV o iniciava sob demanda. Abrir uma vez a tela de configurações dele,
   `tools/tv.py "am
   start -n com.google.android.apps.mediashell/.settings.CastSettingsActivity"`, limpou o estado parado
-  ([as notas da TA1](../../examples/philips-google-tv-ta1/README.md)).
+  ([as notas da TA1](examples/philips-google-tv-ta1/README.md)).
 - **O Video & TV SideView não registra a TV, então o controle pela rede não funciona**, visto em uma
   Sony 2015 do mercado chinês (KD-55X8000C, `SVP-DTV15`, Android TV 7.0, build
   `SVP4KDTV15_CN-user 7.0 NRD91N.S47 5.465`,
@@ -1493,7 +1493,7 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
 - **Um app que você mantém roda em segundo plano após cada inicialização, ou fica na memória com um serviço em
   primeiro plano**, visto com apps de streaming em uma Noblex NoblexTV (`shinjuku`, Android TV 11,
   `RTO9.230812.001`) e uma Tornado 65UA1400E (Android TV 11, `RTM5.220609.106`), e com o TvSettings em uma
-  [TCL G09](../../examples/tcl-g09-google-tv/README.md) (Google TV 12). No Android 9 e mais novos, o pacote pode
+  [TCL G09](examples/tcl-g09-google-tv/README.md) (Google TV 12). No Android 9 e mais novos, o pacote pode
   continuar instalado e ainda assim ser impedido de rodar em segundo plano, a mesma correção do Stremio acima e
   salva com `write-settings` pelo mesmo motivo:
   `tools/tv.py 'cmd appops set <package> RUN_ANY_IN_BACKGROUND ignore; cmd appops write-settings'`. O app
@@ -1968,7 +1968,7 @@ opções. Visto em uma TCL 50P7K (`G09`, Google TV 12, `STT2.230203.001.AS24`) d
   confirmou essa única execução; ela não estabelece que o launcher original deste repositório inicia junto com a
   TV nem garante todas as reinicializações. O Google TV foi deixado ativado. O que redefiniu qualquer uma das duas
   configurações da primeira vez não foi estabelecido.
-  Em uma TCL 65C655 Pro (`G03`, Android 11, [`examples/tcl-55c725`](../../examples/tcl-55c725/README.md)), cada uma de
+  Em uma TCL 65C655 Pro (`G03`, Android 11, [`examples/tcl-55c725`](examples/tcl-55c725/README.md)), cada uma de
   três reinicializações deixou o mesmo estado, e ali gravar só o valor de volta não vinculou nada; limpar
   `enabled_accessibility_services` e gravá-lo de volta, como faz o `build-and-install`, vinculou:
 
@@ -2294,13 +2294,13 @@ não é a condição: aquela unidade tinha uma, enquanto uma 55U7N com a mesma p
 toque só com o `HomeKeyService` e sem soundbar no relato (#1326), então o passo por CEC é a explicação de uma unidade
 para uma tecla que a política pega, não a causa. A 55U7N também mostra para onde vão os botões de app dessa placa:
 com o launcherx desativado, o `GlobalKeyReceiver` da própria Hisense recebe 295, 607 e 606 e nada abre, então só um
-assistente responde a eles ([as notas da hengshan](../../examples/hisense-u75-hengshan/README.md)); a captura dela com
+assistente responde a eles ([as notas da hengshan](examples/hisense-u75-hengshan/README.md)); a captura dela com
 tecla mantida pressionada não foi feita. Uma TCL 55Q77K (`G08_4K_US`, Google TV 14, `UTT2.250416.001 AU16`,
 alto-falantes da TV, sem soundbar) também anda um passo por toque só com o `InputKeyService`. Nesse aparelho,
 Configurações (83), Netflix (4062), Prime Video (4099) e Apple TV (4160) ainda chegam à janela em foco com o
 launcherx desativado, então a tela Início poderia responder a elas sem um assistente, enquanto o YouTube é `BUTTON_3`, uma
 tecla global que o Android entrega ao launcherx antes de qualquer janela
-([as notas da G08 dos EUA](../../examples/tcl-g08-us-google-tv/README.md)).
+([as notas da G08 dos EUA](examples/tcl-g08-us-google-tv/README.md#as-teclas-do-controle-com-o-launcherx-desativado)).
 Confira o estado primeiro, não o regrave às cegas:
 
 ```sh
@@ -2344,7 +2344,7 @@ Music são teclas globais (`BUTTON_4`, `BUTTON_14`, `BUTTON_2`, `BUTTON_15`) enc
 e a descarta quando o launcherx está desativado. O `InputKeyService` com os scancodes deles em `app_keys` abriu os
 quatro, mas custou a rampa, e a tecla de volume nunca chegou ao assistente, então `consume_volume_keys` não conseguiu
 repeti-la. O launcherx ativado, `stock_home_redirect` apontando para ele, `key_filter` false e o `HomeKeyService`
-vinculado deram os botões, a rampa e a nova tela Início juntos ([as notas da VU3](../../examples/sony-bravia-vu3/README.md)).
+vinculado deram os botões, a rampa e a nova tela Início juntos ([as notas da VU3](examples/sony-bravia-vu3/README.md)).
 
 Um [acompanhamento da Sony KD-55X9000H com firmware PA](devices/sony-kd-55x9000h.md#acompanhamento-posterior-das-teclas-do-controle-24-de-outubro-de-2026) no Android 12 reproduziu o mesmo conflito entre filtro e repetição com um fork pessoal. Sua captura simultânea de kernel e callback viu o volume mantido pressionado no hardware, mas nenhuma das direções do volume no assistente. Um experimento separado, com layout salvo, manteve os Apps e o volume nativo sem filtragem de teclas; ele exige o app complementar e a entrada na Biblioteca desse fork, reserva uma categoria de abertura de aplicativos e não foi testado com reinicialização/suspensão/reconexão. Não é uma opção padrão deste repositório.
 

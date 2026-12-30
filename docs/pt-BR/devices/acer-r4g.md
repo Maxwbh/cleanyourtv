@@ -96,7 +96,7 @@ Esses passos não estão documentados aqui.
 ## Um segundo aparelho com o mesmo firmware (`R3_GTV`): o loop pode causar bootloop na TV
 
 Uma Acer R3G - o modelo `R3G` de
-[`examples/acer-ar32hdigu2841at`](../../../examples/acer-ar32hdigu2841at/README.md), `R3_GTV`,
+[`examples/acer-ar32hdigu2841at`](../examples/acer-ar32hdigu2841at/README.md), `R3_GTV`,
 `rtd2841a`, Google TV 14 no `UKR1.260612` (incremental `2624`) - teve `launcherx` e `setupwraith`
 desativados do mesmo jeito e não parou em uma tela inicial preta. Entrou em bootloop: o `system_server` morria a cada
 um a dois minutos e a TV reiniciava sozinha. O `logcat -d -b crash` tinha

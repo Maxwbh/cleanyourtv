@@ -10,7 +10,7 @@ a substitui.
 O Android identifica o aparelho como `Toshiba TV with MIC`, Android 11 / SDK 30, device `songshan`
 (`songshan_emT_FFM`), SoC `m7632` (MediaTek MT9612, quad Cortex-A55, Mali-G52), kernel 4.19.116+,
 firmware `RTT2.220118.001` / `01.03.05.04`, ~1,8 GB de RAM utilizável. A
-[Toshiba 55M550LP](../../../examples/toshiba-55m550lp/README.md) (Malásia) e as unidades Hisense FFM compartilham a placa
+[Toshiba 55M550LP](../examples/toshiba-55m550lp/README.md) (Malásia) e as unidades Hisense FFM compartilham a placa
 `songshan_emT_FFM` em outros firmwares — trate as notas abaixo como o comportamento deste build, não da placa.
 
 O bootloader informa estar bloqueado (`ro.boot.flash.locked=locked`, `ro.boot.verifiedbootstate=green`,

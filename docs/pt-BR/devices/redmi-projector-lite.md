@@ -43,7 +43,7 @@ outros aparelhos não alcancem), e diga isso claramente no fim da sessão em vez
 
 A partir do comentário de @fgarciag97 na #1178: em uma Sankey SMART_TV, com firmware CVTE no mesmo
 `Hi3751V350` / `bigfish` (Android 12, `Hi3751V352E_DMO`), o ADB pela rede é desligado pelo controle, como
-[`examples/sankey-smart-tv-hi3751v350/README.md`](../../../examples/sankey-smart-tv-hi3751v350/README.md) descreve:
+[`examples/sankey-smart-tv-hi3751v350/README.md`](../examples/sankey-smart-tv-hi3751v350/README.md) descreve:
 
 1. Mude primeiro para uma entrada (TV ou HDMI); o menu não abre a partir do launcher.
 2. Pressione **MENU** e depois **1 1 4 7** rapidamente.

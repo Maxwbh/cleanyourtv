@@ -40,7 +40,7 @@ pacote.
   por ADB de rede a partir do Windows; sem root e sem substituir firmware.
 - Antes da instalação, HOME resolvia para `com.google.android.tvlauncher/.MainActivity` com
   prioridade 2 - a prioridade do `tvlauncher` que as listas ATV3 registram
-  ([`examples/sony-kd-55xf7596/README.md`](../../../examples/sony-kd-55xf7596/README.md)). O relato
+  ([`examples/sony-kd-55xf7596/README.md`](../examples/sony-kd-55xf7596/README.md)). O relato
   não diz qual activity resolveu depois, nem se o `tvlauncher` estava entre os pacotes
   desativados.
 - O procedimento guiado mostrou o launcher antes de mudar a HOME e usou comandos reversíveis

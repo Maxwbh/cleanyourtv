@@ -2,7 +2,7 @@
 
 # Epson EF-21: a tecla Settings (engrenagem) do controle sem um assistente que filtra teclas, por IR
 
-Um relato de um dono, de 2026-11-19, sobre a unidade em [`examples/epson-ef21/`](../../../examples/epson-ef21/README.md).
+Um relato de um dono, de 2026-11-19, sobre a unidade em [`examples/epson-ef21/`](../examples/epson-ef21/README.md).
 Não é uma opção do launcher. Ele aplica a sobreposição de layout de teclado da
 [nota sobre a tecla Settings do VH22](sony-bravia-4k-vh22-settings-key.md), com o passo do Android 14 da
 [nota do AE2](sony-bravia-4k-ae2-eu-remote-keys.md), a uma placa SDMC e a um controle **IR**, que as notas
@@ -40,7 +40,7 @@ O que não ajudou, ou custou caro demais:
 
 - `settings_key_scancodes` 249 com `HOME_KEY_SERVICE=1` é a correção documentada, mas nesta placa um
   assistente que filtra teclas vinculado descarta as repetições de tecla mantida pressionada (segurar o Volume
-  move um passo por toque), como no [BenQ GV32](../../../examples/benq-gv32/README.md), que tem a mesma placa.
+  move um passo por toque), como no [BenQ GV32](../examples/benq-gv32/README.md), que tem a mesma placa.
 - O caminho de redirecionamento do launcherx do BenQ GV32 (launcherx ativado, a tela inicial dele mandada de
   volta para este launcher, o assistente ligado sem filtrar teclas) não trouxe a engrenagem de volta nem
   manteve a rampa aqui: sem keycode não há nada para o launcherx responder. Foi desfeito.
