@@ -68,7 +68,7 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
   ([o cabeçalho do stick 4K de 2018](../../examples/amazon-fire-tv-stick-4k-2018/debloat.txt) para o Fire OS 6,
   [o de 2023](../../examples/amazon-fire-tv-stick-4k-2023/debloat.txt) para o 8). Uma *televisão* Fire TV mantém as
   mesmas opções em Settings > Device & Software > Developer options
-  ([a nota da Insignia](../devices/insignia-ns55f301na22-aftdct31.md)). A porta é 5555 e `ro.adb.secure=1`, então a
+  ([a nota da Insignia](devices/insignia-ns55f301na22-aftdct31.md)). A porta é 5555 e `ro.adb.secure=1`, então a
   TV mostra o pedido de autorização e não há código de pareamento para digitar. Um cabo de dados na porta USB do
   stick também transporta ADB, mas só para o `adb -d shell` original: todo script daqui fala TCP
   ([#2950](https://github.com/Gathin23/cleanyourtv/issues/2950)). Desligue de novo nesse mesmo menu, ou pelo
@@ -197,7 +197,7 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
   pacotes que a lista daquele aparelho tinha desativado deixou a porta morta, então a causa é o firmware, não a
   lista ([#3368](https://github.com/Gathin23/cleanyourtv/issues/3368)).
 - **A porta 5555 recusa a conexão embora a depuração de rede esteja ligada**, e nenhuma Depuração sem fio é
-  anunciada, visto em um [projetor Wanbo T6R Max](../devices/wanbo-t6r-max.md) (MediaTek MT5862, Android 9,
+  anunciada, visto em um [projetor Wanbo T6R Max](devices/wanbo-t6r-max.md) (MediaTek MT5862, Android 9,
   `TVOS-04.16.031.01.12`): o firmware inicia o `adbd` em uma porta própria, 5877 ali (`service.adb.tcp.port`),
   e a TV nunca a mostra. Faça a varredura das portas TCP da TV (`nmap -p- <tv ip>`, ou um pequeno loop em Python
   com `socket.connect_ex`; evite o `nc` no macOS) e tente cada porta aberta com `TV_HOST=<tv ip> TV_PORT=<port>
@@ -468,9 +468,9 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
   lista, com a mesma alternativa por DNS para os endpoints deles.
 - **`pm disable-user` responde `Warning! This command is illegal!`**, e `pm list packages -d` continua
   vazio depois, então a lista inteira não mudou nada. Visto em todos os builds da SEI Robotics daqui: o
-  [waipu.tv Stick](../devices/waipu-tv-stick.md) (SEI700WP, Android 11), o
-  [waipu.tv Box](../devices/waipu-tv-box.md) (SEID00BWP, Android 14), o NetTV
-  [SEI700NTV](../devices/nettv-sei700ntv.md) (Android 14), o
+  [waipu.tv Stick](devices/waipu-tv-stick.md) (SEI700WP, Android 11), o
+  [waipu.tv Box](devices/waipu-tv-box.md) (SEID00BWP, Android 14), o NetTV
+  [SEI700NTV](devices/nettv-sei700ntv.md) (Android 14), o
   [Nokia Streaming Box 8000](../../examples/nokia-streaming-box-8000/README.md) (SEI600NK4, Android TV 14,
   `UKG3.240613.001`) e o [TiVo Stream 4K](../../examples/tivo-stream-4k/README.md) (SEI400TV, Android
   TV 12, `SC.1272`). Ali, `/system/bin/pm` é um repasse de duas linhas para `cmd package "$@"`, e a
@@ -520,7 +520,7 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
   `tools/recovery.py` registra como `absent` um pacote listado que já não existia antes da primeira execução,
   e `restore.sh` e `check.py` dizem isso com as próprias palavras.
 - **Um pacote removido com `pm uninstall --user 0`, à mão ou por outra ferramenta de debloat, continua ausente
-  depois do `tools/restore.sh`.** A nota da [Toshiba 55Z500QF](../devices/toshiba-55z500qf-cn.md) (firmware
+  depois do `tools/restore.sh`.** A nota da [Toshiba 55Z500QF](devices/toshiba-55z500qf-cn.md) (firmware
   Hisense, Android 11, `RD2A.211001.002`) tem 23 pacotes pré-instalados que o dono removeu assim. O
   comando tira um pacote só do usuário 0, e um pré-instalado mantém o APK na partição do
   sistema. `pm list packages -u --user 0 <package>` ainda o mostra (`-u` inclui pacotes desinstalados)
@@ -594,7 +594,7 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
   ```
   Depois, aperte o botão de entrada no controle de verdade e verifique se os pacotes voltaram:
   `tools/tv.py 'pm list packages -e | grep -E "gms|netflix|mediashell|katniss"'`. Mais sobre a unidade nas
-  [notas do dispositivo](../devices/durabrand-durat32isdb.md).
+  [notas do dispositivo](devices/durabrand-durat32isdb.md).
 - **O Stremio parece estar com o servidor morto depois do debloat**, visto em uma Xiaomi MiTV-MZTU0 (`river`,
   Google TV 14, [lista](../../examples/xiaomi-tv-a-pro-2026/debloat.txt)). O app abre, os complementos
   carregam, e nada nunca toca, o que parece uma falha do servidor local. Não é: com
@@ -649,7 +649,7 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
   { "live_tv_package": "com.tcl.tv" }
   ```
   Esse pacote é o que trouxe a linha de volta em outra TCL ([a nota da
-  75C63B](../devices/tcl-75c63b.md)), que também registra a armadilha: indicar o serviço do sintonizador
+  75C63B](devices/tcl-75c63b.md)), que também registra a armadilha: indicar o serviço do sintonizador
   (`com.tcl.tvinput`) oculta a linha de novo, porque ele não tem atividade de launcher, e os dois pacotes
   precisam continuar ativados. Um app de TV ao vivo sem entrada leanback usa `live_tv_action` para a ação
   que o inicia, e um aparelho que você prefira operar pelo painel de fontes do próprio firmware usa
@@ -781,7 +781,7 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
   display_density_forced 320` depois dele, reinicie e leia as três linhas de novo antes de acreditar.
   Não copie o número para outra TV: anote antes os três valores e desfaça com `wm density reset`
   mais `settings delete secure display_density_forced`. Nota do aparelho:
-  [Sony K-85XR70](../devices/sony-k85xr70-ae2.md).
+  [Sony K-85XR70](devices/sony-k85xr70-ae2.md).
 - **Desative o launcher original só depois que o novo estiver instalado**, ou o botão Início vai parar em
   um app de teste de fábrica. Abra o substituto manualmente primeiro. `set-home-activity` pode informar
   `Success` enquanto o HOME ainda resolve para o launcher original (prioridade 2) até que ele seja desativado.
@@ -887,7 +887,7 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
   lições ficam. Primeiro, a tela travada não significa que o aparelho se perdeu: este ainda respondia ao ADB
   na Ethernet enquanto dizia `INICIALIZANDO`, e `pm enable` em cada pacote do backup feito antes da mudança,
   mais uma reinicialização, o trouxe de volta (os passos de recuperação estão nas
-  [notas do aparelho](../devices/coop-cotv-0001.md)). Segundo, um
+  [notas do aparelho](devices/coop-cotv-0001.md)). Segundo, um
   pacote do fabricante que parece não ter relação pode ser aquilo de que o launcher depende - aqui, desativar
   `com.tsb.tv` parou o launcher com "Se ha detenido la aplicación lancherProject" em vez de quebrar a
   inicialização - e é por isso que uma lista é aplicada em lotes, com uma reinicialização e uma olhada na tela
@@ -918,7 +918,7 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
   verificado na MiTV-AETP0 (dofus), Android 9, firmware 22.9.2.851: o framework filtra candidatos
   HOME de terceiros por uma lista de nomes de pacote permitidos. Desativar o launcher original então seleciona
   `FallbackHome`. Uma build opcional com outro ID de aplicativo funcionou com o launcher original ainda
-  ativado; veja as [notas do aparelho e os passos de reversão](../devices/xiaomi-mitv-aetp0-dofus.md). Isso é
+  ativado; veja as [notas do aparelho e os passos de reversão](devices/xiaomi-mitv-aetp0-dofus.md). Isso é
   diferente de faltar o seletor de Home padrão ou de um controle que emite ALL_APPS.
 - **Xiaomi do mercado chinês recusa de vez o novo launcher como Início**, visto em um Laser Cinema 2 4K
   (`nemo`, Android 9, firmware `2.1.3.4134`): `cmd package set-home-activity` responde `cannot be
@@ -929,7 +929,7 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
   permitidos acima, e o ID de aplicativo alternativo que ela aceitava não ajuda. `query-activities -c
   android.intent.category.HOME` lista apenas o PatchWall e `FallbackHome`. Mantenha o launcher original
   ativado - desativá-lo deixa só `FallbackHome` - e veja as
-  [notas do aparelho](../devices/xiaomi-nemo-laser-cinema2.md) para as consultas e o código do firmware.
+  [notas do aparelho](devices/xiaomi-nemo-laser-cinema2.md) para as consultas e o código do firmware.
 - **ColorOS TV recusa a instalação de uma HOME, ou só inicia um launcher que declare a categoria dela**,
   verificado em uma OPPO K9 55 (`OPPOCNM632`), Android 9. A build padrão `com.gathin.tvhome` não é
   aceita como Home. A build que funciona é
@@ -966,7 +966,7 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
   pertence à linha de firmware do Android 8.0, e não à marca - a unidade Coocaa com Android 11 na
   [#417](https://github.com/Gathin23/cleanyourtv/issues/417) aceitou `set-home-activity` - então leia
   a build antes de descartar o aparelho. Notas completas:
-  [8R40_K5C](../devices/skyworth-8r40-k5c.md) e [8N05 Q30](../devices/skyworth-8n05-q30.md).
+  [8R40_K5C](devices/skyworth-8r40-k5c.md) e [8N05 Q30](devices/skyworth-8n05-q30.md).
 - **O novo launcher ainda não é dono da tela Início** depois que o original é desativado, visto no Google TV
   (Xiaomi MiTV-MOOR2). Outro app do sistema responde ao HOME: `com.google.android.tungsten.setupwraith`,
   com `.MainActivity` na prioridade 4 do intent-filter e `.RecoveryActivity` na prioridade 1. Você
@@ -1020,7 +1020,7 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
   esqueça a rede primeiro (Xiaomi MiTV-MOSR4, onde isso também desligou a Depuração USB).
 - **Reiniciar na tela de recuperação do setupwraith restaurou a TV para o padrão de fábrica** (Xiaomi
   MiTV-MOSR4). Desative o setupwraith antes do launcherx. Se `mFocusedApp` mostrar `.RecoveryActivity`,
-  reative o launcherx primeiro e não reinicie. [Notas](../devices/xiaomi-mitv-mosr4.md). O mesmo acontece no
+  reative o launcherx primeiro e não reinicie. [Notas](devices/xiaomi-mitv-mosr4.md). O mesmo acontece no
   sentido inverso: reativar o setupwraith com o launcherx ainda desativado (para transmitir, por exemplo) fez a
   Home resolver para `.RecoveryActivity` em uma Xiaomi MiTV-MOEU0 (`V816.0.26.10.12.1`), `set-home-activity`
   não mudou isso, e depois de uma reinicialização a TV nunca mais saiu da animação de inicialização e só uma
@@ -1029,7 +1029,7 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
 - **A tela Início funcionou por dias e ficou preta depois de uma queda de energia** (Acer R4G e Panasonic 4KTV-3MUP,
   MOKA `R4_GTV`, Google TV 14): o firmware reativa o setupwraith a cada inicialização a frio e a
   `.RecoveryActivity` dele toma a Home. `logcat | grep RecoveryActivity` mostra ela sendo iniciada várias vezes
-  por segundo. Reative o launcherx como acima. [Notas](../devices/acer-r4g.md).
+  por segundo. Reative o launcherx como acima. [Notas](devices/acer-r4g.md).
 - **A TV volta no assistente de configuração e fica preta depois da escolha do idioma**, visto em uma
   TCL 55DC760 (produto "Percee TV", `tcl_eu`, `mt5891`, Android TV 8.0,
   `V8-T658T01-LF1V602` / `OTT1.180130.001`, a mesma plataforma de
@@ -1083,14 +1083,14 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
   launcher seja inutilizável ali: ele ainda abre pela lista de apps e roda, com a tela Início deixada onde está. As
   duas verificações foram feitas na Thomson 40FG2S14W (Expressluck `nagata`, Android TV 14 `UKNV.260317.001`)
   e as duas alternativas de reserva existem lá, mas essa inicialização não foi testada
-  ([notas](../devices/thomson-40fg2s14w.md),
+  ([notas](devices/thomson-40fg2s14w.md),
   [#1350](https://github.com/Gathin23/cleanyourtv/issues/1350)).
   A inicialização que tira a dúvida precisa ser de verdade: o botão de energia do controle põe a maioria dos
   aparelhos em espera, onde o Android nunca reinicia, então uma troca pode parecer certa por semanas e o
   primeiro `reboot` ou corte de energia na tomada é o que deixa a tela preta, com o usuário 0 preso em
   `BOOTING` (um projetor que por três semanas só despertou da espera rápida,
   [#4478](https://github.com/Gathin23/cleanyourtv/issues/4478),
-  [notas](../devices/xgimi-z9x-dohko-android14.md)).
+  [notas](devices/xgimi-z9x-dohko-android14.md)).
 - **Travada na animação de inicialização depois da troca de launcher, sem ADB** (JVC LT-43N7115, CVTE
   `TP.SK706S.PC822`, Android 11, [#741](https://github.com/Gathin23/cleanyourtv/discussions/741)): o launcher
   original `com.cvte.tv.launcher.space` foi desativado e um assistente de teclas do controle foi ativado antes
@@ -1318,7 +1318,7 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
   em `CLOSE_WAIT` na 8009 com dados não lidos. `tools/tv.py "am force-stop
   com.google.android.apps.mediashell"` o reinicia (a TV o inicia de novo sob demanda), e
   o anúncio voltou em segundos, sem reiniciar a TV. Notas do aparelho:
-  [TCL 75QM751G](../devices/tcl-75qm751g-qm7.md).
+  [TCL 75QM751G](devices/tcl-75qm751g-qm7.md).
   No Android 14 o receptor pode estar congelado, e não travado: com o launcherx desativado, nada o mantém
   acima do estado em cache, e o congelador de apps em cache o para alguns minutos depois de cada despertar. Uma
   TCL Smart TV Pro (`G08_4K_US`, `UTT2.250416.001 AU16`) mostrava `isFrozen=true` e `curProcState=19` em
@@ -1502,7 +1502,7 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
   serviços em segundo plano. Os canais da tela inicial e os recursos de push então só se atualizam com ele aberto,
   e um app de música perde o serviço em primeiro plano que o mantém tocando quando você sai dele. A op não impede o
   receptor de boot, então o app ainda inicia a cada inicialização e depois cai para cache, e um que abre a própria
-  tela na inicialização, como o app waipu no [waipu.tv Stick](../devices/waipu-tv-stick.md), continua abrindo.
+  tela na inicialização, como o app waipu no [waipu.tv Stick](devices/waipu-tv-stick.md), continua abrindo.
   O Android aceita a op sem erro, mas ainda roda os jobs e alarmes de um pacote cujo uid seja
   menor que 10000 (`tools/tv.py 'pm list packages -U <package>'`), de um persistente
   (`tools/tv.py 'dumpsys package <package>' | grep PERSISTENT`) e de um na lista de permissões do Doze
@@ -1589,7 +1589,7 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
   entrada do tipo Home. Desativar `com.jamdeo.tv.livetv` não faz nada quanto a isso. Leia
   `getprop persist.sys.start_source` e `persist.sys.last_source`; nessa placa, `2304` pulou a tela phy (os ids
   são específicos de cada placa — confirme com uma inicialização a frio). Detalhes:
-  [notas da Hisense 55E5S-PRO](../devices/hisense-55e5s-pro.md).
+  [notas da Hisense 55E5S-PRO](devices/hisense-55e5s-pro.md).
 - **`persist.vt.use_home_pkg` está definido com o novo launcher, mas toda inicialização a frio ainda abre
   `com.jamdeo.tv.vod` (聚好看) primeiro** (mesma família Hisense / VIDAA). A propriedade só é respeitada na
   resolução da HOME no momento do desbloqueio. O início antecipado da tela Início, em `systemReady`, roda enquanto o
@@ -1598,7 +1598,7 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
   propriedade com outro pacote e reiniciar ainda iniciou o vod primeiro em uma 55E5S-PRO. Mantenha o vod ativado
   como reserva e use um ponto de entrada de Home compatível com inicialização direta que não leia o armazenamento
   criptografado por credencial (marcar a própria `MainActivity` como `directBootAware` fez esse aparelho travar
-  em loop). [Notas](../devices/hisense-55e5s-pro.md).
+  em loop). [Notas](devices/hisense-55e5s-pro.md).
 - **Uma proteção de tela de terceiros nunca aparece**, visto em uma TCL 65C745 (`G05_4K_GB`, Google TV 11,
   `AR2101`): a TV inicia a proteção de tela depois do tempo limite e acorda no mesmo milissegundo, então nada
   aparece. O `logcat` mostra `DreamController: Unable to bind dream service` logo depois de
@@ -1639,7 +1639,7 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
   Android 12): `com.youview.poa`, o app Freeview Play por trás do bloco "Live TV & Catch Up", os executa como apps
   web no reprodutor HbbTV da Sony. Eles não são pacotes próprios, então basta esse pacote sair para eles saírem
   junto. `pm enable com.youview.poa` os trouxe de volta. Como cada um é aberto, e como dar a cada um um bloco na
-  Home, está na [nota de catch-up da Sony no Reino Unido](../devices/sony-youview-uk-catchup.md).
+  Home, está na [nota de catch-up da Sony no Reino Unido](devices/sony-youview-uk-catchup.md).
 - **Os apps de catch-up do Freeview (iPlayer, ITVx, C4, C5) ficam presos no indicador de carregamento e depois a
   tela fica preta, ou respondem "Oops... Code: FVP-03-023"** (Philips 43PUS7906/12, `PH0M_EA_T32`, Android TV 11,
   `TPM215E_R.101.000.198.158`, UE/Reino Unido). Não é o debloat: a lista os mantém, U incluído. A configuração
@@ -1660,7 +1660,7 @@ Coisas que já nos pegaram, ou pegaram quem contribui, para que não peguem voc�
   `input keyevent KEYCODE_CHANNEL_UP` injetado avança só um canal, então teste com o controle real. Nem o
   launcher, nem um assistente de teclas, nem o debloat causaram isso, e uma nova busca completa de canais não
   resolveu. Desligar o HbbTV no menu de configurações da TV ao vivo resolveu. Detalhes na
-  [nota da MOOQ0](../devices/xiaomi-mitv-mooq0-android11.md).
+  [nota da MOOQ0](devices/xiaomi-mitv-mooq0-android11.md#canal---avança-dois-canais-hbbtv-unidade-espanhola-build-8835).
 
 - **O AirPlay nunca aparece em iPhones e Macs, embora esteja instalado e em execução** (TCL Smart TV Pro,
   `G08_4K_US`, Google TV 14, `UTT2.250416.001 AU14`). O aparelho não tinha a chave Apple AirPlay: o `logcat` repete
@@ -1827,7 +1827,7 @@ opções. Visto em uma TCL 50P7K (`G09`, Google TV 12, `STT2.230203.001.AS24`) d
   tecla, em decimal (`00f0` é 240), já que `-l` imprime o nome da tecla no lugar desse número - e
   instale com `HOME_KEY_SERVICE=1`
   (um controle RC-36 envia assim a engrenagem no scancode 240 e o botão de notificações no 362; veja
-  [a nota da FPD CG50-C3](../devices/fpd-cg50-c3.md)).
+  [a nota da FPD CG50-C3](devices/fpd-cg50-c3.md)).
   Mas nem todo aparelho responde a esses dois caminhos ([#853](https://github.com/Gathin23/cleanyourtv/issues/853),
   uma PEAQ "AI PONT DE", `DVB99PQ` / Changhong `changi`, Google TV 14, `UKNV.260504.001`): um uso HID
   de consumer-control imprime um `MSC_SCAN` do evdev que não é necessariamente o `KeyEvent.getScanCode()`
@@ -1878,7 +1878,7 @@ opções. Visto em uma TCL 50P7K (`G09`, Google TV 12, `STT2.230203.001.AS24`) d
   true para um `source_panel_service` vazio antes de a ação ser tentada.
 - **Todos os botões do fabricante morrem de uma vez** e o `logcat` diz `GLOBAL_BUTTON ... process is bad`: o
   receptor de teclas globais trava no launcherx desativado e o Android para de iniciá-lo. Mapeie todos esses
-  keycodes nos assistentes, inclusive os de apps desativados. Veja [a nota da MOSR4](../devices/xiaomi-mitv-mosr4.md).
+  keycodes nos assistentes, inclusive os de apps desativados. Veja [a nota da MOSR4](devices/xiaomi-mitv-mosr4.md).
 - **Um atalho do controle (como um botão "Live" ou TV) abre a Google Play Store ou trava depois do debloat**:
   Quando um app de destino como o Live Channels (`com.google.android.tv`) está desativado, apertar seu botão
   físico faz receptores de broadcast do fabricante (como o `com.xiaomi.android.tvsetup.partnercustomizer/.GlobalKeyReceiver` da Xiaomi)
@@ -1889,7 +1889,7 @@ opções. Visto em uma TCL 50P7K (`G09`, Google TV 12, `STT2.230203.001.AS24`) d
   **Use a forma com scancode (`scan:<scancode>`) em vez de um keycode puro (`191`):** keycodes genéricos de botão
   como `KEYCODE_BUTTON_4` (191) podem ser compartilhados com outros botões em alguns controles/layouts de teclas,
   então mapear por keycode pode sequestrar outros botões sem querer.
-  As verificações `scan:` são feitas primeiro e miram só aquele botão físico. Veja [a nota do Mi Box S](../devices/xiaomi-mi-box-s.md).
+  As verificações `scan:` são feitas primeiro e miram só aquele botão físico. Veja [a nota do Mi Box S](devices/xiaomi-mi-box-s.md).
 - **O botão Configurações abre as Configurações do Android TV, não o menu da própria TV** (Sony BRAVIA VU3,
   Google TV 14, `BRAVIA_VU3`; o relato não registra o build,
   [#2131](https://github.com/Gathin23/cleanyourtv/issues/2131)):
@@ -2002,7 +2002,7 @@ Em uma TCL Smart TV Pro (`G05`, Android 11, `AR2101`), a mesma permissão foi de
 **Closed**, defina a entrada do launcher de referência como **Opened** e depois restaure a configuração original
 de **Auto manager**. Depois de reiniciar,
 `APP_AUTO_START` mostrava `allow` e o HomeKeyService estava vinculado sem nenhum reparo por ADB. Veja a
-[verificação da permissão de inicialização na G05](../devices/tcl-55c728-g05-4k-gb.md)
+[verificação da permissão de inicialização na G05](devices/tcl-55c728-g05-4k-gb.md#outra-unidade-g05-permissão-de-inicialização-com-a-tela-início-original-mantida)
 para os passos, a verificação e como desfazer; isso não foi testado de novo nas unidades G03 ou G08 acima.
 
 ## O app de celular SHIELD TV conecta, mas nenhuma tecla faz nada
@@ -2318,7 +2318,7 @@ e os impede de filtrar: `"key_filter": false` no `config.json` de um tema — o 
 recompilação — faz com que eles abandonem `FLAG_REQUEST_FILTER_KEY_EVENTS` em tempo de execução, então a rampa volta
 e os botões que eles tratavam ficam mortos, a mesma contrapartida sem uma gravação com `settings`. Grave de volta
 exatamente a string que a primeira leitura imprimiu; a lista vazia também desvincula o TalkBack. Bissecção, keycodes
-e limites: [a nota da G09](../devices/tcl-55p71b-g09-key-repeat.md).
+e limites: [a nota da G09](devices/tcl-55p71b-g09-key-repeat.md).
 
 Uma pausa mantém os dois ao preço do primeiro passo. Em uma Xiaomi MOEU0 (Google TV 14), a política anda um passo
 por toque enquanto um assistente filtra, e nenhum assistente vê as teclas de volume, então `consume_volume_keys` não
@@ -2346,7 +2346,7 @@ quatro, mas custou a rampa, e a tecla de volume nunca chegou ao assistente, ent�
 repeti-la. O launcherx ativado, `stock_home_redirect` apontando para ele, `key_filter` false e o `HomeKeyService`
 vinculado deram os botões, a rampa e a nova tela Início juntos ([as notas da VU3](../../examples/sony-bravia-vu3/README.md)).
 
-Um [acompanhamento da Sony KD-55X9000H com firmware PA](../devices/sony-kd-55x9000h.md) no Android 12 reproduziu o mesmo conflito entre filtro e repetição com um fork pessoal. Sua captura simultânea de kernel e callback viu o volume mantido pressionado no hardware, mas nenhuma das direções do volume no assistente. Um experimento separado, com layout salvo, manteve os Apps e o volume nativo sem filtragem de teclas; ele exige o app complementar e a entrada na Biblioteca desse fork, reserva uma categoria de abertura de aplicativos e não foi testado com reinicialização/suspensão/reconexão. Não é uma opção padrão deste repositório.
+Um [acompanhamento da Sony KD-55X9000H com firmware PA](devices/sony-kd-55x9000h.md#acompanhamento-posterior-das-teclas-do-controle-24-de-outubro-de-2026) no Android 12 reproduziu o mesmo conflito entre filtro e repetição com um fork pessoal. Sua captura simultânea de kernel e callback viu o volume mantido pressionado no hardware, mas nenhuma das direções do volume no assistente. Um experimento separado, com layout salvo, manteve os Apps e o volume nativo sem filtragem de teclas; ele exige o app complementar e a entrada na Biblioteca desse fork, reserva uma categoria de abertura de aplicativos e não foi testado com reinicialização/suspensão/reconexão. Não é uma opção padrão deste repositório.
 
 A mesma configuração funciona em um Google TV Streamer (ali o YouTube é uma tecla global para o launcherx) e em uma
 Philips Google TV TA5, com um passo a mais na Philips: veja a próxima entrada.
@@ -2355,7 +2355,7 @@ Uma Xiaomi MiTV-MZTU0 (Google TV 14, #3360) teve o botão YouTube, a tela Iníci
 sem nenhum assistente de teclas vinculado: o launcherx ativado para o botão YouTube, mas mantido fora do segundo
 plano com duas app-ops, o `com.xiaomi.tvqs.overseas.y24` da Xiaomi ativado para o botão Configurações, e a tela
 inicial do Google TV mandada de volta por um assistente separado que não filtra teclas
-([as notas da MZTU0](../devices/xiaomi-tv-a-pro-43.md)).
+([as notas da MZTU0](devices/xiaomi-tv-a-pro-43.md#os-botões-do-controle-sem-nenhum-assistente-de-teclas-vinculado-28-de-novembro-de-2026)).
 
 ## Uma tecla segurada continua depois de solta, a cada poucos minutos, com um assistente de teclas vinculado (TCL)
 
@@ -3410,4 +3410,4 @@ gerenciador de apps (`ACTION_DELETE`, uid 10050). A mesma FallbackHome em branco
 `adb install` e `pm install` depois disso travava na etapa de commit até a TV reiniciar, então `pm enable` +
 `am start` trouxe a imagem de volta e nada mais instalava. Os cinco passos que funcionaram, e o envio do tema, que
 precisa ser repetido porque os dados do APK foram embora com a desinstalação, estão na
-[nota do dispositivo](../devices/philips-32e1s5900.md).
+[nota do dispositivo](devices/philips-32e1s5900.md).

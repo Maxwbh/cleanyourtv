@@ -49,7 +49,7 @@ recurso. A auditoria nomeia os pacotes de ACR conhecidos em [`examples/`](../../
 
 Estar desligado não é o mesmo que estar vazio: o que o cliente coletou antes de ser desativado continua nos
 próprios dados de aplicativo, e desativar um pacote não os apaga. `pm clear <package>` é o comando
-que apaga os dados de um pacote - a [nota da Haier M638](../devices/haier-m638-mooka-ud-yunos44.md) o executou em
+que apaga os dados de um pacote - a [nota da Haier M638](devices/haier-m638-mooka-ud-yunos44.md) o executou em
 quatro pacotes de telemetria para limpar os dados acumulados, e eles continuaram instalados e ativados -, então
 limpar os dados de um cliente é uma segunda etapa, depois de desligá-lo. Quando o cliente é um
 componente de um pacote que a própria TV usa (`com.tcl.ttvs`, acima), o que isso apaga é o estado do próprio

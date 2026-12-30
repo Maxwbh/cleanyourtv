@@ -118,7 +118,7 @@ nada foi enviado à TV.
 Três listas daqui são aplicadas com `pm hide` em vez de `pm disable-user`, porque o firmware delas recusa
 o segundo para o shell: [FFALCON r34a0](../../examples/ffalcon-r34a0-cn/debloat.txt),
 [PPTV p34a4p](../../examples/pptv-p34a4p/debloat.txt) e
-[Redmi MiTV-ANTL0](../../examples/redmi-mitv-antl0/debloat.txt). O [XGIMI H1](../devices/xgimi-h1.md) oculta pelo
+[Redmi MiTV-ANTL0](../../examples/redmi-mitv-antl0/debloat.txt). O [XGIMI H1](devices/xgimi-h1.md) oculta pelo
 mesmo motivo, sem lista. Nelas, o comando de desfazer acima não consegue trazer um pacote de volta: ele envia
 `pm enable`, que muda se um pacote está ativado e deixa oculto um que está oculto, e a verificação lê
 `pm list packages -d --user 0`, que também não o informa - então a execução pode terminar sem erros com a TV
