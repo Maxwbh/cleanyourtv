@@ -7,7 +7,7 @@
 Uma pequena tela inicial nativa para Android TV: **cerca de 609 KB**, Java puro, feita para TVs com 1 GB de RAM.
 Sem desfoque, sem vídeo, sem permissão de rede, sem serviços em segundo plano. Esta página traz os detalhes que o
 README deixa de fora: configurações, idiomas, teclas do controle e como compilar você mesmo. Todas as chaves que um
-tema pode definir estão em [`themes/README.md`](../../themes/README.md), e as opções desativadas por padrão, com
+tema pode definir estão em [`themes/README.md`](themes/README.md#chaves), e as opções desativadas por padrão, com
 capturas de tela, estão em [`docs/switches.md`](switches.md).
 
 ## Quais TVs
@@ -183,7 +183,7 @@ tools/tv.py 'settings put secure screensaver_components com.gathin.tvhome/.Clock
 - Com `settings_key_panel`, a engrenagem abre um [pequeno painel de configurações rápidas](../quick-settings-panel.jpg)
   sobre a tela inicial ou qualquer aplicativo: configurações da TV, Imagem, Rede, Apps e Configurações do launcher.
 
-O formato completo de `app_keys` está na [tabela de chaves de `themes/README.md`](../../themes/README.md), e o passo a passo de captura e configuração está no [Guia de teclas do controle](remote-keys.md).
+O formato completo de `app_keys` está na [tabela de chaves de `themes/README.md`](themes/README.md#chaves), e o passo a passo de captura e configuração está no [Guia de teclas do controle](remote-keys.md).
 
 ### Um atalho para a luz de fundo e o brilho da própria TV
 
@@ -212,7 +212,7 @@ Se o painel de imagem abrir, há três maneiras de deixá-lo à mão:
 O bloco foi testado em uma CHIMEI 4K Smart TV (KTC `elliniko`, Google TV 14, `UKN4.250714.142`): OK abre o painel
 sobre a tela inicial e Voltar retorna a ela. As outras duas maneiras não foram testadas nesse aparelho. A ação varia
 conforme o firmware: em algumas TVs Xiaomi ela abre uma tela vazia. Para escurecer abaixo do mínimo da própria TV, ou
-em horários programados, use o [complemento Brightness](../../addons/brightness/README.md).
+em horários programados, use o [complemento Brightness](addons/brightness/README.md).
 
 ## Navegação e imagens
 

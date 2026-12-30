@@ -69,7 +69,7 @@ $env:SKIP_BUILD = '1'; launcher\build-and-install.ps1 -TvHost <tv ip>
 ```
 
 Todo o resto que o script faz (a verificação do SDK, a proteção da tela inicial, o launcher original) continua igual. O
-APK de um complemento é enviado e instalado como [`addons/README.md`](../../../addons/README.md) mostra, sem a etapa de
+APK de um complemento é enviado e instalado como [`addons/README.md`](../addons/README.md) mostra, sem a etapa de
 compilação dele.
 
 ## A chave de assinatura

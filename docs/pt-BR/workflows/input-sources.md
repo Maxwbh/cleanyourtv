@@ -44,7 +44,7 @@ podem ficar, desde que estejam visíveis.
 
 Chaves: `input_action`, `input_sources`, o painel `source_panel_service` / `source_panel_action` /
 `source_panel_extra` acima e as entradas de `app_keys` no formato `input:<input id>` estão descritas em
-[`themes/README.md`](../../../themes/README.md).
+[`themes/README.md`](../themes/README.md).
 
 Depois, rode os testes com o venv do checkout: `tools/venv/bin/python -m unittest discover -s tests -v`.
 [O bloco "by hand" (manual) do `README.md`](../../../README.pt-BR.md) o cria, e é nele que `tools/requirements.txt` põe o

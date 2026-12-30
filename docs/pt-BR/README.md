@@ -32,63 +32,63 @@ continuam só nas pastas originais.
 
 | Página | Do que trata |
 |---|---|
-| [Temas](../../themes/README.md) | Como aplicar um tema e todas as chaves que ele pode definir |
-| [Crie um tema](../../themes/CREATE_A_THEME.md) | Passo a passo para fazer o seu |
-| [Complementos](../../addons/README.md) | A tabela completa, com permissões e captura de tela |
+| [Temas](themes/README.md) | Como aplicar um tema e todas as chaves que ele pode definir |
+| [Crie um tema](themes/CREATE_A_THEME.md) | Passo a passo para fazer o seu |
+| [Complementos](addons/README.md) | A tabela completa, com permissões e captura de tela |
 
-Temas com página própria: [Cinematic Theme for OLED Sets](../../themes/cinematic/README.md), [Glass Gallery](../../themes/glass-gallery/README.md), [Glass Theme](../../themes/glass/README.md), [Retro](../../themes/retro/README.md).
+Temas com página própria: [Cinematic Theme for OLED Sets](themes/cinematic/README.md), [Glass Gallery](themes/glass-gallery/README.md), [Glass Theme](themes/glass/README.md), [Retro](themes/retro/README.md).
 
-Complementos: [Ad Blocking](../../addons/ad-blocking/README.md),
-[AirPlay Status](../../addons/airplay-status/README.md),
-[Bluetooth Connect](../../addons/bluetooth-connect/README.md),
-[Bluetooth Toggle](../../addons/bluetooth-toggle/README.md),
-[Brightness](../../addons/brightness/README.md),
-[Capacity Stats](../../addons/capacity-stats/README.md),
-[Continue watching](../../addons/continue-watching/README.md),
-[Cuckoo Clock](../../addons/cuckoo-clock/README.md),
-[Digital Rain](../../addons/digital-rain/README.md),
-[Files card](../../addons/files-card/README.md),
-[Fireplace](../../addons/fireplace/README.md),
-[Floating Clock](../../addons/floating-clock/README.md),
-[Flock](../../addons/flock/README.md),
-[Frigate Glance](../../addons/frigate-glance/README.md),
-[Game Day](../../addons/game-day/README.md),
-[Haunted](../../addons/haunted/README.md),
-[Headphones](../../addons/headphones/README.md),
-[Hindi Panchang (`हिंदी पंचांग · विक्रम संवत`)](../../addons/hindi-panchang/README.md),
-[Panchang](../../addons/hindu-calendar/README.md),
-[Jain Panchang](../../addons/jain-panchang/README.md),
-[Jewish Calendar](../../addons/jewish-calendar/README.md),
-[Koi Pond](../../addons/koi-pond/README.md),
-[Lịch Vạn Niên (Vietnamese almanac)](../../addons/lich-van-nien/README.md),
-[Marble Clock](../../addons/marble-clock/README.md),
-[Neon Dream](../../addons/neon-dream/README.md),
-[Nepali Calendar](../../addons/nepali-calendar/README.md),
-[News screensaver](../../addons/news-screensaver/README.md),
-[Night Train](../../addons/night-train/README.md),
-[Orrery](../../addons/orrery/README.md),
-[Overhead](../../addons/overhead/README.md),
-[Photo Prints](../../addons/photo-prints/README.md),
-[Photo screensaver](../../addons/photo-screensaver/README.md),
-[Prayer Times](../../addons/prayer-times/README.md),
-[Preview rows](../../addons/preview-rows/README.md),
-[Quiet Hours](../../addons/quiet-hours/README.md),
-[Releases](../../addons/releases/README.md),
-[Remote Access](../../addons/remote-access/README.md),
-[Streaming App Usage Scoreboard](../../addons/scoreboard/README.md),
-[Sleep Timer](../../addons/sleep-timer/README.md),
-[Smart Home](../../addons/smart-home/README.md),
-[Sound Check](../../addons/sound-check/README.md),
-[Sources](../../addons/sources/README.md),
-[Startup & Branding](../../addons/startup-branding/README.md),
-[Tatami](../../addons/tatami/README.md),
-[TV Hub](../../addons/tv-hub/README.md),
-[TV Inspector](../../addons/tv-inspector/README.md),
-[TV Static](../../addons/tv-static/README.md),
-[Open on wake](../../addons/wake-app/README.md),
-[Weather](../../addons/weather/README.md),
-[Winter Cabin](../../addons/winter-cabin/README.md),
-[World Clock](../../addons/world-clock/README.md).
+Complementos: [Ad Blocking](addons/ad-blocking/README.md),
+[AirPlay Status](addons/airplay-status/README.md),
+[Bluetooth Connect](addons/bluetooth-connect/README.md),
+[Bluetooth Toggle](addons/bluetooth-toggle/README.md),
+[Brightness](addons/brightness/README.md),
+[Capacity Stats](addons/capacity-stats/README.md),
+[Continue watching](addons/continue-watching/README.md),
+[Cuckoo Clock](addons/cuckoo-clock/README.md),
+[Digital Rain](addons/digital-rain/README.md),
+[Files card](addons/files-card/README.md),
+[Fireplace](addons/fireplace/README.md),
+[Floating Clock](addons/floating-clock/README.md),
+[Flock](addons/flock/README.md),
+[Frigate Glance](addons/frigate-glance/README.md),
+[Game Day](addons/game-day/README.md),
+[Haunted](addons/haunted/README.md),
+[Headphones](addons/headphones/README.md),
+[Hindi Panchang (`हिंदी पंचांग · विक्रम संवत`)](addons/hindi-panchang/README.md),
+[Panchang](addons/hindu-calendar/README.md),
+[Jain Panchang](addons/jain-panchang/README.md),
+[Jewish Calendar](addons/jewish-calendar/README.md),
+[Koi Pond](addons/koi-pond/README.md),
+[Lịch Vạn Niên (Vietnamese almanac)](addons/lich-van-nien/README.md),
+[Marble Clock](addons/marble-clock/README.md),
+[Neon Dream](addons/neon-dream/README.md),
+[Nepali Calendar](addons/nepali-calendar/README.md),
+[News screensaver](addons/news-screensaver/README.md),
+[Night Train](addons/night-train/README.md),
+[Orrery](addons/orrery/README.md),
+[Overhead](addons/overhead/README.md),
+[Photo Prints](addons/photo-prints/README.md),
+[Photo screensaver](addons/photo-screensaver/README.md),
+[Prayer Times](addons/prayer-times/README.md),
+[Preview rows](addons/preview-rows/README.md),
+[Quiet Hours](addons/quiet-hours/README.md),
+[Releases](addons/releases/README.md),
+[Remote Access](addons/remote-access/README.md),
+[Streaming App Usage Scoreboard](addons/scoreboard/README.md),
+[Sleep Timer](addons/sleep-timer/README.md),
+[Smart Home](addons/smart-home/README.md),
+[Sound Check](addons/sound-check/README.md),
+[Sources](addons/sources/README.md),
+[Startup & Branding](addons/startup-branding/README.md),
+[Tatami](addons/tatami/README.md),
+[TV Hub](addons/tv-hub/README.md),
+[TV Inspector](addons/tv-inspector/README.md),
+[TV Static](addons/tv-static/README.md),
+[Open on wake](addons/wake-app/README.md),
+[Weather](addons/weather/README.md),
+[Winter Cabin](addons/winter-cabin/README.md),
+[World Clock](addons/world-clock/README.md).
 
 ## TVs, prompt e demais documentos
 
@@ -127,7 +127,7 @@ Exemplos com explicação: [acer-ar3-r3](../../examples/acer-ar3-r3/README.md), 
 
 Notas de aparelhos: [acer-ar55ar2851udfl](../devices/acer-ar55ar2851udfl.md), [acer-r4g](../devices/acer-r4g.md), [acerpure-dac41f](../devices/acerpure-dac41f.md), [alwtniet-hy350max](../devices/alwtniet-hy350max.md), [amazon-fire-tv-aftma08c15](../devices/amazon-fire-tv-aftma08c15.md), [amazon-fire-tv-stick-aftm](../devices/amazon-fire-tv-stick-aftm.md), [amazon-fire-tv-stick-aftt](../devices/amazon-fire-tv-stick-aftt.md), [cellecor-mt9255t](../devices/cellecor-mt9255t.md), [changhong-58d4p](../devices/changhong-58d4p.md), [chimei-4k-smart-tv-elliniko](../devices/chimei-4k-smart-tv-elliniko.md), [chiq-ai-pont-changi-google-tv](../devices/chiq-ai-pont-changi-google-tv.md), [chromecast-hd](../devices/chromecast-hd.md), [coocaa-14k-8s61](../devices/coocaa-14k-8s61.md), [coop-cotv-0001](../devices/coop-cotv-0001.md), [dalton-85-cs2560u-noah7](../devices/dalton-85-cs2560u-noah7.md), [dangbei-dbboxh3](../devices/dangbei-dbboxh3.md), [dangbei-dbox02](../devices/dangbei-dbox02.md), [durabrand-durat32isdb](../devices/durabrand-durat32isdb.md), [epson-ef21-settings-key](../devices/epson-ef21-settings-key.md), [estream4k-sei500l](../devices/estream4k-sei500l.md), [ffalcon-75r69b-ultra](../devices/ffalcon-75r69b-ultra.md), [fpd-cg50-c3](../devices/fpd-cg50-c3.md), [haam-r4](../devices/haam-r4.md), [haier-haieratvt31dvb-daan](../devices/haier-haieratvt31dvb-daan.md), [haier-haieratvt32dvb](../devices/haier-haieratvt32dvb.md), [haier-hra962x2-ali6g-cn](../devices/haier-hra962x2-ali6g-cn.md), [haier-m638-mooka-ud-yunos44](../devices/haier-m638-mooka-ud-yunos44.md), [haier-matrixtv-ce-android11](../devices/haier-matrixtv-ce-android11.md), [hdplus-ip-tv-stick-sei900hdplus](../devices/hdplus-ip-tv-stick-sei900hdplus.md), [hi-vhix-43f169msy](../devices/hi-vhix-43f169msy.md), [hisense-32a5700fa](../devices/hisense-32a5700fa.md), [hisense-40e2f](../devices/hisense-40e2f.md), [hisense-55e5s-pro](../devices/hisense-55e5s-pro.md), [hisense-55u8g](../devices/hisense-55u8g.md), [hisense-65d62qh](../devices/hisense-65d62qh.md), [hisense-65u8h](../devices/hisense-65u8h.md), [hisense-70v1f-s-nova72691-android9](../devices/hisense-70v1f-s-nova72691-android9.md), [hisense-85e7q](../devices/hisense-85e7q.md), [hisense-amlogict963-android9](../devices/hisense-amlogict963-android9.md), [hisense-hismart-2k-atv4-hamamatsucho](../devices/hisense-hismart-2k-atv4-hamamatsucho.md), [hisense-led55mu7000u](../devices/hisense-led55mu7000u.md), [homatics-box-r-4k-plus](../devices/homatics-box-r-4k-plus.md), [hq-hqs32nkh](../devices/hq-hqs32nkh.md), [hyundai-ai-pont-co-osaka](../devices/hyundai-ai-pont-co-osaka.md), [iffalcon-32s45-c06](../devices/iffalcon-32s45-c06.md), [impex-evoq-2k](../devices/impex-evoq-2k.md), [insignia-ns-50f301na24](../devices/insignia-ns-50f301na24.md), [insignia-ns55f301na22-aftdct31](../devices/insignia-ns55f301na22-aftdct31.md), [jmgo-g9s](../devices/jmgo-g9s.md), [jmgo-n1-air-k631cn](../devices/jmgo-n1-air-k631cn.md), [jmgo-n5s-pro](../devices/jmgo-n5s-pro.md), [kenwood-k32m15g6](../devices/kenwood-k32m15g6.md), [kivi-65u710kb](../devices/kivi-65u710kb.md), [kodak-path-7xpro](../devices/kodak-path-7xpro.md), [lg-webos](../devices/lg-webos.md), [lyncast-x3aq-allwinner-h726](../devices/lyncast-x3aq-allwinner-h726.md), [magcubic-hy320-pro](../devices/magcubic-hy320-pro.md), [master-g-2k-smart-tv](../devices/master-g-2k-smart-tv.md), [mtek-mk32cs1nb](../devices/mtek-mk32cs1nb.md), [nettv-sei700ntv](../devices/nettv-sei700ntv.md), [onvo-4k-atv5](../devices/onvo-4k-atv5.md), [oppo-k9-55-oppocnm632](../devices/oppo-k9-55-oppocnm632.md), [philips-32e1s5900](../devices/philips-32e1s5900.md), [philips-49pus8303](../devices/philips-49pus8303.md), [philips-50puf7099-t3](../devices/philips-50puf7099-t3.md), [philips-50puh8215-96](../devices/philips-50puh8215-96.md), [philips-55puk7100](../devices/philips-55puk7100.md), [philips-55pus6432](../devices/philips-55pus6432.md), [philips-55pus6551](../devices/philips-55pus6551.md), [philips-55pus7150](../devices/philips-55pus7150.md), [philips-65oled856](../devices/philips-65oled856.md), [philips-65pug7406-78](../devices/philips-65pug7406-78.md), [philips-r8g](../devices/philips-r8g.md), [pixpaq-gold-ray-mastered](../devices/pixpaq-gold-ray-mastered.md), [pptv-p34a4p](../devices/pptv-p34a4p.md), [prismplus-q55-ultra-r10g](../devices/prismplus-q55-ultra-r10g.md), [qilive-fhd-android-tv-11](../devices/qilive-fhd-android-tv-11.md), [redmi-l65r6-a-mttp0](../devices/redmi-l65r6-a-mttp0.md), [redmi-l75ma-rae](../devices/redmi-l75ma-rae.md), [redmi-projector-lite](../devices/redmi-projector-lite.md), [samsung-c71kw-200](../devices/samsung-c71kw-200.md), [samsung-tizen](../devices/samsung-tizen.md), [sankey-cled40sid3](../devices/sankey-cled40sid3.md), [sdmc-whaletv-smart4ktvplus](../devices/sdmc-whaletv-smart4ktvplus.md), [sharp-32fi4ea](../devices/sharp-32fi4ea.md), [sharp-aquos-4t-c70cn1](../devices/sharp-aquos-4t-c70cn1.md), [skyworth-70a9](../devices/skyworth-70a9.md), [skyworth-7t634-p3h](../devices/skyworth-7t634-p3h.md), [skyworth-7t861-a23](../devices/skyworth-7t861-a23.md), [skyworth-7t864-h5d](../devices/skyworth-7t864-h5d.md), [skyworth-8n05-q30](../devices/skyworth-8n05-q30.md), [skyworth-8r40-k5c](../devices/skyworth-8r40-k5c.md), [skyworth-8s70-e6200](../devices/skyworth-8s70-e6200.md), [skyworth-9r52-g6](../devices/skyworth-9r52-g6.md), [skyworth-hp4416-tvplus](../devices/skyworth-hp4416-tvplus.md), [sony-bravia-4k-ae2-eu-remote-keys](../devices/sony-bravia-4k-ae2-eu-remote-keys.md), [sony-bravia-4k-vh2-remote-keys](../devices/sony-bravia-4k-vh2-remote-keys.md), [sony-bravia-4k-vh22-settings-key](../devices/sony-bravia-4k-vh22-settings-key.md), [sony-k-55xr30m2](../devices/sony-k-55xr30m2.md), [sony-k-55xr35m2](../devices/sony-k-55xr35m2.md), [sony-k75xr50-ae2-cn](../devices/sony-k75xr50-ae2-cn.md), [sony-k85xr70-ae2](../devices/sony-k85xr70-ae2.md), [sony-kd-49x755f](../devices/sony-kd-49x755f.md), [sony-kd-55x9000h](../devices/sony-kd-55x9000h.md), [sony-kd-65a8f-tw](../devices/sony-kd-65a8f-tw.md), [sony-x9000h-cn](../devices/sony-x9000h-cn.md), [sony-xr-75x91k-cn](../devices/sony-xr-75x91k-cn.md), [sony-youview-uk-catchup](../devices/sony-youview-uk-catchup.md), [strong-leap-s3](../devices/strong-leap-s3.md), [tcl-32s5k-g13](../devices/tcl-32s5k-g13.md), [tcl-40s65a](../devices/tcl-40s65a.md), [tcl-55c728-g05-4k-gb](../devices/tcl-55c728-g05-4k-gb.md), [tcl-55p635](../devices/tcl-55p635.md), [tcl-55p71b-g09-key-repeat](../devices/tcl-55p71b-g09-key-repeat.md), [tcl-55p71b-pro-g09](../devices/tcl-55p71b-pro-g09.md), [tcl-55s450g](../devices/tcl-55s450g.md), [tcl-65p735-br-lf1v620](../devices/tcl-65p735-br-lf1v620.md), [tcl-75c63b](../devices/tcl-75c63b.md), [tcl-75qm751g-qm7](../devices/tcl-75qm751g-qm7.md), [tcl-beyondtv-ap08](../devices/tcl-beyondtv-ap08.md), [tcl-beyondtv-rt2851](../devices/tcl-beyondtv-rt2851.md), [tcl-beyondtv2-v660](../devices/tcl-beyondtv2-v660.md), [tcl-beyondtv4-uk-ar05](../devices/tcl-beyondtv4-uk-ar05.md), [tcl-g10-app-keys](../devices/tcl-g10-app-keys.md), [tcl-mt9655-cn-android14](../devices/tcl-mt9655-cn-android14.md), [tcl-tc8000-ay30a2](../devices/tcl-tc8000-ay30a2.md), [thomson-40fg2s14w](../devices/thomson-40fg2s14w.md), [toshiba-32v35mp](../devices/toshiba-32v35mp.md), [toshiba-55m550](../devices/toshiba-55m550.md), [toshiba-55z500qf-cn](../devices/toshiba-55z500qf-cn.md), [toshiba-shandao-android11](../devices/toshiba-shandao-android11.md), [tuvio-tm55ufbcv5](../devices/tuvio-tm55ufbcv5.md), [tuvio-tq55ufgsv1](../devices/tuvio-tq55ufgsv1.md), [tvision-hub](../devices/tvision-hub.md), [vidda-vl7r-pro](../devices/vidda-vl7r-pro.md), [vu-smarttv-4k-ffm-remote-keys](../devices/vu-smarttv-4k-ffm-remote-keys.md), [waipu-tv-box](../devices/waipu-tv-box.md), [waipu-tv-stick-g2](../devices/waipu-tv-stick-g2.md), [waipu-tv-stick](../devices/waipu-tv-stick.md), [wanbo-t2-android9](../devices/wanbo-t2-android9.md), [wanbo-t2-max-android6](../devices/wanbo-t2-max-android6.md), [wanbo-t6-max](../devices/wanbo-t6-max.md), [wanbo-t6r-max](../devices/wanbo-t6r-max.md), [wanbo-x2-pro](../devices/wanbo-x2-pro.md), [whaley-wtv55k1](../devices/whaley-wtv55k1.md), [xgimi-h1](../devices/xgimi-h1.md), [xgimi-mogo-pro-android9](../devices/xgimi-mogo-pro-android9.md), [xgimi-xr13a](../devices/xgimi-xr13a.md), [xgimi-z9x-dohko-android14](../devices/xgimi-z9x-dohko-android14.md), [xiaomi-l43m7-ea-antl0](../devices/xiaomi-l43m7-ea-antl0.md), [xiaomi-l55mb-fpeu](../devices/xiaomi-l55mb-fpeu.md), [xiaomi-mi-box-4s-pro-frozen](../devices/xiaomi-mi-box-4s-pro-frozen.md), [xiaomi-mi-box-s-2nd-gen-android14](../devices/xiaomi-mi-box-s-2nd-gen-android14.md), [xiaomi-mi-box-s](../devices/xiaomi-mi-box-s.md), [xiaomi-mitv-aetp0-dofus](../devices/xiaomi-mitv-aetp0-dofus.md), [xiaomi-mitv-astr0-blueplanet](../devices/xiaomi-mitv-astr0-blueplanet.md), [xiaomi-mitv-axfr1](../devices/xiaomi-mitv-axfr1.md), [xiaomi-mitv-axfu0](../devices/xiaomi-mitv-axfu0.md), [xiaomi-mitv-axs00](../devices/xiaomi-mitv-axs00.md), [xiaomi-mitv-axso1-mi-button](../devices/xiaomi-mitv-axso1-mi-button.md), [xiaomi-mitv-mffu1](../devices/xiaomi-mitv-mffu1.md), [xiaomi-mitv-mftr0-debloat-home](../devices/xiaomi-mitv-mftr0-debloat-home.md), [xiaomi-mitv-mftr0-hyperos3](../devices/xiaomi-mitv-mftr0-hyperos3.md), [xiaomi-mitv-mooq0-android11](../devices/xiaomi-mitv-mooq0-android11.md), [xiaomi-mitv-mosr1](../devices/xiaomi-mitv-mosr1.md), [xiaomi-mitv-mosr4](../devices/xiaomi-mitv-mosr4.md), [xiaomi-mitv-mteq0-baymax](../devices/xiaomi-mitv-mteq0-baymax.md), [xiaomi-mitv3s-48-hancock-follow-up](../devices/xiaomi-mitv3s-48-hancock-follow-up.md), [xiaomi-mitv4-ansm0](../devices/xiaomi-mitv4-ansm0.md), [xiaomi-mitv4i-magnolia](../devices/xiaomi-mitv4i-magnolia.md), [xiaomi-mjjgyy01fm-laser](../devices/xiaomi-mjjgyy01fm-laser.md), [xiaomi-nemo-laser-cinema2](../devices/xiaomi-nemo-laser-cinema2.md), [xiaomi-tv-a-pro-43](../devices/xiaomi-tv-a-pro-43.md), [zte-b866f](../devices/zte-b866f.md), [zte-zbox-1-b866v2k](../devices/zte-zbox-1-b866v2k.md).
 
-Créditos das imagens dos temas: [aerial](../../themes/aerial/CREDITS.md), [ambient-glass](../../themes/ambient-glass/CREDITS.md), [bursa](../../themes/bursa/CREDITS.md), [christmas](../../themes/christmas/CREDITS.md), [cinematic](../../themes/cinematic/CREDITS.md), [diwali](../../themes/diwali/CREDITS.md), [family](../../themes/family/CREDITS.md), [glass-gallery](../../themes/glass-gallery/CREDITS.md), [glass](../../themes/glass/CREDITS.md), [halloween](../../themes/halloween/CREDITS.md), [istanbul](../../themes/istanbul/CREDITS.md), [istanbul_v2](../../themes/istanbul_v2/CREDITS.md), [midnight-glass](../../themes/midnight-glass/CREDITS.md), [nature-calm](../../themes/nature-calm/CREDITS.md), [new-year](../../themes/new-year/CREDITS.md), [patagonia](../../themes/patagonia/CREDITS.md), [prismui](../../themes/prismui/CREDITS.md), [red-rain](../../themes/red-rain/CREDITS.md), [retro](../../themes/retro/CREDITS.md), [ridgelines](../../themes/ridgelines/CREDITS.md), [stockholm](../../themes/stockholm/CREDITS.md), [storm](../../themes/storm/CREDITS.md), [sweden](../../themes/sweden/CREDITS.md), [twilight](../../themes/twilight/CREDITS.md), [weeb](../../themes/weeb/CREDITS.md).
+Créditos das imagens dos temas: [aerial](themes/aerial/CREDITS.md), [ambient-glass](themes/ambient-glass/CREDITS.md), [bursa](themes/bursa/CREDITS.md), [christmas](themes/christmas/CREDITS.md), [cinematic](themes/cinematic/CREDITS.md), [diwali](themes/diwali/CREDITS.md), [family](themes/family/CREDITS.md), [glass-gallery](themes/glass-gallery/CREDITS.md), [glass](themes/glass/CREDITS.md), [halloween](themes/halloween/CREDITS.md), [istanbul](themes/istanbul/CREDITS.md), [istanbul_v2](themes/istanbul_v2/CREDITS.md), [midnight-glass](themes/midnight-glass/CREDITS.md), [nature-calm](themes/nature-calm/CREDITS.md), [new-year](themes/new-year/CREDITS.md), [patagonia](themes/patagonia/CREDITS.md), [prismui](themes/prismui/CREDITS.md), [red-rain](themes/red-rain/CREDITS.md), [retro](themes/retro/CREDITS.md), [ridgelines](themes/ridgelines/CREDITS.md), [stockholm](themes/stockholm/CREDITS.md), [storm](themes/storm/CREDITS.md), [sweden](themes/sweden/CREDITS.md), [twilight](themes/twilight/CREDITS.md), [weeb](themes/weeb/CREDITS.md).
 
 ## Para contribuir
 

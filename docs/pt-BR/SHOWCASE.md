@@ -24,7 +24,7 @@ destes projetos pedem muito mais do que o launcher de referência:
 - Desligue o ADB de rede quando terminar, seja o que for que você tenha instalado, e confira com
   `tools/adb-closed.py <tv ip>`.
 
-**Ir para:** [Telas iniciais feitas como app próprio](#telas-iniciais-feitas-como-app-próprio) · [Forks do launcher](#forks-do-launcher) ([visuais](#visuais-e-reestilizações), [recursos](#recursos-adicionados), [uma TV ou marca](#feitos-para-uma-tv-ou-marca), [Android mais antigo](#ports-para-versões-antigas-do-android)) · [Proteções de tela e complementos](#proteções-de-tela-e-complementos) · [Ferramentas e apps complementares](#ferramentas-e-apps-complementares) · [Outras plataformas: Fire TV e LG webOS](#outras-plataformas-fire-tv-e-lg-webos) · [Complementos neste repositório](../../addons/README.md) · [Guias e artigos](#guias-e-relatos) · [Encontre um projeto pela marca da TV](#encontre-um-projeto-pela-marca-da-tv) · [Adicione o seu](#adicione-o-seu)
+**Ir para:** [Telas iniciais feitas como app próprio](#telas-iniciais-feitas-como-app-próprio) · [Forks do launcher](#forks-do-launcher) ([visuais](#visuais-e-reestilizações), [recursos](#recursos-adicionados), [uma TV ou marca](#feitos-para-uma-tv-ou-marca), [Android mais antigo](#ports-para-versões-antigas-do-android)) · [Proteções de tela e complementos](#proteções-de-tela-e-complementos) · [Ferramentas e apps complementares](#ferramentas-e-apps-complementares) · [Outras plataformas: Fire TV e LG webOS](#outras-plataformas-fire-tv-e-lg-webos) · [Complementos neste repositório](addons/README.md) · [Guias e artigos](#guias-e-relatos) · [Encontre um projeto pela marca da TV](#encontre-um-projeto-pela-marca-da-tv) · [Adicione o seu](#adicione-o-seu)
 
 327 projetos até agora.
 
@@ -420,7 +420,7 @@ Só quer desligar o rastreamento em uma TV Samsung, LG, Roku ou outra que não s
 
 ## Complementos neste repositório
 
-Pequenos apps opcionais que se encaixam no launcher como cartões de módulo ficam em [`addons/`](../../addons/README.md), com índice próprio. Eles são compilados separadamente e nunca deixam o launcher maior.
+Pequenos apps opcionais que se encaixam no launcher como cartões de módulo ficam em [`addons/`](addons/README.md), com índice próprio. Eles são compilados separadamente e nunca deixam o launcher maior.
 
 ## Guias e relatos
 

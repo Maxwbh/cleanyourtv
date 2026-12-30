@@ -17,8 +17,8 @@ O launcher é pequeno de propósito, então escolha o menor lugar em que ela cai
 | Sua ideia | Onde ela entra |
 |---|---|
 | Um modelo de TV, uma correção, uma tradução, uma pequena opção que vem desligada por padrão | Um pull request aqui (seções 1 a 3 abaixo); uma opção nova com captura de tela em [`docs/switches.md`](switches.md) |
-| Um visual novo: cores, papel de parede, dock, colunas | [`themes/`](../../themes/README.md), com uma captura de tela de uma TV real |
-| Um widget ou bloco que pode ser um pequeno app próprio | [`addons/`](../../addons/README.md), como cartão de módulo com uma captura de tela de uma TV real; nunca mexe em `launcher/` |
+| Um visual novo: cores, papel de parede, dock, colunas | [`themes/`](themes/README.md), com uma captura de tela de uma TV real |
+| Um widget ou bloco que pode ser um pequeno app próprio | [`addons/`](addons/README.md), como cartão de módulo com uma captura de tela de uma TV real; nunca mexe em `launcher/` |
 | Uma ferramenta nova que a maioria dos donos não vai executar, como um gravador de tela ou um analisador de heap dump | Um gist ou o seu próprio repositório, não [`tools/`](../../tools/), com link em [`SHOWCASE.md`](SHOWCASE.md) ou no PR que ela ajuda ([#4531](https://github.com/Gathin23/cleanyourtv/pull/4531), [#4533](https://github.com/Gathin23/cleanyourtv/pull/4533)) |
 | Um launcher inteiro novo, uma reformulação visual pesada, um port para outra plataforma | O seu próprio repositório, mais uma linha em [`SHOWCASE.md`](SHOWCASE.md) (seção 4) |
 
@@ -150,7 +150,7 @@ por TV para apps sem banner, uma tela de configurações para editar o dock pela
 Ideias que não combinam: fileiras de recomendação, feeds de conteúdo, anúncios, telemetria.
 
 Um tema novo vai em `themes/<name>/` com o seu `config.json` e um `screenshot.jpg` obrigatório da tela inicial em uma
-TV real com esse tema; veja [Como adicionar um tema](../../themes/README.md).
+TV real com esse tema; veja [Como adicionar um tema](themes/README.md#como-acrescentar-um-tema).
 
 ## 3. Melhore o prompt e as ferramentas
 
@@ -170,7 +170,7 @@ outro visual e ferramentas em torno do launcher; este repositório mantém um ú
 aponta para todo o resto. As regras para uma linha estão naquela página.
 
 O que fica neste repositório: listas de debloat, correções e recursos pequenos e opcionais (opt-in) para o launcher de
-referência, correções do prompt e mudanças nas ferramentas daqui. Um recurso que pode ser um pequeno app próprio vai em [`addons/`](../../addons/README.md),
+referência, correções do prompt e mudanças nas ferramentas daqui. Um recurso que pode ser um pequeno app próprio vai em [`addons/`](addons/README.md),
 como cartão de módulo. O que vai no showcase: um segundo launcher, uma
 reformulação visual, um port de plataforma, qualquer coisa com seus próprios serviços em segundo plano ou acesso à rede.
 
