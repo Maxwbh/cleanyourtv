@@ -17,6 +17,15 @@ placa (`6A658B`) e string de build `022.008.220`, onde um shim de página inicia
 `pm disable-user` é recusado por completo. Nenhuma das unidades 70A9 tem pasta em `examples/`: os conjuntos
 de debloat abaixo são medições dos proprietários e não passaram pelos testes deste repositório.
 
+**Atualização, 2026-12-28:** esta nota foi escrita para a #1351 antes de o launcher conhecer as categorias do
+Coocaa. Desde o [#4313](https://github.com/Gathin23/cleanyourtv/pull/4313) (incorporado em 2026-11-29, corrigindo a
+#1351), o `HomeKeyService` procura o Início original em `CATEGORY_HOME`, `HOME.CC` e `HOME.CC_MAIN` e acrescenta a
+atividade indicada por `persist.service.homepage.cls` quando `persist.service.homepage.pkg` é o pacote original
+configurado. As duas primeiras camadas descritas abaixo em "Por que o redirecionamento não faz nada" são, portanto,
+tratadas por um build atual; esse PR ainda não tinha uma execução de `logcat -s HomeKeyService` em um aparelho Coocaa,
+então quem tem uma `7S70_A9` com um build atual é quem pode confirmar. A `7S86_A9` falha uma camada abaixo de
+qualquer forma: nenhum serviço de acessibilidade se vincula nela, então o serviço não tem onde rodar.
+
 ## As duas unidades
 
 `7S70_A9`:
@@ -46,6 +55,8 @@ de debloat abaixo são medições dos proprietários e não passaram pelos teste
 | Início original | `com.tianci.movieplatform/com.coocaa.homepage.vast.HomePageActivity` |
 
 ## Por que o redirecionamento não faz nada, em nenhum dos firmwares
+
+Medido em novembro de 2026, antes do #4313; a atualização no início diz o que um build atual faz.
 
 Três camadas, e nenhuma delas registra nada em log:
 

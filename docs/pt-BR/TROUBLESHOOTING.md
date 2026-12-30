@@ -3252,6 +3252,48 @@ consegue confirmar: os arquivos de frequência da Mali e da DRAM em `/sys/device
 foco se move em um quadro e não sobra nada para engasgar. Com as animações ligadas, `glow_snap` (true) remove
 o esmaecer e reacender do brilho, a maior sequência de quadros de tela cheia por toque de tecla nesta TV.
 
+## O sistema para por dois segundos de cada vez, a cada um ou dois minutos, e nada está usando a CPU (Philips, Android TV 11)
+
+**Visto em** uma Philips 65OLED706/12 (`PH1M_EA_9970A`, MediaTek, Android TV 11, `RTT2.211108.001`).
+
+O agendador de tarefas (job scheduler) do firmware põe a thread principal do `system_server` para dormir por dois
+segundos toda vez que um dos temporizadores dele dispara. Em `/system/framework/services.jar`, os dois listeners de
+alarme de `com.android.server.job.controllers.TimeController` chamam `Thread.sleep(2000)`, a menos que as
+configurações globais `network_wol` e `network_wow` sejam ambas 1. Nenhuma das duas estava definida nesta TV. Tudo o
+que precisa dessa thread fica esperando, e um debloat não resolve, porque a tarefa adiada de qualquer app pode armar o
+temporizador.
+
+Duas verificações somente de leitura mostram o problema:
+
+```sh
+tools/tv.py "dumpsys alarm | grep -B1 -E 'job\.(delay|deadline)'"
+tools/tv.py "logcat -d | grep 'Slow dispatch took 20'"
+```
+
+Com a falha, o tempo depois do `+` é de cerca de dois segundos para cada alarme. Aqui, 389 alarmes `job.delay`
+tinham levado 13 min 12 s em cerca de 11 horas. O log traz linhas `Slow dispatch took 200xms main` que citam
+`AlarmManager$ListenerWrapper`.
+
+Definir as duas como 1 pula a espera. Funciona na hora, sem reiniciar:
+
+```sh
+tools/tv.py 'settings put global network_wol 1'
+tools/tv.py 'settings put global network_wow 1'
+```
+
+O temporizador seguinte levou 11 ms. As duas configurações sobreviveram a uma reinicialização e, nas 2 h 24 min
+depois dela, 23 alarmes `job.delay` levaram 325 ms no total. Nos APKs, JARs e bibliotecas deste firmware, só o
+agendador de tarefas lê essas duas configurações globais. O consumo em espera e o despertar pela rede não foram
+medidos. Para desfazer:
+
+```sh
+tools/tv.py 'settings delete global network_wol'
+tools/tv.py 'settings delete global network_wow'
+```
+
+Uma Philips 77OLED820/12 com Google TV 14 não tem nenhuma das duas configurações e não apresenta a falha. Lá, 29
+alarmes `job.delay` levaram 406 ms.
+
 ## O botão Voltar para de responder em sobreposições, ou o controle fica lento, enquanto o serviço de acessibilidade de um launcher de terceiros está vinculado
 
 **Visto em:** uma Philips 55PUS9435/12 (`TPM191E` / `PH9M_EA_5599`, MediaTek MT5887, Android TV 12,

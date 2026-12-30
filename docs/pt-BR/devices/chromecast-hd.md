@@ -4,7 +4,10 @@
 
 Notas sobre a configuração de um dongle Chromecast HD (Android TV 14 / SDK 34) para usar o
 `com.gathin.tvhome` como Início no lugar do launcher (tela inicial) original do Google TV. Este é um
-registro de uma única unidade, não uma lista para aplicar às cegas em qualquer Chromecast HD.
+registro de uma única unidade, não uma lista para aplicar às cegas em qualquer Chromecast HD. A lista de pacotes
+testada para este modelo (`boreal`, Chromecast with Google TV HD) é
+[`examples/google-chromecast-gtv-hd/`](../../../examples/google-chromecast-gtv-hd/debloat.txt), cujo
+cabeçalho registra o comportamento do setupwraith em mais detalhes.
 
 ## Identifique o aparelho
 
@@ -24,20 +27,29 @@ TV_HOST=<tv ip> tools/venv/bin/python -I tools/tv.py \
 
 ## Defina o CleanYourTV como Início
 
-Compile e instale o launcher e depois desative os launchers originais, para que o botão Início
-caia no CleanYourTV:
-
-```sh
-TV_HOST=<tv ip> TV_PORT=<adb port> TV_ADB_BINARY=<path to adb> \
-  ./launcher/build-and-install.sh
-```
+Antes de desativar o `com.google.android.tungsten.setupwraith`, verifique se ele não é o dono da rede Wi-Fi
+salva: o Android apaga as redes salvas de um app quando o app é desativado, e este dongle não tem Ethernet, então
+isso leva junto o Wi-Fi e o ADB. `$ADB` abaixo é `adb -s <tv ip>:<adb port>`:
 
 ```sh
 ADB="adb -s <tv ip>:<adb port>"
-$ADB shell pm disable-user --user 0 com.google.android.apps.tv.launcherx
-$ADB shell pm disable-user --user 0 com.google.android.tvlauncher || true
-$ADB shell pm disable-user --user 0 com.google.android.tungsten.setupwraith
-$ADB shell cmd role add-role-holder --user 0 android.app.role.HOME com.gathin.tvhome
+$ADB shell dumpsys wifi | grep -o 'cname=[^ ]*'
+```
+
+Se o resultado for `com.google.android.tungsten.setupwraith`, a rede foi salva durante o assistente da primeira
+inicialização: esqueça-a em Configurações > Rede e Internet e conecte-se a ela de novo (aí passa a mostrar
+`android.uid.system:1000`). O `tools/disable.sh` pula o setupwraith enquanto ele ainda é dono da rede e avisa;
+`FORCE_SETUPWRAITH=1` ignora essa proteção e perde a rede.
+
+Depois aplique a lista testada e execute o script de instalação. O `tools/disable.sh` desativa o setupwraith, que
+responde à HOME na frente do launcherx, e o próprio `launcher/build-and-install.sh` desativa o
+`com.google.android.apps.tv.launcherx` depois de instalar o launcher, reativando-o se o Início não passar para o
+novo:
+
+```sh
+TV_HOST=<tv ip> tools/disable.sh examples/google-chromecast-gtv-hd/debloat.txt
+TV_HOST=<tv ip> TV_PORT=<adb port> TV_ADB_BINARY=<path to adb> \
+  ./launcher/build-and-install.sh
 ```
 
 Desativar o `com.google.android.tungsten.setupwraith` pode quebrar a transmissão em aparelhos
@@ -51,15 +63,8 @@ $ADB shell input keyevent 3
 $ADB shell cmd package resolve-activity -c android.intent.category.HOME
 ```
 
-Se houver outro launcher de terceiros e você quiser se livrar dele, desative-o para o
-usuário 0 depois de conferir qual é o pacote:
-
-```sh
-$ADB shell pm list packages | grep -i launcher
-$ADB shell pm disable-user --user 0 <other-launcher-package>
-```
-
-Depois confira novamente se o botão Início resolve para `com.gathin.tvhome/.MainActivity`.
+Se for outro launcher que responde à HOME, o script de instalação para e informa qual é: passe-o como
+`STOCK_LAUNCHER=<package>` e o script desativa esse pacote depois da transferência.
 
 ## Lista de verificação
 
@@ -67,8 +72,8 @@ Depois confira novamente se o botão Início resolve para `com.gathin.tvhome/.Ma
 # Home resolves to CleanYourTV
 $ADB shell cmd package resolve-activity -c android.intent.category.HOME
 
-# Stock launchers disabled
-$ADB shell pm list packages | grep -E "gathin|launcherx|setupwraith"
+# Stock launchers are in the disabled list
+$ADB shell pm list packages -d | grep -E "launcherx|setupwraith"
 ```
 
 ## Reversão

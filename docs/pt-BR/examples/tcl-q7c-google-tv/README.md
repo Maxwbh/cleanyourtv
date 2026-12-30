@@ -114,9 +114,9 @@ acessibilidade.
 A sessão de um dono em 2026-10-22, seguindo o [`PROMPT.md`](../../PROMPT.md) no Windows 11 com as ferramentas do
 repositório (upstream `4c55533`, launcher 2.6). O firmware é o mesmo build da Q7C acima (`G08_4K_GB`, `AU02`),
 então o `debloat.txt` daqui é a lista a executar; esta seção registra as diferenças e o que foi diferente nesta
-unidade. Os pacotes foram aplicados em cinco lotes com `tools/disable.sh` e verificados após um reinício, mas **não**
-foram usados no dia a dia por vários dias, então nada foi adicionado a `debloat.txt` além de duas linhas de
-cabeçalho nomeando esta unidade.
+unidade. Os pacotes foram aplicados em cinco lotes com `tools/disable.sh` e verificados após um reinício. O aparelho
+foi verificado de novo em 2026-12-27, depois de dois meses com a lista: veja [Dois meses depois](#dois-meses-depois).
+Nada foi adicionado a `debloat.txt` além das linhas de cabeçalho que nomeiam esta unidade.
 
 ![Launcher de referência na TCL 65Q7D Pro, dock de cinco blocos, papel de parede em rotação (nome da saudação e nome do Wi-Fi desfocados)](../../../../examples/tcl-q7c-google-tv/65q7d-pro-home.png)
 
@@ -254,8 +254,8 @@ Os assistentes foram instalados com `INPUT_KEY_SERVICE=1 HOME_KEY_SERVICE=1`, co
 assistentes vinculados. Este é o sintoma de
 [a nota G09 sobre repetição de teclas](../../devices/tcl-55p71b-g09-key-repeat.md), agora visto em um build G08
 Google TV 14. Só o estado "os dois assistentes ligados" foi tentado. O dono manteve os assistentes, porque o controle
-do próprio soundbar ainda sobe o volume continuamente. Quem não tem soundbar pode preferir `"key_filter": false` ou
-nenhum assistente, e abrir mão dos botões de engrenagem e YouTube.
+do próprio soundbar ainda sobe o volume continuamente. Com o launcher 3.8 e `volume_pauses_filter`, a troca
+desaparece nesta unidade: veja [Dois meses depois](#dois-meses-depois).
 
 ### Config do launcher usada
 
@@ -302,14 +302,41 @@ USB e reiniciou. Depois disso:
   16794 e 45011 aceitam uma conexão TCP, mas `adb connect` nelas ficou `offline`, então não são ADB. As duas já
   estavam abertas enquanto a depuração estava ligada.
 
+### Dois meses depois
+
+Verificado em 2026-12-27, com o mesmo firmware (`UTT2.250416.001 AU02`) e o mesmo patch de segurança.
+
+**O que voltou.** Dos 33 pacotes desativados em outubro, 29 continuavam desativados. Três tinham sido atualizados pelo
+`com.tcl.ttvs` (`installerPackageName=com.tcl.ttvs` em `dumpsys package`) e estavam ativados de novo, como o
+`com.tcl.channelplus` na unidade [mais abaixo](#uma-atualização-de-app-reativou-o-comtclchannelplus):
+
+| Pacote | Atualizado em | Versão |
+|---|---|---|
+| `com.tcl.channelplus` | 2026-10-28 | `3.10.00_9178bda_260922` |
+| `com.tcl.messagebox` | 2026-11-30 | `4.14.03` |
+| `com.tcl.waterfall.overseas` | 2026-12-01 | `7.5.2.13.11232.cd1c54e` |
+
+O quarto, `com.tcl.ui_mediaCenter`, o dono tinha reativado para reproduzir mídia, e ele continua ativado. Os três
+foram desativados de novo com `pm disable-user --user 0`. O `com.tcl.ttvs` foi deixado como estava, então espere que
+eles voltem depois de uma próxima atualização: compare `pm list packages -d` com a sua lista de vez em quando.
+
+**Volume e botões juntos.** O launcher passou da 2.7 para a 3.8 (upstream `eb7624ec`, mais uma opção local de F1,
+sem relação), instalado por cima do antigo, e o tema ganhou `"volume_pauses_filter": true`. Os dois assistentes
+continuaram ligados. Ao pedir que tocasse em Volume + uma vez e depois o segurasse no controle da TCL, o dono relatou
+que o volume sobe continuamente, e que os botões Input, YouTube e engrenagem continuam todos funcionando.
+
+**Quick Panel.** A biblioteca de apps lista o `com.tcl.suspension` como "Quick Panel". É o pacote que o cabeçalho
+mantém por causa do menu de entradas, então não o desative por causa do nome.
+
 ### Limites do teste
 
-- Um aparelho, um firmware, uma sessão e um reinício. Nada aqui foi usado no dia a dia por vários dias.
+- Um aparelho, um firmware. Outubro teve uma sessão e um reinício; dezembro, mais uma sessão, sem reinício.
 - Entradas HDMI, o sintonizador, a busca de canais, o AirPlay, os botões Netflix/Prime/de app e o botão do microfone
   não foram testados depois da lista. A TV ao vivo e o YouTube foram abertos, não assistidos por muito tempo.
 - Espera/despertar, um boot a frio da tomada e uma atualização de firmware não foram testados.
 - A repetição de volume foi medida somente com os dois assistentes vinculados. Sem bissecção, e sem execução com
-  `key_filter` false.
+  `key_filter` false. Com
+  `volume_pauses_filter`, um toque longo sem um toque curto antes não foi medido separadamente.
 
 ## Terceira unidade: 55Q6C (Vietnã, Wi-Fi)
 

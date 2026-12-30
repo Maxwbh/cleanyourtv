@@ -38,9 +38,12 @@ ele, de modo que todo computador cria a mesma imagem e um download interrompido 
 
 O AAPT2 para Linux que o plugin Android do Gradle baixa é compilado apenas para x86-64, então os dois scripts criam e
 executam a imagem como `linux/amd64`, seja qual for o computador; o Docker Desktop a executa com o Rosetta (ative "Use
-Rosetta for x86_64/amd64 emulation" nas configurações dele) ou com o QEMU, e o Colima precisa de
+Rosetta for x86_64/amd64 emulation" nas configurações dele) ou com o QEMU, e o Colima a executa com o Rosetta quando é iniciado com
 `colima start --vm-type vz --vz-rosetta`. Em um Mac da série M, a primeira compilação levou cerca de 7 minutos e
-as seguintes bem menos de um minuto ([#2941](https://github.com/Gathin23/cleanyourtv/issues/2941)). Antes disso, uma
+as seguintes bem menos de um minuto ([#2941](https://github.com/Gathin23/cleanyourtv/issues/2941)). O Rosetta é o
+caminho rápido, não um requisito: sem ele, um simples `colima start --vm-type vz` ainda funciona, com a imagem amd64
+sob a emulação do QEMU que o Colima configura por padrão: a imagem levou cerca de 2,5 minutos e o primeiro
+`assembleRelease`, 25 minutos e 17 s ([#5346](https://github.com/Gathin23/cleanyourtv/issues/5346)). Antes disso, uma
 imagem arm64 parava em `:app:mergeReleaseResources` com `AAPT2 aapt2-8.5.2-11315950-linux Daemon #0: Daemon
 startup failed` ou `rosetta error: failed to open elf at /lib64/ld-linux-x86-64.so.2`. Se uma cópia mais antiga do
 script deixou essa imagem arm64 para trás, remova-a uma vez para que a próxima execução crie a certa:

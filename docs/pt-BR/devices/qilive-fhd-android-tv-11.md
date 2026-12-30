@@ -4,8 +4,10 @@
 
 Relato observado pelo dono em 14 de novembro de 2026 em uma Qilive FHD Android TV. O CleanYourTV 3.5
 foi instalado e usado neste aparelho. A mudança de pacote e a transferência do launcher foram verificadas
-na mesma sessão e após reiniciar. Isto **não** é uma lista de debloat testada por vários dias;
-ainda não há lista em `examples/` para esta unidade.
+na mesma sessão e após reiniciar. Na época deste relato, não havia uma lista testada por vários dias.
+Em 28 de dezembro de 2026, o dono relatou 44 dias de uso normal; uma nova verificação por ADB, somente de leitura,
+confirmou o Anoki ainda desativado, o mesmo firmware e o mesmo CleanYourTV 3.5, e o HomeKeyService ativado e vinculado.
+Veja a [lista testada e o acompanhamento](../examples/qilive-fhd-android-tv-11/README.md).
 
 ## Identidade do aparelho verificada
 
@@ -30,8 +32,8 @@ seguro desativá-lo. O launcher original desta unidade foi mantido ativado.
 
 `tv.anoki.acr.controller` (reconhecimento automático de conteúdo da Anoki) foi desativado para o usuário 0
 com o fluxo reversível de desativação do projeto. O estado ativado original foi registrado
-para restauração. A mudança foi verificada nesta sessão e após reiniciar; ela não foi
-observada pelos vários dias que o `CONTRIBUTING.md` exige para uma lista em `examples/`.
+para restauração. A mudança foi verificada nesta sessão e após reiniciar; o relato inicial
+cobriu apenas a sessão de instalação.
 O primeiro lote rascunhado localmente também citava uma configuração de instalação automática de parceiro e
 o feedback do Google, mas esse rascunho não é uma lista pública testada.
 

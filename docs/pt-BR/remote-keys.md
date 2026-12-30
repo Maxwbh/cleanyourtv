@@ -4,7 +4,7 @@
 
 Quando você desativa o launcher original em uma Android TV ou Google TV, os botões dedicados do controle (YouTube, Prime Video, Google Play, Disney+, engrenagem/Configurações, TV ao vivo, Input etc.) muitas vezes param de responder, porque o firmware os encaminha para o launcher original.
 
-O CleanYourTV restaura esses botões com assistentes de acessibilidade opcionais (`HomeKeyService` e `InputKeyService`) e as configurações `app_keys` / `settings_key_keycodes` / `settings_key_scancodes` em `launcher/app/src/main/res/values/config.xml` ou no `config.json` de um tema.
+O CleanYourTV restaura esses botões com assistentes de acessibilidade opcionais (`HomeKeyService` e `InputKeyService`) e as configurações `app_keys` / `settings_key_keycodes` / `settings_key_scancodes` em `launcher/app/src/main/res/values/config.xml`. O `config.json` de um tema também pode trazer `app_keys` e `settings_key_keycodes`; `settings_key_scancodes`, não, porque o `Config.java` lê esse array somente do `config.xml`, então um tema que o defina é ignorado sem nenhum aviso.
 
 ## 1. Verifique quais botões o firmware trata
 
@@ -59,7 +59,7 @@ Adicione entradas a `launcher/app/src/main/res/values/config.xml` (ou ao `config
 Dicas:
 
 - Prefira **`scan:<scancode>:<target>`** quando vários botões compartilham um mesmo keycode do Android (comum em controles Sony BRAVIA, Hisense/Toshiba e TCL). Entradas por scancode têm prioridade sobre entradas por keycode.
-- Os destinos aceitos incluem um nome de pacote, `package/.Activity`, `input:<input id>`, `guide:<package>`, `action:<intent action>` ou palavras de ação embutidas (`back`, `home`, `recents`, `mute`, `sleep`, `screensaver`, `settings`, `wifi`, `library`, `ignore`, `notifications`).
+- Os destinos aceitos incluem um nome de pacote, `package/.Activity`, `input:<input id>`, `guide:<package>`, `action:<intent action>`, a palavra `inputs` (abre o menu Inputs, para um botão de fonte cuja tecla o Android não mapeia, por exemplo `scan:365:inputs`) ou palavras de ação embutidas (`back`, `home`, `recents`, `mute`, `sleep`, `screensaver`, `settings`, `wifi`, `library`, `ignore`, `notifications`).
 - Use o prefixo `hold:` para um toque longo (500 ms) ou `front:` para o que um toque faz enquanto aquele aplicativo já está em primeiro plano (`HOME_KEY_SERVICE=1`).
 
 ## 4. Escolha o serviço assistente certo (e mantenha a repetição do volume)
@@ -70,7 +70,7 @@ Reinstale com o assistente de que você precisa:
 TV_HOST=<tv ip> HOME_KEY_SERVICE=1 launcher/build-and-install.sh
 ```
 
-- **`HOME_KEY_SERVICE=1`**: trata `app_keys`, `settings_key_keycodes`, `settings_key_scancodes`, `KEYCODE_ALL_APPS` e entradas `front:` / `hold:`.
+- **`HOME_KEY_SERVICE=1`**: trata `app_keys`, `settings_key_keycodes`, `settings_key_scancodes`, `KEYCODE_SETTINGS` (sempre, com ou sem essas listas), `KEYCODE_ALL_APPS` e entradas `front:` / `hold:`.
 - **`INPUT_KEY_SERVICE=1`**: trata também `KEYCODE_TV`, `KEYCODE_TV_INPUT` e `input_key_keycodes`.
 - **Contrapartida na repetição do volume**: em alguns firmwares de Android TV / Google TV, ativar um assistente de teclas por acessibilidade faz com que manter Volume +/− pressionado deixe de repetir (avança um passo por toque). Em algumas placas (por exemplo, Hisense/Toshiba `songshan` com Android 11), vincular **somente o `HomeKeyService`** pode tratar `app_keys` sem ativar o `InputKeyService` — sempre teste o Volume + mantido pressionado no controle real. Veja [TROUBLESHOOTING.md](TROUBLESHOOTING.md) para notas específicas de cada placa.
 

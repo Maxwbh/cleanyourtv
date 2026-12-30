@@ -23,3 +23,8 @@ cd addons/scoreboard && ./gradlew assembleRelease
 adb install -r app/build/outputs/apk/release/app-release.apk
 adb shell appops set com.poppy.scoreboard GET_USAGE_STATS allow
 ```
+
+## Testado em
+
+Um TiVo Stream 4K (Android TV 12), o aparelho que a [tabela de complementos](../README.md) indica para este e a
+TV em que a captura de tela dele foi feita.

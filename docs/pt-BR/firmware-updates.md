@@ -78,7 +78,11 @@ porque só o registro da primeira execução guarda o estado de antes da limpeza
 primeiro acrescenta a ele o que uma segunda execução de `tools/disable.sh` acrescentaria (nomes que a lista ganhou e
 um pacote que não estava instalado antes e agora está instalado e ativado), para que `tools/restore.sh` ainda
 devolva a TV ao estado original depois. A tela Início é corrigida primeiro; se não sobrar nenhum launcher para assumi-la,
-`--fix` não altera nada e avisa.
+`--fix` não altera nada e avisa. Ele também avisa quando o launcher que espera ter como tela Início está instalado
+mas não responde a nenhuma activity HOME, que é como um launcher desativado aparece: passar a tela Início para
+qualquer outro launcher que ainda responda só faria a próxima verificação relatar a mesma divergência, então `--fix`
+mostra o pacote a reativar (`pm enable --user 0 com.gathin.tvhome`) ou indica o `launcher/build-and-install.sh`,
+e não desativa nada.
 
 Ele faz as mesmas verificações de segurança que `tools/disable.sh` antes de desativar qualquer coisa, já que uma
 atualização é o momento em que elas voltam a importar: mantém o setupwraith ativado enquanto a rede Wi-Fi salva

@@ -100,7 +100,7 @@ o que mais já estiver na lista (小T, `com.tcl.walleve`, se você não o desati
 
 ```
 adb shell settings put secure enabled_accessibility_services \
-  '<existing>:com.gathin.tvhome/com.gathin.tvhome.HomeKeyService'
+ '<existing>:com.gathin.tvhome/com.gathin.tvhome.HomeKeyService'
 adb shell settings put secure accessibility_enabled 1
 ```
 
@@ -119,8 +119,102 @@ controle continua sendo tratada pelo firmware e não precisa da pílula.
 
 ## O que o debloat não remove
 
-O anúncio de boot é um arquivo que o firmware reproduz de `/data/system/ad/bootvideo/` antes
-de qualquer app rodar. Desativar `com.tcl.bootadservice` para esse serviço; o shell não consegue apagar o
-arquivo. A proteção de tela artística (`com.tcl.appreciate.art`) é o dream original e traz uma oferta de
+A proteção de tela artística (`com.tcl.appreciate.art`) é o dream original e traz uma oferta de
 assinatura. Aponte `screensaver_components` para `com.android.dreams.basic/.Colors`, ou para o
 dream de relógio deste launcher, depois que o pacote de arte for desativado.
+
+## Vídeos de anúncio em cache no boot e no despertar da espera STR (removendo os arquivos locais)
+
+Mesmo com o `com.tcl.bootadservice` desativado, em alguns builds e em aparelhos já usados o código nativo ainda
+reproduz vídeos de anúncio em cache direto de `/data/system/ad`, antes de qualquer app rodar:
+
+- Boot a frio: o `bootanim` (`/system/bin/bootanimation`) lê `/data/system/ad/bootvideo/bootvideo.ts`.
+- Despertar da espera normal (STR): o `strbootvideo` (`/system/bin/bootanimation -s screenOn`) lê
+  `/data/system/ad/strbootvideo/bootvideo.ts` (um serviço `oneshot` separado, declarado em
+  `/system/etc/init/bootanim.rc`).
+
+O `TclPowerManagerService` (em `/system/framework/tcl-service.jar`) faz verificações antes de acordar o
+`strbootvideo`: se o último motivo de suspensão for `99` (modo sem tela / alto-falante inteligente, `standbymode=2`),
+ele retorna logo, com `Not start strbootvideo, cause SCREENLESS_MODE` no logcat; caso contrário, se não houver
+`/data/system/ad/strbootvideo/bootvideo.ts`, retorna com
+`Not start strbootvideo, cause strFile not exist.`; só quando o arquivo existe ele inicia o
+`strbootvideo` (`ctl.start`). Portanto, o `pm disable-user` no `com.tcl.bootadservice` continua necessário para
+impedir novos downloads, **mas apagar os arquivos em cache no disco remove o restante do anúncio**.
+
+O usuário shell não consegue dar `rm` dentro de `/data/system/ad` (SELinux `ad_data_file`) e o `setprop ctl.stop` é
+negado. No entanto, o `com.tcl.bootadservice` (versão testada `5.8.001`) tem um **caminho próprio de exclusão
+offline** que apaga essas pastas com a identidade de plataforma `system` (uid 1000) dele. Sem root,
+sem `pm uninstall`, sem editar a partição do sistema, e reversível (um `pm enable com.tcl.bootadservice` com a TV
+online o deixa buscar anúncios de novo). Testado no build `RQ3A.210705.001.2024112300` (2026-12-27):
+
+Como o caminho oficial funciona (verificado no bytecode do APK):
+- O `MessageBoxReceiver` dele (ação `com.tcl.bootadservice.msgReceiver`) lê `adMsgType` da string JSON no extra
+  `msgData`: `1` = anúncio de boot a frio (`startUpType` `"冷开机"`), `2` = anúncio STR
+  (`"STR开机"`). É preciso passar tanto o extra inteiro quanto um JSON `msgData` não vazio; do contrário, a leitura
+  do JSON cai em um ramo que não apaga nada.
+- O `AdService` chama `Utils.isNetworkAvailable()` (o `NetworkInfo.isConnected()` do Android), então a exclusão
+  só roda **offline, com o Wi-Fi desligado e sem rota padrão** — mudar só o DNS privado não basta
+  (o Wi-Fi continua "conectado" e ele baixa em vez de apagar). Cada rodada espera o `total_duration` do `ad.json`
+  (30 s se não houver) antes que o Handler `what=111` execute `Utils.deleteStrBootVideo` / `deleteBootVideo`
+  no processo `:bootad_tclpersis`. Reserve ~45 s por rodada.
+- O `isLoadStart` dentro do `AdService` pula execuções sobrepostas: rode `am force-stop` antes de cada disparo.
+- Depois do `deleteAdDelayed`, o pacote precisa ser desativado de novo (`pm disable-user`) **antes** de o Wi-Fi ser
+  religado, ou a reconexão à rede pode disparar um novo download.
+
+Como desligar o Wi-Fi derruba o ADB de rede na porta 5555, envie o script abaixo para a TV e execute-o
+localmente em segundo plano com `nohup` (cerca de 2 minutos do início ao fim; o Wi-Fi volta sozinho):
+
+```sh
+#!/system/bin/sh
+# Save as bootad_clean.sh on a computer, then push and run on the TV:
+#   adb -s <tv ip>:5555 push bootad_clean.sh /data/local/tmp/bootad_clean.sh
+#   adb -s <tv ip>:5555 shell "chmod 755 /data/local/tmp/bootad_clean.sh; nohup sh /data/local/tmp/bootad_clean.sh >/dev/null 2>&1 &"
+# Local log on TV: /data/local/tmp/bootad_clean.log
+OUT=/data/local/tmp/bootad_clean.log
+exec >> "$OUT" 2>&1
+WIFI_ORIG=$(settings get global wifi_on)
+cleanup() {
+  pm disable-user --user 0 com.tcl.bootadservice
+  am force-stop com.tcl.bootadservice
+  svc wifi enable
+  settings put global wifi_on "${WIFI_ORIG:-1}"
+}
+trap cleanup EXIT
+
+svc wifi disable
+settings put global wifi_on 0
+sleep 4
+for i in 1 2 3 4 5; do
+  ip route | grep -q default || break
+  svc wifi disable
+  sleep 3
+done
+if ip route | grep -q default; then
+  echo "ABORT: still online" ; exit 1
+fi
+
+for N in 2 1; do
+  pm enable com.tcl.bootadservice
+  sleep 1
+  am force-stop com.tcl.bootadservice
+  sleep 2
+  am broadcast -a com.tcl.bootadservice.msgReceiver \
+    -n com.tcl.bootadservice/.MessageBoxReceiver \
+    --ei adMsgType "$N" --es msgData "{\"adMsgType\":$N}"
+  sleep 45
+done
+```
+
+Depois que o Wi-Fi voltar (confira que `adb shell pm list packages -d` ainda lista
+`package:com.tcl.bootadservice`):
+- **Verifique o despertar STR na espera normal (`standbymode=0`), não no modo alto-falante inteligente**: acordar do
+  modo sem tela (`standbymode=2`) pula o vídeo antes de verificar os arquivos (`cause SCREENLESS_MODE`)
+  e não prova nada sobre a exclusão. Depois de uma suspensão e um despertar STR normais, o logcat mostra
+  `TclPowerManagerService: Not start strbootvideo, cause strFile not exist.` e, logo em seguida,
+  `STR_RESUME_COMPLETED`, sem nenhum `Start strbootvideo` e sem anúncio na tela. (Em um aparelho com um script de
+  guarda do modo de energia que regrava `standbymode` como `2` enquanto a tela está ligada, pause esse guarda durante
+  o teste.)
+- **Boot a frio (`adMsgType=1`)**: passou pelo mesmo caminho oficial de exclusão no
+  `RQ3A.210705.001.2024112300`; uma verificação completa de boot a frio, tirando da tomada, ainda não foi feita neste
+  aparelho (o tempo de atividade do kernel não tinha sido zerado durante a sessão).
+- Depois de concluir e verificar, mantenha o ADB de rede desligado, a menos que ainda precise dele.

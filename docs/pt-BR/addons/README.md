@@ -60,6 +60,8 @@ deixar o núcleo maior nem mudar o comportamento dele. Você só instala um comp
 | [Jain Panchang](jain-panchang/README.md) | Panchang jainista Digambar offline, em hindi: uma grade do mês com o udaya tithi e a forma da Lua de cada dia, Ashtami, Chaturdashi, festivais e os kalyanaks de todos os 24 Tirthankaras em açafrão, e, do dia escolhido, o fim do tithi, o nakshatra, o nascer do sol e os próximos dias de parv, para a cidade que você escolher | [@saranshj4](https://github.com/saranshj4) | Hisense HiSmartTV A4 (firmware Vu), Android TV 9 | Nenhuma | <img src="../../../addons/jain-panchang/screenshot.jpg" width="240" alt="Jain Panchang em uma TV"> |
 | [Preview rows](preview-rows/README.md) | As fileiras dos canais de pré-visualização dos apps (`TvContract.PreviewPrograms`) como cartões estáticos; OK abre o item, e vídeos nunca são reproduzidos automaticamente | [@jain05vaibhav](https://github.com/jain05vaibhav) | Xiaomi Mi TV 4A (MiTV-MOOQ1), Android TV 10; Xiaomi Mi Box 4 (MIBOX4), Android TV 9 | `READ_TV_LISTINGS` (durante o uso ou com `pm grant`) | <img src="../../../addons/preview-rows/screenshot.jpg" width="240" alt="Preview rows em uma TV"> |
 | [Fireplace](fireplace/README.md) | Fogo a lenha em uma lareira de tijolos que ocupa a tela toda em pixel art, como proteção de tela e cartão: uma fornalha 3D em ray casting com sete toras, três camadas de chamas iluminadas pelo fogo, brasas acesas e faíscas flutuando, com um brilho quente nas bordas da tela para o Ambilight; desenhada na TV, sem rede | [@mparuszewski](https://github.com/mparuszewski) | Philips 50PUS8804 (Android TV 12) | Nenhuma | <img src="../../../addons/fireplace/screenshot.jpg" width="240" alt="Fireplace em uma TV"> |
+| [Continue watching](continue-watching/README.md) | Os títulos em andamento do Watch Next do Android TV, em lista: o banner ou ícone do app, o título e o app, e OK retoma o item no app dele; as entradas concluídas e antigas ficam de fora | [@kanishk-sachdeva](https://github.com/kanishk-sachdeva) | TCL 55QM51L (Google TV 14) | `READ_TV_LISTINGS` | <img src="../../../addons/continue-watching/screenshot.jpg" width="240" alt="Continue watching em uma TV"> |
+| [Sound Check](sound-check/README.md) | O som está atrasado, e a esquerda e a direita estão do lado certo? Gotas de luz caem em água parada à noite e soam como sinos; você move o sino com as setas até ele soar no momento em que a gota toca a água, ou diz de que lado ouviu, e recebe a resposta em palavras simples; desenhado e reproduzido na TV, sem rede e sem microfone | [@Betelheize](https://github.com/Betelheize) | Sony XR-65X90K, Google TV 12 | Nenhuma | <img src="../../../addons/sound-check/screenshot.jpg" width="240" alt="Sound Check em uma TV"> |
 
 Um widget, um bloco de informações, um cartão de armazenamento ou de casa inteligente: se puder existir como um
 pequeno app próprio, pode morar aqui. Veja as regras abaixo.
@@ -136,7 +138,7 @@ lista de acessibilidade (`sleep-timer`).
 TV_HOST=<tv ip> addons/tatami/install.sh --uninstall
 TV_HOST=<tv ip> tools/venv/bin/python -I tools/manage.py remove weather
 ```
-O `tv-static`, o `wake-app` e o `startup-branding` também aceitam `--uninstall`; o deles é esse mesmo `pm uninstall`.
+O `tv-static`, o `wake-app`, o `startup-branding` e o `sound-check` também aceitam `--uninstall`; o deles é esse mesmo `pm uninstall`.
 
 ## Regras
 

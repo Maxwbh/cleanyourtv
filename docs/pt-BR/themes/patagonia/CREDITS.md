@@ -7,7 +7,7 @@ quando o original traz outro perfil de cor, recortadas em 16:9 (a caixa está no
 escurecidas na direção da parte de baixo, no canto superior esquerdo e um pouco sob os botões do canto superior direito
 para que a dock, o relógio e os botões continuem legíveis, e salvas de novo como JPEG sem o EXIF nem outros metadados do
 original. As adaptações das imagens CC BY-SA continuam sob CC BY-SA. O `wallpapers/captions.txt` guarda o lugar e o
-crédito de cada imagem, que o tema mostra embaixo dos botões (`wallpaper_captions`).
+crédito de cada imagem; o tema deixa `wallpaper_captions` desligado, então nada é escrito embaixo dos botões.
 
 - `01-paine-sunrise.jpg`: "Sunrise at the End of the Earth (15628242938).jpg", de Christopher Michel, CC BY 2.0
   https://commons.wikimedia.org/wiki/File:Sunrise_at_the_End_of_the_Earth_(15628242938).jpg

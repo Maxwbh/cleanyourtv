@@ -160,7 +160,10 @@ tools/tv.py 'settings put secure screensaver_components com.gathin.tvhome/.Clock
 ## Teclas do controle
 
 - Um serviço de acessibilidade opcional mantém o botão **Input** do controle funcionando no Google TV
-  (`INPUT_KEY_SERVICE=1` na instalação).
+  (`INPUT_KEY_SERVICE=1` na instalação). O instalador o procura como o componente completo sob o application id
+  que está instalando (`<id>/.InputKeyService` ou `<id>/com.gathin.tvhome.InputKeyService`), de modo que uma entrada
+  que outra cópia deixou em `enabled_accessibility_services` (um build com outro application id) não conta como o
+  assistente deste build já ativado: o componente do pacote solicitado é acrescentado ao lado dela.
 - Ele pode trazer de volta outros botões a que só o launcher original respondia, como o botão **YouTube**
   (`app_keys` e `input_key_keycodes`, em config.xml ou em um tema; `HOME_KEY_SERVICE=1` também lê `app_keys`).
 - Um prefixo `hold:` em uma entrada de `app_keys` dá àquele botão um segundo aplicativo: um toque normal abre o
@@ -181,6 +184,35 @@ tools/tv.py 'settings put secure screensaver_components com.gathin.tvhome/.Clock
   sobre a tela inicial ou qualquer aplicativo: configurações da TV, Imagem, Rede, Apps e Configurações do launcher.
 
 O formato completo de `app_keys` está na [tabela de chaves de `themes/README.md`](themes/README.md#chaves), e o passo a passo de captura e configuração está no [Guia de teclas do controle](remote-keys.md).
+
+### Um atalho para a luz de fundo e o brilho da própria TV
+
+Em algumas TVs, a ação de intent `android.settings.DISPLAY_SETTINGS` abre o painel de imagem, com luz de fundo e
+brilho. Veja o que a sua faz com ela:
+
+```sh
+TV_HOST=<tv ip> tools/tv.py 'am start -a android.settings.DISPLAY_SETTINGS'
+```
+
+Se o painel de imagem abrir, há três maneiras de deixá-lo à mão:
+
+- **O painel de configurações rápidas**: a linha Tela (Display) dele inicia essa ação. `settings_key_panel` abre o
+  painel pela engrenagem do controle, e `settings_button_panel`, pelo botão Configurações da tela inicial.
+- **Um botão sobrando no controle**: `action:android.settings.DISPLAY_SETTINGS` em `app_keys`, como acima.
+- **Um bloco na tela inicial**: um app muito pequeno seu, sem permissões. A única activity dele tem a categoria
+  `LEANBACK_LAUNCHER` e o tema `@android:style/Theme.NoDisplay`, o app tem um `android:banner` para o bloco, e o
+  `onCreate` é:
+
+  ```java
+  super.onCreate(state);
+  startActivity(new Intent(Settings.ACTION_DISPLAY_SETTINGS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
+  finish();
+  ```
+
+O bloco foi testado em uma CHIMEI 4K Smart TV (KTC `elliniko`, Google TV 14, `UKN4.250714.142`): OK abre o painel
+sobre a tela inicial e Voltar retorna a ela. As outras duas maneiras não foram testadas nesse aparelho. A ação varia
+conforme o firmware: em algumas TVs Xiaomi ela abre uma tela vazia. Para escurecer abaixo do mínimo da própria TV, ou
+em horários programados, use o [complemento Brightness](addons/brightness/README.md).
 
 ## Navegação e imagens
 
