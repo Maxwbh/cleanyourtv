@@ -27,7 +27,7 @@ Não é necessário root, reinstalar o firmware ou utilizar um cabo USB. Os apli
 
 Esta página apresenta os principais recursos e como utilizá-los. Cada modelo de TV, região e versão de firmware possui sua própria lista de aplicativos e limitações. Por isso, verifique primeiro as informações específicas da sua TV.
 
-Os guias traduzidos estão reunidos em [docs/pt-BR](README.pt-BR.md). Em caso de divergência, prevalece o [README em inglês](README.md). As observações específicas de cada modelo estão disponíveis na [lista de TVs compatíveis](examples/README.md).
+Os guias traduzidos estão reunidos em [docs/pt-BR](docs/pt-BR/README.md). Em caso de divergência, prevalece o [README em inglês](README.md). As observações específicas de cada modelo estão disponíveis na [lista de TVs compatíveis](examples/README.md).
 
 > [!WARNING]
 > **Sua TV é Samsung, LG, Roku ou de outra marca que não utiliza Android?**
@@ -91,7 +91,7 @@ ou em um [plano da Anthropic](https://claude.com/pricing)), [Codex](https://gith
 | Onde | O que fazer |
 |---|---|
 | **1. Na TV** | Configurações → Preferências do dispositivo → Sobre → pressione OK sete vezes em **Build** → volte → Opções do desenvolvedor → ative **Depuração USB**. Se houver uma opção de Depuração de rede ou ADB, ative-a também. Mantenha a TV ligada. |
-| **2. No computador** | Clone o repositório e abra essa pasta no seu assistente (`git clone https://github.com/Gathin23/cleanyourtv`). Em seguida, cole o [`docs/pt-BR/PROMPT.md`](PROMPT.md) e informe o modelo da sua TV. |
+| **2. No computador** | Clone o repositório e abra essa pasta no seu assistente (`git clone https://github.com/Gathin23/cleanyourtv`). Em seguida, cole o [`docs/pt-BR/PROMPT.md`](docs/pt-BR/PROMPT.md) e informe o modelo da sua TV. |
 | **3. Acompanhe o processo** | Aceite a solicitação "Permitir depuração USB?" na TV e responda ao checklist: quais aplicativos você usa, o tamanho do dock e a ordem dos aplicativos, se deseja manter o assistente de voz, o Chromecast e as atualizações. |
 
 Clonar o repositório é importante: assim, o assistente reutiliza os scripts `tools/disable.sh` e
@@ -139,7 +139,7 @@ Qualquer TV que execute **Android TV** ou **Google TV**.
 | **Android TV, Google TV** | A remoção dos aplicativos desnecessários e o launcher. |
 | **Fire TV** | A parte de remoção dos aplicativos, pois o Fire OS não permite definir um launcher de terceiros como tela inicial. Num Fire TV Stick 4K (AFTKM, Fire OS 8), o launcher ainda roda por cima da tela inicial da Amazon com `stock_home_redirect`: veja [a lista dele](examples/amazon-fire-tv-stick-4k-2023/debloat.txt). E, na Fire TV Box de 2015 (Fire OS 5), nem isso funciona: todas as operações `pm` são recusadas. |
 | **Alguns modelos TCL vendidos na China** | Não permitem instalar nenhum launcher; as listas desses modelos informam isso no cabeçalho. |
-| **Samsung (Tizen), LG (webOS), Roku, Vizio, Hisense VIDAA** | Não são compatíveis (não oferecem ADB). Em vez disso, desative o rastreamento: [cleanyour.tv/not-android](https://cleanyour.tv/not-android). Consulte [docs/pt-BR/SHOWCASE.md](SHOWCASE.md) para ver quatro ports para webOS e [docs/pt-BR/devices/samsung-tizen.md](docs/devices/samsung-tizen.md) para saber o que uma TV Samsung de 2021 responde pelo Wi-Fi (sem ADB e, portanto, sem `pm disable-user`) caso esteja considerando um port para Tizen. |
+| **Samsung (Tizen), LG (webOS), Roku, Vizio, Hisense VIDAA** | Não são compatíveis (não oferecem ADB). Em vez disso, desative o rastreamento: [cleanyour.tv/not-android](https://cleanyour.tv/not-android). Consulte [docs/pt-BR/SHOWCASE.md](docs/pt-BR/SHOWCASE.md#outras-plataformas-fire-tv-e-lg-webos) para ver quatro ports para webOS e [docs/pt-BR/devices/samsung-tizen.md](docs/devices/samsung-tizen.md) para saber o que uma TV Samsung de 2021 responde pelo Wi-Fi (sem ADB e, portanto, sem `pm disable-user`) caso esteja considerando um port para Tizen. |
 
 Listas testadas e enviadas por colaboradores, com uma pasta por modelo em [`examples/`](examples/). As marcas
 com mais listas, cada uma com um link para seus modelos no site:
@@ -149,7 +149,7 @@ com mais listas, cada uma com um link para seus modelos no site:
 
 Sua TV não está na lista? O prompt identifica os aplicativos desnecessários por conta própria. Depois, adicione
 sua lista para que a próxima pessoa com o mesmo modelo não precise repetir esse trabalho:
-[docs/pt-BR/CONTRIBUTING.md](CONTRIBUTING.md).
+[docs/pt-BR/CONTRIBUTING.md](docs/pt-BR/CONTRIBUTING.md).
 
 ## Fazendo manualmente
 
@@ -167,7 +167,7 @@ o Google TV Streamer), faça o pareamento uma vez usando o `adb` padrão. Depois
 `adb tcpip 5555` para abrir a porta — o que normalmente dura apenas até a TV reiniciar — ou mantê-la fechada:
 configure `TV_ADB_BINARY` para apontar para esse mesmo `adb` e `TV_HOST` para a porta exibida na tela de
 Depuração sem fio. Assim, as ferramentas acessam a TV pela conexão pareada, sem que nada fique escutando
-na porta 5555 ([docs/pt-BR/tools/native-adb.md](tools/native-adb.md)). O guia de [solução de problemas](docs/TROUBLESHOOTING.md)
+na porta 5555 ([docs/pt-BR/tools/native-adb.md](docs/pt-BR/tools/native-adb.md)). O guia de [solução de problemas](docs/pt-BR/TROUBLESHOOTING.md#conexão)
 explica as duas opções e as etapas de pareamento.
 
 ```bash
@@ -185,10 +185,10 @@ tools/theme.sh themes/aurora                                 # aplica um tema; -
 
 | Ferramenta | O que faz |
 |---|---|
-| [`tools/tv.py`](tools/tv.py) | Cliente ADB implementado inteiramente em Python: shell, execução em lote, envio e recebimento de arquivos, reinicialização e capturas de tela, com a opção de pressionar teclas do controle remoto antes. Funciona mesmo quando o binário `adb` padrão está bloqueado. Oferece também um [backend Google ADB com pareamento](tools/native-adb.md), opcional, para Depuração sem fio criptografada. |
-| [`tools/docker-build.sh`](tools/docker-build.sh) | Compila o launcher ou um complemento dentro do Docker (JDK 17, Android SDK 34), sem exigir outras ferramentas neste computador além do Docker. Instale o resultado usando `SKIP_BUILD=1`. [Guia](tools/docker-build.md). |
+| [`tools/tv.py`](tools/tv.py) | Cliente ADB implementado inteiramente em Python: shell, execução em lote, envio e recebimento de arquivos, reinicialização e capturas de tela, com a opção de pressionar teclas do controle remoto antes. Funciona mesmo quando o binário `adb` padrão está bloqueado. Oferece também um [backend Google ADB com pareamento](docs/pt-BR/tools/native-adb.md), opcional, para Depuração sem fio criptografada. |
+| [`tools/docker-build.sh`](tools/docker-build.sh) | Compila o launcher ou um complemento dentro do Docker (JDK 17, Android SDK 34), sem exigir outras ferramentas neste computador além do Docker. Instale o resultado usando `SKIP_BUILD=1`. [Guia](docs/pt-BR/tools/docker-build.md). |
 | [`tools/b64push.py`](tools/b64push.py) | Envia arquivos grandes, como APKs, divididos em blocos codificados em base64 e verifica o checksum. |
-| [`tools/relay.py`](tools/relay.py) | Encaminha uma porta local para a porta ADB da TV, para assistentes cujo ambiente isolado não consegue acessar sua rede. Fica escutando somente neste computador. [Guia](tools/relay.md). |
+| [`tools/relay.py`](tools/relay.py) | Encaminha uma porta local para a porta ADB da TV, para assistentes cujo ambiente isolado não consegue acessar sua rede. Fica escutando somente neste computador. [Guia](docs/pt-BR/tools/relay.md). |
 | [`tools/disable.sh`](tools/disable.sh), [`restore.sh`](tools/restore.sh) | Aplicam ou desfazem uma lista de remoção de aplicativos. A restauração usa o estado registrado antes das alterações. |
 | [`tools/recovery.py`](tools/recovery.py) | Gera o registro necessário para que `disable.sh` consiga desfazer as próprias alterações e exibe os comandos de restauração em lote. |
 | [`tools/check.py`](tools/check.py) | Compara a TV com a lista aplicada para identificar o que uma atualização de firmware desfez; `--fix` restaura as alterações. |
@@ -198,9 +198,9 @@ tools/theme.sh themes/aurora                                 # aplica um tema; -
 | [`tools/theme.sh`](tools/theme.sh), [`theme_restart.py`](tools/theme_restart.py) | Enviam uma pasta de [`themes/`](themes/) para o launcher e reiniciam a tela inicial. |
 | [`tools/manage.py`](tools/manage.py) | Lista todos os complementos, temas e opções, com suas capturas de tela; mostra o que está na TV e permite instalar, atualizar ou remover cada item executando o próprio script de quem o criou. |
 | [`tools/bench.py`](tools/bench.py) | Mede o desempenho do launcher que responde ao botão HOME: latência das teclas, distância percorrida pelo foco, quadros com travamentos, inicialização a frio, retorno à tela inicial e consumo de CPU e PSS em repouso. Não altera nada na TV e grava os números brutos de cada tecla em JSON; não exige instalação adicional. |
-| [`tools/trace.py`](tools/trace.py), [`trace_report.py`](tools/trace_report.py) | Registram traces do Perfetto do launcher (retorno à tela inicial, inicialização a frio e navegação pelo D-pad) e mostram onde o tempo é gasto, por execução e comparando antes e depois. Opcional: requer [`requirements-perf.txt`](tools/requirements-perf.txt). [Guia](tools/trace.md). |
-| [`tools/flamechart.py`](tools/flamechart.py) | Gera um flame chart comparando os traces de antes e depois, útil em um pull request: uma faixa por thread em uma escala de tempo compartilhada, com o trabalho que a alteração busca modificar destacado em magenta e seu tempo total. Opcional, assim como as ferramentas de trace. [Guia](tools/flamechart.md). |
-| [`tools/screendiff.py`](tools/screendiff.py) | Compara uma captura de tela anterior e outra posterior, pixel por pixel, ignorando o relógio ou qualquer área que você queira mascarar. Também salva o par de imagens com o nome da sua rede Wi-Fi desfocado. Opcional, assim como as ferramentas de trace. [Guia](tools/screendiff.md). |
+| [`tools/trace.py`](tools/trace.py), [`trace_report.py`](tools/trace_report.py) | Registram traces do Perfetto do launcher (retorno à tela inicial, inicialização a frio e navegação pelo D-pad) e mostram onde o tempo é gasto, por execução e comparando antes e depois. Opcional: requer [`requirements-perf.txt`](tools/requirements-perf.txt). [Guia](docs/pt-BR/tools/trace.md). |
+| [`tools/flamechart.py`](tools/flamechart.py) | Gera um flame chart comparando os traces de antes e depois, útil em um pull request: uma faixa por thread em uma escala de tempo compartilhada, com o trabalho que a alteração busca modificar destacado em magenta e seu tempo total. Opcional, assim como as ferramentas de trace. [Guia](docs/pt-BR/tools/flamechart.md). |
+| [`tools/screendiff.py`](tools/screendiff.py) | Compara uma captura de tela anterior e outra posterior, pixel por pixel, ignorando o relógio ou qualquer área que você queira mascarar. Também salva o par de imagens com o nome da sua rede Wi-Fi desfocado. Opcional, assim como as ferramentas de trace. [Guia](docs/pt-BR/tools/screendiff.md). |
 | [`tools/race_calendar.py`](tools/race_calendar.py) | Adiciona o calendário da temporada atual de F1 a um tema para o modo de fim de semana de corrida, usando a API gratuita Jolpica. |
 | [`launcher/build-and-install.sh`](launcher/build-and-install.sh) | Compila uma versão otimizada para distribuição (cerca de 609 KB), instala, define como tela inicial e reverte a alteração se o launcher não assumir essa função. |
 
@@ -269,7 +269,7 @@ enquanto clientes de ACR conseguem analisar a tela sem sequer ter permissão de 
 possível recurso de voz, ACR e telemetria:
 `TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/privacy.py`. A opção `--write` transforma os resultados
 em uma lista normal de remoção de aplicativos. O que essa auditoria não consegue fazer é provar a intenção
-por trás de cada recurso: [docs/pt-BR/privacy.md](docs/privacy.md) explica o motivo.
+por trás de cada recurso: [docs/pt-BR/privacy.md](docs/pt-BR/privacy.md) explica o motivo.
 
 ## O launcher
 
@@ -277,7 +277,7 @@ Uma tela inicial nativa e leve para Android TV: **cerca de 609 KB**, feita em Ja
 com 1 GB de RAM. Sem blur, sem vídeo, sem permissão de rede e sem serviços em segundo plano. A **TV** precisa
 ter Android 8.0 (API 26) ou superior, conforme o `minSdk` em
 [`launcher/app/build.gradle`](launcher/app/build.gradle). O que ainda funciona em modelos mais antigos está
-explicado em [Solução de problemas](docs/TROUBLESHOOTING.md).
+explicado em [Solução de problemas](docs/pt-BR/TROUBLESHOOTING.md).
 
 | Recurso | Como funciona |
 |---|---|
@@ -285,16 +285,16 @@ explicado em [Solução de problemas](docs/TROUBLESHOOTING.md).
 | **Configurações na TV** | Mantenha OK pressionado em Configurações para abrir as configurações do launcher. Opcionalmente, `launcher_settings_button` faz com que um clique normal as abra diretamente; as configurações da TV continuam disponíveis na página de configurações e no bloco do aplicativo correspondente. |
 | **36 idiomas** | Segue o idioma da TV, com layout totalmente espelhado da direita para a esquerda em hebraico. |
 | **Temas** | Plano de fundo, papel de parede e layout definidos em um `config.json` enviado pelo Wi-Fi, sem recompilação. 37 temas estão incluídos em [`themes/`](themes/), incluindo o `default/` integrado. |
-| **Biblioteca de aplicativos** | Opcional: permite navegar por todos os aplicativos instalados e adicionar ou remover atalhos da tela inicial. Consulte [o guia da biblioteca de aplicativos](docs/app-library.md). |
+| **Biblioteca de aplicativos** | Opcional: permite navegar por todos os aplicativos instalados e adicionar ou remover atalhos da tela inicial. Consulte [o guia da biblioteca de aplicativos](docs/pt-BR/app-library.md). |
 | **Menu dos blocos** | Ativado por padrão (`tile_menu`): mantenha OK pressionado em um bloco para acessar Mover, Remover da tela inicial e Informações do app. Se estiver desativado, manter OK pressionado abre Informações do app. |
-| **Cartões de módulos** | Qualquer aplicativo de TV pode oferecer seu próprio bloco; você aprova cada um apenas uma vez. Consulte [`docs/pt-BR/modules.md`](docs/modules.md). |
+| **Cartões de módulos** | Qualquer aplicativo de TV pode oferecer seu próprio bloco; você aprova cada um apenas uma vez. Consulte [`docs/pt-BR/modules.md`](docs/pt-BR/modules.md). |
 | **Complementos** | Aplicativos opcionais que se integram como cartões de módulos, armazenados em [`addons/`](addons/) e nunca incorporados ao launcher. |
 | **Proteção de tela com relógio** | Um relógio em movimento sobre o brilho ambiente, para evitar marcas permanentes na tela. |
 | **Teclas do controle remoto** | Mantém funcionando os botões de Entradas, YouTube e engrenagem mesmo depois que o launcher original é removido. |
 
 Temas, opções e complementos, todos com capturas de tela: [cleanyour.tv/addons](https://cleanyour.tv/addons).
 
-**Saiba mais:** [docs/pt-BR/launcher.md](docs/launcher.md) explica cada linha da página de configurações do launcher,
+**Saiba mais:** [docs/pt-BR/launcher.md](docs/pt-BR/launcher.md) explica cada linha da página de configurações do launcher,
 como alterar a tela inicial padrão, os idiomas, as teclas do controle remoto, a proteção de tela com relógio,
 a navegação e como compilar o projeto por conta própria.
 
@@ -314,7 +314,7 @@ TV_HOST=192.168.1.50 tools/restore.sh examples/<your tv>/debloat.txt com.google.
 | **O launcher continua instalado** | Se quiser removê-lo, faça isso em Configurações → Apps na própria TV. |
 | **Está sem computador?** | Se não conseguir acessar a TV, a própria tela Configurações → Apps permite reativar os pacotes. |
 
-**Saiba mais:** [docs/pt-BR/restore.md](docs/restore.md) explica o que o registro armazena, quando o argumento
+**Saiba mais:** [docs/pt-BR/restore.md](docs/pt-BR/restore.md) explica o que o registro armazena, quando o argumento
 do launcher original é necessário e o que acontece quando não existe um registro.
 
 ## Depois de uma atualização de firmware
@@ -328,13 +328,13 @@ com a lista aplicada. A opção `--fix` restaura as alterações:
 TV_HOST=192.168.1.50 tools/venv/bin/python -I tools/check.py examples/<your tv>/debloat.txt
 ```
 
-**Saiba mais:** [docs/pt-BR/firmware-updates.md](docs/firmware-updates.md) explica os códigos de saída, uma
+**Saiba mais:** [docs/pt-BR/firmware-updates.md](docs/pt-BR/firmware-updates.md) explica os códigos de saída, uma
 verificação semanal, o que `--fix` altera, quais TVs mantêm o launcher original como tela inicial e quais
 listas desativam o atualizador.
 
 ## Quando algo dá errado
 
-A lista completa de problemas que encontramos está em [docs/pt-BR/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md).
+A lista completa de problemas que encontramos está em [docs/pt-BR/TROUBLESHOOTING.md](docs/pt-BR/TROUBLESHOOTING.md).
 Estes são os três pontos mais importantes:
 
 - 🍎 **O macOS bloqueia `adb connect`** ("No route to host") por causa das permissões de privacidade da
@@ -349,7 +349,7 @@ Estes são os três pontos mais importantes:
     configuração, ela pertence ao `setupwraith`, e desativá-lo apagará essa rede. Conecte-se novamente em
     Configurações antes; `tools/disable.sh` ignora o `setupwraith` até que você faça isso.
   - Nos Chromecasts do Google e no Google TV Streamer, isso também impede a transmissão de conteúdo pelo
-    celular. Consulte [Solução de problemas](docs/TROUBLESHOOTING.md).
+    celular. Consulte [Solução de problemas](docs/pt-BR/TROUBLESHOOTING.md).
   - Já ficou preso nessa situação? Execute
     `tools/tv.py 'pm enable --user 0 com.google.android.apps.tv.launcherx'`.
 
@@ -384,7 +384,7 @@ em pequenos grupos e o script de restauração deve estar pronto. A própria tel
 permite reativar pacotes, mesmo sem as ferramentas. Se a TV não iniciar o suficiente para permitir isso,
 normalmente é possível recuperá-la com uma restauração de fábrica pelo menu de recuperação.
 
-Mais informações: [docs/pt-BR/faq.md](docs/faq.md)
+Mais informações: [docs/pt-BR/faq.md](docs/pt-BR/faq.md#isso-é-seguro-pode-inutilizar-a-tv)
 
 </details>
 
@@ -415,7 +415,7 @@ Mantenha OK pressionado em **Configurações** (no canto superior direito) e esc
 Pressione OK para selecionar um aplicativo, use as setas para movê-lo, pressione Voltar para posicioná-lo
 e Voltar novamente para finalizar. Manter OK pressionado em um bloco também oferece a opção **Mover**
 (`tile_menu`, ativada por padrão), que seleciona o aplicativo imediatamente. Mais informações:
-[docs/pt-BR/launcher.md](docs/launcher.md)
+[docs/pt-BR/launcher.md](docs/pt-BR/launcher.md#configurações-do-launcher-e-a-tela-inicial-padrão)
 
 </details>
 
@@ -425,7 +425,7 @@ e Voltar novamente para finalizar. Manter OK pressionado em um bloco também ofe
 Sim, usando uma conexão privada pelo [Tailscale](https://tailscale.com), em vez de estar na mesma rede Wi-Fi.
 Você pode instalar o Tailscale na TV da outra pessoa e compartilhar o acesso com ela, ou usar um computador
 ou Apple TV na casa dela para encaminhar a conexão. Nunca faça isso abrindo a porta ADB no roteador dela.
-Veja o passo a passo em [docs/pt-BR/REMOTE.md](docs/REMOTE.md).
+Veja o passo a passo em [docs/pt-BR/REMOTE.md](docs/pt-BR/REMOTE.md).
 
 </details>
 
@@ -444,7 +444,7 @@ porta quando terminar:
    `python3 tools/adb-closed.py <tv ip>` deve informar que a porta está fechada.
 
 O launcher continua funcionando sem a depuração ativada. Mais informações, incluindo como verificar a
-própria porta da Depuração sem fio: [docs/pt-BR/faq.md](docs/faq.md)
+própria porta da Depuração sem fio: [docs/pt-BR/faq.md](docs/pt-BR/faq.md#o-acesso-adb-não-é-uma-falha-de-segurança)
 
 </details>
 
@@ -458,7 +458,7 @@ esse resolvedor passa a receber todas as consultas DNS feitas pela TV, e isso n�
 YouTube.
 
 Mais informações, incluindo os dois comandos necessários e como voltar à configuração anterior:
-[docs/pt-BR/faq.md](docs/faq.md)
+[docs/pt-BR/faq.md](docs/pt-BR/faq.md#também-dá-para-bloquear-anúncios-dentro-dos-aplicativos)
 
 </details>
 
@@ -471,7 +471,7 @@ diagnóstico antes de remover os aplicativos; em algumas TVs, a própria página
 durante o processo.
 
 Mais informações, com os caminhos para Google TV, Android TV e Fire OS:
-[docs/pt-BR/faq.md](docs/faq.md)
+[docs/pt-BR/faq.md](docs/pt-BR/faq.md#há-opções-nas-próprias-configurações-da-tv-que-também-vale-a-pena-mudar)
 
 </details>
 
@@ -510,15 +510,15 @@ Em 20 de novembro, eram 59 mil estrelas e 7,8 mil forks. As listas agora abrange
 ## Como contribuir
 
 A contribuição mais útil é a lista de remoção de aplicativos da sua TV. Assim, a próxima pessoa com o mesmo
-modelo não precisará descobrir tudo novamente. [docs/pt-BR/CONTRIBUTING.md](CONTRIBUTING.md) explica o formato e os
-testes solicitados. Se você for contribuir usando um agente de programação, [docs/pt-BR/AGENTS.pt-BR.md](AGENTS.md) apresenta
+modelo não precisará descobrir tudo novamente. [docs/pt-BR/CONTRIBUTING.md](docs/pt-BR/CONTRIBUTING.md) explica o formato e os
+testes solicitados. Se você for contribuir usando um agente de programação, [docs/pt-BR/AGENTS.pt-BR.md](docs/pt-BR/AGENTS.pt-BR.md) apresenta
 as mesmas regras para ele.
 
 | Como ajudar | O que significa |
 |---|---|
 | **Lista de remoção da sua TV** | É a contribuição mais útil: a próxima pessoa com esse modelo não precisará fazer a etapa de identificação. |
 | **Launcher e prompt** | Melhorias no launcher e ajustes para deixar o prompt mais claro também são bem-vindos. |
-| **Criou algo com base no projeto?** | Um launcher, port ou tema: adicione-o ao [docs/pt-BR/SHOWCASE.md](SHOWCASE.md), que já reúne trezentos e vinte e sete projetos organizados em telas iniciais, forks, complementos, ferramentas e outras plataformas, além de um índice por marca de TV. |
+| **Criou algo com base no projeto?** | Um launcher, port ou tema: adicione-o ao [docs/pt-BR/SHOWCASE.md](docs/pt-BR/SHOWCASE.md), que já reúne trezentos e vinte e sete projetos organizados em telas iniciais, forks, complementos, ferramentas e outras plataformas, além de um índice por marca de TV. |
 
 As pessoas cujo trabalho faz parte deste repositório:
 
@@ -537,7 +537,7 @@ As pessoas cujo trabalho faz parte deste repositório:
 |---|---|
 | **Dúvidas sobre sua TV** | [GitHub Discussions](https://github.com/Gathin23/cleanyourtv/discussions) |
 | **Imprensa e outras consultas** | [hello@itsgathin.com](mailto:hello@itsgathin.com) |
-| **Problemas de segurança** | Faça uma denúncia privada pela aba [Security](https://github.com/Gathin23/cleanyourtv/security). Consulte também [`docs/pt-BR/SECURITY.md`](SECURITY.md). |
+| **Problemas de segurança** | Faça uma denúncia privada pela aba [Security](https://github.com/Gathin23/cleanyourtv/security). Consulte também [`docs/pt-BR/SECURITY.md`](docs/pt-BR/SECURITY.md). |
 
 ## Informações legais
 
